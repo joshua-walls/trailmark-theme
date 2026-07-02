@@ -26,10 +26,13 @@
   --trailmark-dark-text-muted: #B8C2C8;
   --trailmark-dark-nav-bg: #081119;
 
+  --trailmark-radius-s: 4px;
+  --trailmark-radius-m: 6px;
   --trailmark-font-stack: "Avenir", "Avenir Next", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --font-family-editor: var(--trailmark-font-stack);
   --font-family-preview: var(--trailmark-font-stack);
+  --font-family-interface: var(--trailmark-font-stack);
   --font-family-monospace: "SFMono-Regular", "SFMono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
 }
 
@@ -44,8 +47,8 @@ body[data-theme='dark'] {
   --color-accent-hsl: 9, 100%, 60%;
   --background-primary: var(--trailmark-light-bg);
   --background-primary-alt: var(--trailmark-light-surface);
-  --background-secondary: var(--trailmark-moonstone);
-  --background-secondary-alt: var(--trailmark-moonstone);
+  --background-secondary: var(--trailmark-light-surface);
+  --background-secondary-alt: var(--trailmark-light-bg-subtle);
   --background-accent: var(--trailmark-light-surface);
   --background-modifier-hover: #F1F4F6;
   --background-modifier-active-hover: #EEF1F3;
@@ -3268,4 +3271,1883 @@ body[data-theme='dark'] {
   box-shadow:
     inset 0 1px 0 rgba(245, 247, 248, 0.025),
     0 0 0 1px rgba(5, 8, 12, 0.72);
+}
+
+/* Mermaid: CSS-only control, using fake-ID specificity without !important. */
+.theme-dark .mermaid,
+.theme-dark .mermaid svg,
+.theme-light .mermaid,
+.theme-light .mermaid svg {
+  background: transparent;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node rect,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node circle,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node ellipse,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node polygon,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node path {
+  fill: color-mix(in srgb, var(--trailmark-dark-surface) 74%, var(--trailmark-dark-bg));
+  stroke: color-mix(in srgb, var(--trailmark-seafoam) 72%, var(--trailmark-dark-border));
+  stroke-width: 1.4px;
+  fill-opacity: 0.88;
+  stroke-opacity: 1;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgePath .path,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .flowchart-link,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .messageLine0,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .messageLine1 {
+  stroke: color-mix(in srgb, var(--trailmark-dark-text-muted) 76%, var(--trailmark-dark-border));
+  stroke-width: 1.25px;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) marker path,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .arrowheadPath {
+  fill: color-mix(in srgb, var(--trailmark-dark-text-muted) 76%, var(--trailmark-dark-border));
+  stroke: color-mix(in srgb, var(--trailmark-dark-text-muted) 76%, var(--trailmark-dark-border));
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) svg text,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) svg tspan,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .label,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .label *,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .nodeLabel *,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject div,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject span,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject p {
+  color: var(--trailmark-fog);
+  fill: var(--trailmark-fog);
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 15%, var(--trailmark-dark-bg));
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  color: color-mix(in srgb, var(--trailmark-harvest-orange) 78%, var(--trailmark-cloud));
+  border: 1px solid color-mix(in srgb, var(--trailmark-harvest-orange) 48%, transparent);
+  border-radius: var(--trailmark-radius-s);
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node rect,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node circle,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node ellipse,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node polygon,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node path {
+  fill: color-mix(in srgb, var(--trailmark-light-surface) 88%, var(--trailmark-light-bg-subtle));
+  stroke: color-mix(in srgb, #167B78 74%, var(--trailmark-moonstone));
+  stroke-width: 1.35px;
+  fill-opacity: 1;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgePath .path,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .flowchart-link,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .messageLine0,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .messageLine1 {
+  stroke: color-mix(in srgb, var(--trailmark-light-text-muted) 78%, var(--trailmark-moonstone));
+  stroke-width: 1.2px;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) marker path,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .arrowheadPath {
+  fill: color-mix(in srgb, var(--trailmark-harvest-orange) 72%, var(--trailmark-moonstone));
+  stroke: color-mix(in srgb, var(--trailmark-harvest-orange) 72%, var(--trailmark-moonstone));
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) svg text,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) svg tspan,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .label,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .label *,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .nodeLabel *,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject div,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject span,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject p {
+  color: var(--trailmark-moonstone);
+  fill: var(--trailmark-moonstone);
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 10%, var(--trailmark-cloud));
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  color: color-mix(in srgb, var(--trailmark-harvest-orange) 78%, var(--trailmark-moonstone));
+  border: 1px solid color-mix(in srgb, var(--trailmark-harvest-orange) 42%, transparent);
+  border-radius: var(--trailmark-radius-s);
+}
+
+/* Standard parity pass, translated to Trailmark waypoints and trail-edge markers. */
+.theme-dark,
+body[data-theme='dark'] {
+  --trailmark-signal-primary: var(--trailmark-seafoam);
+  --trailmark-signal-action: var(--trailmark-harvest-orange);
+  --trailmark-signal-support: #5F91A5;
+  --trailmark-signal-danger: #FF8A70;
+  --trailmark-signal-muted: #8EA1AA;
+  --trailmark-callout-signal: var(--trailmark-signal-action);
+  --trailmark-current-note-title-signal: var(--trailmark-seafoam);
+}
+
+.theme-light,
+body[data-theme='light'] {
+  --trailmark-signal-primary: #167B78;
+  --trailmark-signal-action: var(--trailmark-harvest-orange);
+  --trailmark-signal-support: #456C7D;
+  --trailmark-signal-danger: #C94A32;
+  --trailmark-signal-muted: #647784;
+  --trailmark-callout-signal: var(--trailmark-signal-action);
+  --trailmark-current-note-title-signal: var(--trailmark-harvest-orange);
+}
+
+.theme-dark .callout,
+.theme-light .callout {
+  position: relative;
+}
+
+.theme-dark .callout .callout-title,
+.theme-light .callout .callout-title {
+  position: relative;
+  gap: 0.45em;
+  padding-left: 0;
+  padding-bottom: 0.28em;
+}
+
+.theme-dark .callout .callout-title::before,
+.theme-light .callout .callout-title::before {
+  content: none;
+}
+
+.theme-dark .callout .callout-title::after,
+.theme-light .callout .callout-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: min(8.5rem, 44%);
+  height: 1px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--trailmark-callout-signal) 58%, transparent);
+}
+
+.theme-dark .callout .callout-icon,
+.theme-light .callout .callout-icon {
+  color: var(--trailmark-callout-signal);
+}
+
+.theme-dark .callout .callout-icon svg,
+.theme-dark .callout .callout-icon .svg-icon,
+.theme-light .callout .callout-icon svg,
+.theme-light .callout .callout-icon .svg-icon {
+  color: var(--trailmark-callout-signal);
+  stroke: currentColor;
+}
+
+.theme-dark .callout[data-callout='info'],
+.theme-dark .callout[data-callout='tip'],
+.theme-dark .callout[data-callout='hint'],
+.theme-light .callout[data-callout='info'],
+.theme-light .callout[data-callout='tip'],
+.theme-light .callout[data-callout='hint'] {
+  --trailmark-callout-signal: var(--trailmark-signal-primary);
+}
+
+.theme-dark .callout[data-callout='success'],
+.theme-dark .callout[data-callout='check'],
+.theme-dark .callout[data-callout='done'],
+.theme-dark .callout[data-callout='todo'],
+.theme-light .callout[data-callout='success'],
+.theme-light .callout[data-callout='check'],
+.theme-light .callout[data-callout='done'],
+.theme-light .callout[data-callout='todo'] {
+  --trailmark-callout-signal: var(--trailmark-seafoam);
+}
+
+.theme-dark .callout[data-callout='warning'],
+.theme-dark .callout[data-callout='question'],
+.theme-dark .callout[data-callout='attention'],
+.theme-light .callout[data-callout='warning'],
+.theme-light .callout[data-callout='question'],
+.theme-light .callout[data-callout='attention'] {
+  --trailmark-callout-signal: var(--trailmark-signal-action);
+}
+
+.theme-dark .callout[data-callout='danger'],
+.theme-dark .callout[data-callout='error'],
+.theme-dark .callout[data-callout='failure'],
+.theme-dark .callout[data-callout='bug'],
+.theme-light .callout[data-callout='danger'],
+.theme-light .callout[data-callout='error'],
+.theme-light .callout[data-callout='failure'],
+.theme-light .callout[data-callout='bug'] {
+  --trailmark-callout-signal: var(--trailmark-signal-danger);
+}
+
+.theme-dark .callout[data-callout='note'],
+.theme-dark .callout[data-callout='abstract'],
+.theme-dark .callout[data-callout='summary'],
+.theme-light .callout[data-callout='note'],
+.theme-light .callout[data-callout='abstract'],
+.theme-light .callout[data-callout='summary'] {
+  --trailmark-callout-signal: var(--trailmark-signal-muted);
+}
+
+.theme-dark .callout[data-callout='quote'],
+.theme-dark .callout[data-callout='cite'],
+.theme-light .callout[data-callout='quote'],
+.theme-light .callout[data-callout='cite'] {
+  --trailmark-callout-signal: var(--trailmark-signal-support);
+}
+
+.theme-dark .callout .callout {
+  border-left-width: 2px;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-callout-signal) 4%, var(--trailmark-dark-bg)),
+      color-mix(in srgb, var(--trailmark-dark-bg-subtle) 88%, var(--trailmark-dark-bg)) 22%,
+      color-mix(in srgb, var(--trailmark-dark-bg-subtle) 88%, var(--trailmark-dark-bg))
+    );
+  box-shadow: none;
+}
+
+.theme-light .callout .callout {
+  border-left-width: 2px;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-callout-signal) 8%, var(--trailmark-light-bg-subtle)),
+      var(--trailmark-light-bg-subtle) 22%,
+      var(--trailmark-light-bg-subtle)
+    );
+  box-shadow: none;
+}
+
+.theme-dark .callout.is-collapsed,
+.theme-dark .callout[data-callout-fold='-'],
+.theme-light .callout.is-collapsed,
+.theme-light .callout[data-callout-fold='-'] {
+  border-left-width: 4px;
+  box-shadow:
+    inset 1px 0 0 color-mix(in srgb, var(--trailmark-callout-signal) 44%, transparent),
+    0 0 12px color-mix(in srgb, var(--trailmark-callout-signal) 7%, transparent);
+}
+
+@media (max-width: 700px) {
+  .theme-dark .callout,
+  .theme-light .callout {
+    padding: 0.72em 0.84em;
+    border-left-width: 3px;
+  }
+
+  .theme-dark .callout .callout-title,
+  .theme-light .callout .callout-title,
+  .theme-dark .callout .callout-content,
+  .theme-light .callout .callout-content {
+    font-size: 0.95em;
+    line-height: 1.25;
+  }
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-quote,
+.theme-dark .markdown-source-view.mod-cm6 .cm-quote,
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-quote,
+.theme-light .markdown-source-view.mod-cm6 .cm-quote {
+  border-left-width: 1px;
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-muted) 28%, transparent);
+  box-shadow: none;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-quote,
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-quote {
+  color: color-mix(in srgb, var(--trailmark-signal-muted) 62%, var(--text-muted));
+  text-shadow: none;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='info' i], .cm-callout-info, .cm-hmd-callout-info),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='tip' i], .cm-callout-tip, .cm-hmd-callout-tip),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='hint' i], .cm-callout-hint, .cm-hmd-callout-hint),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='info' i], .cm-callout-info, .cm-hmd-callout-info),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='tip' i], .cm-callout-tip, .cm-hmd-callout-tip),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='hint' i], .cm-callout-hint, .cm-hmd-callout-hint) {
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-primary) 48%, transparent);
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='success' i], .cm-callout-success, .cm-hmd-callout-success),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='check' i], .cm-callout-check, .cm-hmd-callout-check),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='done' i], .cm-callout-done, .cm-hmd-callout-done),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='todo' i], .cm-callout-todo, .cm-hmd-callout-todo),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='success' i], .cm-callout-success, .cm-hmd-callout-success),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='check' i], .cm-callout-check, .cm-hmd-callout-check),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='done' i], .cm-callout-done, .cm-hmd-callout-done),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='todo' i], .cm-callout-todo, .cm-hmd-callout-todo) {
+  border-left-color: color-mix(in srgb, var(--trailmark-seafoam) 46%, transparent);
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='warning' i], .cm-callout-warning, .cm-hmd-callout-warning),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='question' i], .cm-callout-question, .cm-hmd-callout-question),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='attention' i], .cm-callout-attention, .cm-hmd-callout-attention),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='warning' i], .cm-callout-warning, .cm-hmd-callout-warning),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='question' i], .cm-callout-question, .cm-hmd-callout-question),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='attention' i], .cm-callout-attention, .cm-hmd-callout-attention) {
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-action) 50%, transparent);
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='danger' i], .cm-callout-danger, .cm-hmd-callout-danger),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='error' i], .cm-callout-error, .cm-hmd-callout-error),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='failure' i], .cm-callout-failure, .cm-hmd-callout-failure),
+.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='bug' i], .cm-callout-bug, .cm-hmd-callout-bug),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='danger' i], .cm-callout-danger, .cm-hmd-callout-danger),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='error' i], .cm-callout-error, .cm-hmd-callout-error),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='failure' i], .cm-callout-failure, .cm-hmd-callout-failure),
+.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='bug' i], .cm-callout-bug, .cm-hmd-callout-bug) {
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-danger) 52%, transparent);
+}
+
+.theme-dark .metadata-properties-heading,
+.theme-dark .metadata-container .metadata-properties-title,
+.theme-dark .metadata-content .metadata-properties-title,
+.theme-dark .metadata-container > .tree-item-self,
+.theme-light .metadata-properties-heading,
+.theme-light .metadata-container .metadata-properties-title,
+.theme-light .metadata-content .metadata-properties-title,
+.theme-light .metadata-container > .tree-item-self {
+  color: var(--text-muted);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='good' i],
+  [data-status='healthy' i],
+  [data-status='clear' i],
+  [data-status='valid' i],
+  [data-status='indexed' i],
+  [data-current-note-status='good' i],
+  [data-current-note-status='healthy' i],
+  [data-current-note-status='clear' i],
+  [data-current-note-status='valid' i],
+  [data-current-note-status='indexed' i],
+  [data-forge-current-note-status='good' i],
+  [data-forge-current-note-status='healthy' i],
+  [data-forge-current-note-status='clear' i],
+  [data-forge-current-note-status='valid' i],
+  [data-forge-current-note-status='indexed' i]
+),
+.theme-light :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='good' i],
+  [data-status='healthy' i],
+  [data-status='clear' i],
+  [data-status='valid' i],
+  [data-status='indexed' i],
+  [data-current-note-status='good' i],
+  [data-current-note-status='healthy' i],
+  [data-current-note-status='clear' i],
+  [data-current-note-status='valid' i],
+  [data-current-note-status='indexed' i],
+  [data-forge-current-note-status='good' i],
+  [data-forge-current-note-status='healthy' i],
+  [data-forge-current-note-status='clear' i],
+  [data-forge-current-note-status='valid' i],
+  [data-forge-current-note-status='indexed' i]
+) {
+  --trailmark-current-note-title-signal: var(--trailmark-signal-primary);
+}
+
+.theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='warning' i],
+  [data-status='needs attention' i],
+  [data-status='needs-attention' i],
+  [data-current-note-status='warning' i],
+  [data-current-note-status='needs attention' i],
+  [data-current-note-status='needs-attention' i],
+  [data-forge-current-note-status='warning' i],
+  [data-forge-current-note-status='needs attention' i],
+  [data-forge-current-note-status='needs-attention' i]
+),
+.theme-light :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='warning' i],
+  [data-status='needs attention' i],
+  [data-status='needs-attention' i],
+  [data-current-note-status='warning' i],
+  [data-current-note-status='needs attention' i],
+  [data-current-note-status='needs-attention' i],
+  [data-forge-current-note-status='warning' i],
+  [data-forge-current-note-status='needs attention' i],
+  [data-forge-current-note-status='needs-attention' i]
+) {
+  --trailmark-current-note-title-signal: var(--trailmark-signal-action);
+}
+
+.theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='critical' i],
+  [data-status='error' i],
+  [data-status='fail' i],
+  [data-status='failed' i],
+  [data-current-note-status='critical' i],
+  [data-current-note-status='error' i],
+  [data-current-note-status='fail' i],
+  [data-current-note-status='failed' i],
+  [data-forge-current-note-status='critical' i],
+  [data-forge-current-note-status='error' i],
+  [data-forge-current-note-status='fail' i],
+  [data-forge-current-note-status='failed' i]
+),
+.theme-light :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='critical' i],
+  [data-status='error' i],
+  [data-status='fail' i],
+  [data-status='failed' i],
+  [data-current-note-status='critical' i],
+  [data-current-note-status='error' i],
+  [data-current-note-status='fail' i],
+  [data-current-note-status='failed' i],
+  [data-forge-current-note-status='critical' i],
+  [data-forge-current-note-status='error' i],
+  [data-forge-current-note-status='fail' i],
+  [data-forge-current-note-status='failed' i]
+) {
+  --trailmark-current-note-title-signal: var(--trailmark-signal-danger);
+}
+
+.theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='muted' i],
+  [data-status='no note' i],
+  [data-status='no-note' i],
+  [data-status='exempt' i],
+  [data-current-note-status='muted' i],
+  [data-current-note-status='no note' i],
+  [data-current-note-status='no-note' i],
+  [data-current-note-status='exempt' i],
+  [data-forge-current-note-status='muted' i],
+  [data-forge-current-note-status='no note' i],
+  [data-forge-current-note-status='no-note' i],
+  [data-forge-current-note-status='exempt' i]
+),
+.theme-light :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
+  [data-status='muted' i],
+  [data-status='no note' i],
+  [data-status='no-note' i],
+  [data-status='exempt' i],
+  [data-current-note-status='muted' i],
+  [data-current-note-status='no note' i],
+  [data-current-note-status='no-note' i],
+  [data-current-note-status='exempt' i],
+  [data-forge-current-note-status='muted' i],
+  [data-forge-current-note-status='no note' i],
+  [data-forge-current-note-status='no-note' i],
+  [data-forge-current-note-status='exempt' i]
+) {
+  --trailmark-current-note-title-signal: var(--trailmark-signal-muted);
+}
+
+.theme-dark .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .inline-title,
+.theme-dark .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .view-header-title,
+.theme-light .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .inline-title,
+.theme-light .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .view-header-title {
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-current-note-title-signal) 26%, transparent);
+  text-shadow: 0 0 10px color-mix(in srgb, var(--trailmark-current-note-title-signal) 5%, transparent);
+}
+
+.theme-dark .inline-title,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title,
+.theme-light .inline-title,
+.theme-light .markdown-source-view.mod-cm6 .inline-title {
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-current-note-title-signal) 72%, transparent);
+  border-radius: 2px;
+  padding: 0.02em 0 0.04em 0.48em;
+}
+
+.theme-dark .inline-title,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title {
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-current-note-title-signal) 7%, transparent),
+      color-mix(in srgb, var(--trailmark-seafoam) 2%, transparent) 34%,
+      transparent 62%
+    );
+  box-shadow:
+    inset 1px 0 0 color-mix(in srgb, var(--trailmark-current-note-title-signal) 56%, transparent),
+    inset 5px 0 12px color-mix(in srgb, var(--trailmark-current-note-title-signal) 5%, transparent);
+}
+
+.theme-light .inline-title,
+.theme-light .markdown-source-view.mod-cm6 .inline-title {
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-current-note-title-signal) 9%, transparent),
+      color-mix(in srgb, var(--trailmark-seafoam) 4%, transparent) 34%,
+      transparent 62%
+    );
+  box-shadow:
+    inset 1px 0 0 color-mix(in srgb, var(--trailmark-current-note-title-signal) 50%, transparent),
+    inset 5px 0 12px color-mix(in srgb, var(--trailmark-current-note-title-signal) 6%, transparent);
+}
+
+.theme-dark .popover.hover-popover,
+.theme-light .popover.hover-popover {
+  overflow: hidden;
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-seafoam) 62%, transparent);
+}
+
+.theme-dark .popover.hover-popover {
+  background: color-mix(in srgb, var(--trailmark-dark-bg-subtle) 90%, var(--trailmark-moonstone));
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 70%, var(--trailmark-dark-bg));
+  box-shadow:
+    0 12px 32px color-mix(in srgb, #000 38%, transparent),
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-seafoam) 54%, transparent);
+}
+
+.theme-light .popover.hover-popover {
+  background: color-mix(in srgb, var(--trailmark-light-bg-subtle) 88%, var(--trailmark-cloud));
+  border-color: color-mix(in srgb, var(--trailmark-moonstone) 24%, transparent);
+  box-shadow:
+    0 14px 34px color-mix(in srgb, var(--trailmark-moonstone) 14%, transparent),
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-harvest-orange) 42%, transparent);
+}
+
+.theme-dark .popover.hover-popover .markdown-preview-view,
+.theme-light .popover.hover-popover .markdown-preview-view {
+  padding: 1rem 1.15rem;
+}
+
+.theme-light .nav-files-container .nav-folder-title:hover,
+.theme-light .nav-files-container .nav-file-title:hover,
+.theme-light .nav-files-container .tree-item-self:hover,
+.theme-dark .nav-files-container .nav-folder-title:hover,
+.theme-dark .nav-files-container .nav-file-title:hover,
+.theme-dark .nav-files-container .tree-item-self:hover {
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-harvest-orange)) 42%, transparent);
+}
+
+.theme-dark .backlink-pane .search-result-file-match,
+.theme-dark .outgoing-link-pane .search-result-file-match,
+.theme-dark .search-result-container .search-result-file-match {
+  background: color-mix(in srgb, var(--trailmark-dark-surface) 74%, var(--trailmark-dark-bg-subtle));
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 62%, var(--trailmark-dark-bg));
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-harvest-orange) 58%, transparent);
+}
+
+.theme-light .backlink-pane .search-result-file-match,
+.theme-light .outgoing-link-pane .search-result-file-match,
+.theme-light .search-result-container .search-result-file-match {
+  background: color-mix(in srgb, var(--trailmark-light-bg-subtle) 86%, var(--trailmark-cloud));
+  border-color: color-mix(in srgb, var(--trailmark-moonstone) 20%, transparent);
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-harvest-orange) 54%, transparent);
+}
+
+.theme-dark .backlink-pane .search-result-file-matched-text,
+.theme-dark .outgoing-link-pane .search-result-file-matched-text,
+.theme-dark .search-result-container .search-result-file-matched-text {
+  color: color-mix(in srgb, var(--trailmark-cloud) 92%, var(--trailmark-harvest-orange));
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 18%, var(--trailmark-dark-bg-subtle));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--trailmark-harvest-orange) 28%, transparent);
+}
+
+.theme-light .backlink-pane .search-result-file-matched-text,
+.theme-light .outgoing-link-pane .search-result-file-matched-text,
+.theme-light .search-result-container .search-result-file-matched-text {
+  color: color-mix(in srgb, var(--trailmark-moonstone) 86%, var(--trailmark-harvest-orange));
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 16%, var(--trailmark-cloud));
+  box-shadow: 0 0 0 1px color-mix(in srgb, var(--trailmark-harvest-orange) 26%, transparent);
+}
+
+.theme-dark .prompt,
+.theme-light .prompt {
+  overflow: hidden;
+}
+
+.theme-dark .prompt {
+  border-color: color-mix(in srgb, var(--trailmark-seafoam) 40%, var(--trailmark-dark-border));
+  box-shadow:
+    0 14px 36px color-mix(in srgb, #000 42%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-seafoam) 18%, transparent);
+}
+
+.theme-light .prompt {
+  border-color: color-mix(in srgb, var(--trailmark-moonstone) 30%, var(--trailmark-harvest-orange));
+  box-shadow:
+    0 14px 32px color-mix(in srgb, var(--trailmark-moonstone) 13%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-cloud) 48%, transparent);
+}
+
+.theme-dark .prompt-input,
+.theme-light .prompt-input {
+  border-width: 0 0 1px 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.theme-dark .suggestion-item,
+.theme-light .suggestion-item {
+  border-radius: var(--trailmark-radius-s);
+  margin: 0.08rem 0.45rem;
+}
+
+.theme-dark .suggestion-item.is-selected,
+.theme-light .suggestion-item.is-selected {
+  box-shadow:
+    inset 3px 0 0 color-mix(in srgb, var(--trailmark-harvest-orange) 78%, transparent),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-harvest-orange) 5%, transparent);
+}
+
+.theme-dark .suggestion-item.is-selected {
+  color: color-mix(in srgb, var(--trailmark-cloud) 92%, var(--trailmark-seafoam));
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-harvest-orange) 8%, transparent),
+      color-mix(in srgb, var(--trailmark-seafoam) 4%, transparent) 30%,
+      transparent 72%
+    );
+}
+
+.theme-light .suggestion-item.is-selected {
+  color: color-mix(in srgb, var(--trailmark-moonstone) 90%, var(--trailmark-harvest-orange));
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-harvest-orange) 14%, var(--trailmark-light-bg-subtle)),
+      color-mix(in srgb, var(--trailmark-seafoam) 9%, var(--trailmark-light-bg-subtle)) 38%,
+      color-mix(in srgb, var(--trailmark-cloud) 18%, var(--trailmark-light-bg-subtle)) 100%
+    );
+}
+
+.theme-dark .workspace-tab-header,
+.theme-light .workspace-tab-header {
+  position: relative;
+}
+
+.theme-dark .workspace-tab-header::after,
+.theme-light .workspace-tab-header::after {
+  content: '';
+  position: absolute;
+  left: 0.85rem;
+  right: 0.85rem;
+  bottom: 0;
+  height: 1px;
+  opacity: 0;
+  transition: opacity 140ms ease, background-color 140ms ease;
+}
+
+.theme-dark .workspace-tab-header:hover::after,
+.theme-light .workspace-tab-header:hover::after {
+  opacity: 0.42;
+  background: var(--trailmark-signal-muted);
+}
+
+.theme-dark .workspace-tab-header.is-active::after,
+.theme-light .workspace-tab-header.is-active::after {
+  opacity: 1;
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 82%, var(--trailmark-seafoam));
+  box-shadow: 0 0 8px color-mix(in srgb, var(--trailmark-harvest-orange) 18%, transparent);
+}
+
+.theme-dark .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: color-mix(in srgb, var(--trailmark-cloud) 88%, var(--trailmark-seafoam));
+}
+
+.theme-light .workspace-tab-header.is-active .workspace-tab-header-inner-title {
+  color: color-mix(in srgb, var(--trailmark-moonstone) 90%, var(--trailmark-harvest-orange));
+}
+
+.theme-dark .status-bar,
+.theme-light .status-bar {
+  gap: 0.15rem;
+  overflow: hidden;
+}
+
+.theme-dark .status-bar {
+  border-radius: 0;
+  border-top-color: color-mix(in srgb, var(--trailmark-dark-border) 52%, var(--trailmark-dark-bg));
+  background: color-mix(in srgb, var(--trailmark-dark-bg-subtle) 84%, var(--trailmark-dark-bg));
+  box-shadow: inset 0 1px 0 color-mix(in srgb, var(--trailmark-seafoam) 14%, transparent);
+}
+
+.theme-dark .status-bar-item,
+.theme-light .status-bar-item {
+  position: relative;
+  z-index: 1;
+  border-radius: var(--trailmark-radius-s);
+  padding-inline: 0.35rem;
+}
+
+.theme-dark .status-bar-item.mod-clickable:hover {
+  color: color-mix(in srgb, var(--trailmark-cloud) 90%, var(--trailmark-seafoam));
+  background: color-mix(in srgb, var(--trailmark-seafoam) 8%, transparent);
+}
+
+.theme-light .status-bar-item.mod-clickable:hover {
+  color: color-mix(in srgb, var(--trailmark-moonstone) 88%, var(--trailmark-harvest-orange));
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 10%, transparent);
+}
+
+/* Trailmark identity pass: winding trail paths, waypoint dots, and route markers. */
+.theme-dark,
+body[data-theme='dark'] {
+  --trailmark-waypoint: var(--trailmark-harvest-orange);
+  --trailmark-route: var(--trailmark-seafoam);
+  --trailmark-route-muted: #5F91A5;
+}
+
+.theme-light,
+body[data-theme='light'] {
+  --trailmark-waypoint: #C94A32;
+  --trailmark-route: #167B78;
+  --trailmark-route-muted: #456C7D;
+}
+
+.theme-dark .markdown-rendered h1,
+.theme-dark .markdown-preview-view h1,
+.theme-light .markdown-rendered h1,
+.theme-light .markdown-preview-view h1 {
+  position: relative;
+  padding-left: 0;
+  padding-bottom: 0.18em;
+  border-left: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.theme-dark .markdown-rendered h1::before,
+.theme-dark .markdown-preview-view h1::before,
+.theme-light .markdown-rendered h1::before,
+.theme-light .markdown-preview-view h1::before {
+  content: none;
+}
+
+.theme-dark .markdown-rendered h1::after,
+.theme-dark .markdown-preview-view h1::after,
+.theme-light .markdown-rendered h1::after,
+.theme-light .markdown-preview-view h1::after {
+  content: "";
+  display: block;
+  width: min(16rem, 64%);
+  height: 2px;
+  margin-top: 0.34em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      96deg,
+      color-mix(in srgb, var(--trailmark-route) 28%, transparent),
+      color-mix(in srgb, var(--trailmark-waypoint) 34%, transparent) 34%,
+      color-mix(in srgb, var(--trailmark-route-muted) 22%, transparent) 68%,
+      transparent
+    );
+}
+
+.theme-dark .markdown-rendered h2,
+.theme-dark .markdown-preview-view h2,
+.theme-light .markdown-rendered h2,
+.theme-light .markdown-preview-view h2 {
+  position: relative;
+}
+
+.theme-dark .markdown-rendered h2::after,
+.theme-dark .markdown-preview-view h2::after,
+.theme-light .markdown-rendered h2::after,
+.theme-light .markdown-preview-view h2::after {
+  content: "";
+  display: block;
+  width: min(14rem, 58%);
+  height: 2px;
+  margin-top: 0.32em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      90deg,
+      var(--trailmark-route),
+      color-mix(in srgb, var(--trailmark-waypoint) 78%, transparent) 28%,
+      color-mix(in srgb, var(--trailmark-route-muted) 62%, transparent) 54%,
+      transparent 100%
+    );
+}
+
+.theme-dark .inline-title,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title,
+.theme-light .inline-title,
+.theme-light .markdown-source-view.mod-cm6 .inline-title {
+  border-left-style: dotted;
+}
+
+.theme-dark .inline-title::after,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title::after,
+.theme-light .inline-title::after,
+.theme-light .markdown-source-view.mod-cm6 .inline-title::after {
+  content: "";
+  display: block;
+  width: min(11rem, 42%);
+  height: 1px;
+  margin-top: 0.18em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-waypoint) 72%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 44%, transparent) 44%,
+      transparent
+    );
+}
+
+.theme-dark .callout .callout-title::after,
+.theme-light .callout .callout-title::after {
+  height: 2px;
+  background:
+    linear-gradient(
+      90deg,
+      var(--trailmark-callout-signal),
+      color-mix(in srgb, var(--trailmark-route) 36%, var(--trailmark-callout-signal)) 34%,
+      transparent 88%
+    );
+}
+
+.theme-dark .callout::before,
+.theme-light .callout::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 0.92em;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  opacity: 0.42;
+  background: color-mix(in srgb, var(--trailmark-callout-signal) 60%, var(--background-primary));
+  box-shadow: none;
+}
+
+.theme-dark .nav-files-container .nav-folder-title,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title {
+  position: relative;
+}
+
+.theme-dark .nav-files-container .nav-folder-title::after,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title::after {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-waypoint)) 72%, transparent);
+  opacity: 0.38;
+  transform: translateY(-50%);
+}
+
+.theme-dark .nav-files-container .nav-folder-title .nav-folder-title-content,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title .tree-item-inner {
+  padding-left: 0.72rem;
+}
+
+.theme-dark .nav-files-container .tree-item-self.is-active,
+.theme-dark .nav-files-container .nav-folder-title.is-active,
+.theme-dark .nav-files-container .nav-file-title.is-active {
+  background:
+    radial-gradient(
+      ellipse 42px 100% at 0 50%,
+      color-mix(in srgb, var(--trailmark-waypoint) 18%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 7%, transparent) 42%,
+      transparent 76%
+    ),
+    linear-gradient(
+      92deg,
+      color-mix(in srgb, var(--trailmark-waypoint) 7%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 5%, transparent) 36%,
+      transparent 72%
+    );
+}
+
+.theme-dark .backlink-pane .search-result-file-match,
+.theme-dark .outgoing-link-pane .search-result-file-match,
+.theme-dark .search-result-container .search-result-file-match,
+.theme-light .backlink-pane .search-result-file-match,
+.theme-light .outgoing-link-pane .search-result-file-match,
+.theme-light .search-result-container .search-result-file-match {
+  border-left: 0;
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 64%, transparent),
+    inset 8px 0 14px color-mix(in srgb, var(--trailmark-route) 5%, transparent);
+}
+
+.theme-dark .suggestion-item.is-selected,
+.theme-light .suggestion-item.is-selected {
+  box-shadow:
+    inset 3px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 78%, transparent),
+    inset 12px 0 18px color-mix(in srgb, var(--trailmark-route) 7%, transparent);
+}
+
+/* Path emphasis pass: quiet trail structure without noisy page texture. */
+
+.theme-dark .markdown-preview-sizer,
+.theme-light .markdown-preview-sizer {
+  position: relative;
+}
+
+.theme-dark .markdown-preview-sizer::before,
+.theme-light .markdown-preview-sizer::before {
+  content: "";
+  position: absolute;
+  left: -1.05rem;
+  top: 1.2rem;
+  bottom: 2.4rem;
+  width: 10px;
+  pointer-events: none;
+  opacity: 0.28;
+  background:
+    radial-gradient(
+      circle at 50% 0.4rem,
+      color-mix(in srgb, var(--trailmark-waypoint) 32%, transparent) 0 1.3px,
+      transparent 1.8px
+    ),
+    radial-gradient(
+      circle at 50% 2rem,
+      color-mix(in srgb, var(--trailmark-route) 24%, transparent) 0 1px,
+      transparent 1.6px
+    ),
+    linear-gradient(
+      180deg,
+      transparent,
+      color-mix(in srgb, var(--trailmark-route-muted) 12%, transparent) 14%,
+      color-mix(in srgb, var(--trailmark-waypoint) 10%, transparent) 46%,
+      color-mix(in srgb, var(--trailmark-route) 11%, transparent) 76%,
+      transparent
+    );
+  background-size: 10px 4.8rem, 10px 4.8rem, 2px 100%;
+  background-position: 0 0, 0 2.4rem, 4px 0;
+  background-repeat: repeat-y, repeat-y, no-repeat;
+}
+
+.theme-dark .markdown-rendered h3::after,
+.theme-dark .markdown-preview-view h3::after,
+.theme-light .markdown-rendered h3::after,
+.theme-light .markdown-preview-view h3::after {
+  content: "";
+  display: block;
+  width: min(4.5rem, 24%);
+  height: 1px;
+  margin-top: 0.22em;
+  border-radius: 999px;
+  opacity: 0.34;
+  background:
+    linear-gradient(
+      92deg,
+      transparent,
+      color-mix(in srgb, var(--trailmark-route) 44%, transparent) 22%,
+      color-mix(in srgb, var(--trailmark-waypoint) 30%, transparent) 56%,
+      transparent
+    );
+}
+
+.theme-dark blockquote,
+.theme-light blockquote,
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-quote,
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-quote {
+  box-shadow: inset 7px 0 14px color-mix(in srgb, var(--trailmark-route) 3%, transparent);
+}
+
+.theme-dark .nav-files-container .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children {
+  border-left-style: dashed;
+}
+
+.theme-dark .nav-files-container .nav-folder-title.is-active::after,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title.is-active::after {
+  width: 5px;
+  height: 5px;
+  opacity: 0.66;
+  box-shadow: none;
+}
+
+.theme-dark .workspace-leaf.mod-active,
+.theme-light .workspace-leaf.mod-active {
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 82%, transparent),
+    inset 7px 0 18px color-mix(in srgb, var(--trailmark-route) 6%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-route) 18%, transparent);
+}
+
+.theme-dark .workspace-tab-header.is-active::before,
+.theme-light .workspace-tab-header.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0.88rem;
+  right: 0.88rem;
+  bottom: 2px;
+  height: 5px;
+  border-radius: 999px;
+  opacity: 0.16;
+  background:
+    radial-gradient(
+      ellipse at 35% 50%,
+      var(--trailmark-waypoint),
+      color-mix(in srgb, var(--trailmark-route) 56%, transparent) 42%,
+      transparent 72%
+    );
+}
+
+.theme-dark table,
+.theme-dark .markdown-rendered table,
+.theme-dark .markdown-preview-view table,
+.theme-light table,
+.theme-light .markdown-rendered table,
+.theme-light .markdown-preview-view table {
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-waypoint) 46%, transparent);
+}
+
+.theme-dark tbody tr:hover td:first-child,
+.theme-dark .markdown-rendered tbody tr:hover td:first-child,
+.theme-dark .markdown-preview-view tbody tr:hover td:first-child,
+.theme-light tbody tr:hover td:first-child,
+.theme-light .markdown-rendered tbody tr:hover td:first-child,
+.theme-light .markdown-preview-view tbody tr:hover td:first-child {
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--trailmark-route) 68%, transparent);
+}
+
+/* Light folder pane repair: clean map surface, not waypoint-heavy. */
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-right-split,
+.theme-light .nav-files-container,
+.theme-light .workspace-leaf-content[data-type='file-explorer'] {
+  background: #E8EEF1;
+}
+
+.theme-light .nav-files-container {
+  --trailmark-folder-depth-color: #167B78;
+}
+
+.theme-light .nav-header,
+.theme-light .nav-buttons-container,
+.theme-light .workspace-leaf-content[data-type='file-explorer'] .view-header {
+  background: #E8EEF1;
+  border-color: #CDD7DC;
+}
+
+.theme-light .nav-files-container .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children {
+  --trailmark-folder-depth-color: #8A4E16;
+  border-left-style: solid;
+  border-left-color: rgba(22, 123, 120, 0.24);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: #456C7D;
+  border-left-color: rgba(138, 78, 22, 0.24);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: #B74430;
+  border-left-color: rgba(69, 108, 125, 0.24);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: #167B78;
+  border-left-color: rgba(183, 68, 48, 0.22);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: #5B6F7A;
+  border-left-color: rgba(22, 123, 120, 0.22);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: #8A4E16;
+  border-left-color: rgba(91, 111, 122, 0.22);
+}
+
+.theme-light .nav-files-container .nav-folder-title,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title,
+.theme-light .nav-files-container .nav-folder-title .nav-folder-title-content,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title .tree-item-inner {
+  color: var(--trailmark-folder-depth-color);
+}
+
+.theme-light .nav-files-container .nav-folder-title .collapse-icon,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title .collapse-icon {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 86%, #536A74);
+}
+
+.theme-light .nav-files-container .nav-file-title,
+.theme-light .nav-files-container .tree-item-self.nav-file-title,
+.theme-light .nav-files-container .nav-file-title .nav-file-title-content,
+.theme-light .nav-files-container .tree-item-self.nav-file-title .tree-item-inner {
+  color: #1B3240;
+}
+
+.theme-light .nav-files-container .nav-folder-title:hover,
+.theme-light .nav-files-container .nav-file-title:hover,
+.theme-light .nav-files-container .tree-item-self:hover {
+  color: #11232F;
+  background: rgba(17, 35, 47, 0.055);
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, #167B78) 28%, transparent);
+}
+
+.theme-light .nav-files-container .tree-item-self.is-active,
+.theme-light .nav-files-container .nav-folder-title.is-active,
+.theme-light .nav-files-container .nav-file-title.is-active {
+  color: #11232F;
+  background: #DDE7EB;
+  border-left-color: transparent;
+  box-shadow:
+    inset 2px 0 0 rgba(22, 123, 120, 0.38),
+    inset 10px 0 18px rgba(22, 123, 120, 0.04);
+}
+
+.theme-light .nav-files-container .tree-item-self.is-active .tree-item-inner,
+.theme-light .nav-files-container .nav-folder-title.is-active .nav-folder-title-content,
+.theme-light .nav-files-container .nav-file-title.is-active .nav-file-title-content,
+.theme-light .nav-files-container .tree-item-self.is-active .collapse-icon {
+  color: #11232F;
+}
+
+/* Settings concept pass: Trailmark settings as a clean trail map, not a beacon console. */
+.theme-dark .modal.mod-settings,
+.theme-light .modal.mod-settings {
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+.theme-dark .modal.mod-settings,
+.theme-dark .modal.mod-settings .modal-content,
+.theme-dark .modal.mod-settings .vertical-tab-content,
+.theme-dark .modal.mod-settings .vertical-tab-content-container,
+.theme-dark .modal.mod-settings .settings-container {
+  background: #071016;
+}
+
+.theme-light .modal.mod-settings,
+.theme-light .modal.mod-settings .modal-content,
+.theme-light .modal.mod-settings .vertical-tab-content,
+.theme-light .modal.mod-settings .vertical-tab-content-container,
+.theme-light .modal.mod-settings .settings-container {
+  background: #EEF3F5;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-header {
+  background: #0B151C;
+  border-right: 1px solid rgba(41, 68, 82, 0.82);
+}
+
+.theme-light .modal.mod-settings .vertical-tab-header {
+  background: #E1E9ED;
+  border-right: 1px solid #C6D2D8;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-header-group-title,
+.theme-light .modal.mod-settings .vertical-tab-header-group-title {
+  color: var(--text-muted);
+  letter-spacing: 0;
+  text-transform: none;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-nav-item,
+.theme-light .modal.mod-settings .vertical-tab-nav-item {
+  border-radius: 4px;
+  border-left: 2px solid transparent;
+  box-shadow: none;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-nav-item:hover {
+  background: rgba(111, 240, 232, 0.06);
+  color: #F4F7F8;
+}
+
+.theme-light .modal.mod-settings .vertical-tab-nav-item:hover {
+  background: rgba(17, 35, 47, 0.055);
+  color: #11232F;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-nav-item.is-active {
+  color: #F4F7F8;
+  background: rgba(255, 84, 50, 0.10);
+  border-left-color: rgba(255, 84, 50, 0.76);
+  box-shadow: inset 8px 0 18px rgba(111, 240, 232, 0.035);
+}
+
+.theme-light .modal.mod-settings .vertical-tab-nav-item.is-active {
+  color: #11232F;
+  background: #F7FAFB;
+  border-left-color: rgba(201, 74, 50, 0.78);
+  box-shadow: inset 8px 0 18px rgba(22, 123, 120, 0.055);
+}
+
+.theme-dark .modal.mod-settings .setting-item,
+.theme-light .modal.mod-settings .setting-item,
+.theme-dark .vertical-tab-content .setting-item,
+.theme-light .vertical-tab-content .setting-item,
+.theme-dark .community-modal .setting-item,
+.theme-light .community-modal .setting-item {
+  align-items: center;
+  min-height: 3.75rem;
+  margin: 0;
+  padding: 0.82rem 1rem;
+  border: 0;
+  border-bottom: 1px solid var(--background-modifier-border);
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.theme-dark .modal.mod-settings .setting-item,
+.theme-dark .vertical-tab-content .setting-item,
+.theme-dark .community-modal .setting-item {
+  background: rgba(18, 35, 45, 0.58);
+  border-bottom-color: rgba(41, 68, 82, 0.62);
+}
+
+.theme-light .modal.mod-settings .setting-item,
+.theme-light .vertical-tab-content .setting-item,
+.theme-light .community-modal .setting-item {
+  background: #F7FAFB;
+  border-bottom-color: #D3DDE2;
+}
+
+.theme-dark .modal.mod-settings .setting-item:hover {
+  background: rgba(24, 49, 63, 0.74);
+}
+
+.theme-light .modal.mod-settings .setting-item:hover {
+  background: #FFFFFF;
+}
+
+.theme-dark .modal.mod-settings .setting-item-heading,
+.theme-light .modal.mod-settings .setting-item-heading,
+.theme-dark .vertical-tab-content .setting-item-heading,
+.theme-light .vertical-tab-content .setting-item-heading,
+.theme-dark .community-modal .setting-item-heading,
+.theme-light .community-modal .setting-item-heading {
+  min-height: auto;
+  margin: 1.4rem 0 0.55rem;
+  padding: 0 0 0.28rem;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-route-muted) 28%, transparent);
+}
+
+.theme-dark .modal.mod-settings .setting-item-heading .setting-item-name,
+.theme-dark .vertical-tab-content .setting-item-heading .setting-item-name,
+.theme-light .modal.mod-settings .setting-item-heading .setting-item-name,
+.theme-light .vertical-tab-content .setting-item-heading .setting-item-name {
+  color: var(--trailmark-waypoint);
+  font-weight: 700;
+}
+
+.theme-dark .modal.mod-settings .setting-item-name,
+.theme-light .modal.mod-settings .setting-item-name {
+  line-height: 1.3;
+}
+
+.theme-dark .modal.mod-settings .setting-item-description,
+.theme-light .modal.mod-settings .setting-item-description {
+  max-width: 42rem;
+  line-height: 1.35;
+}
+
+.theme-dark .modal.mod-settings .setting-item-control,
+.theme-light .modal.mod-settings .setting-item-control {
+  gap: 0.5rem;
+}
+
+.theme-dark .modal.mod-settings select,
+.theme-dark .modal.mod-settings .dropdown,
+.theme-dark .modal.mod-settings input,
+.theme-dark .modal.mod-settings textarea,
+.theme-dark .modal.mod-settings button:not(.mod-warning),
+.theme-light .modal.mod-settings select,
+.theme-light .modal.mod-settings .dropdown,
+.theme-light .modal.mod-settings input,
+.theme-light .modal.mod-settings textarea,
+.theme-light .modal.mod-settings button:not(.mod-warning) {
+  min-height: 2.1rem;
+  border-radius: 6px;
+  box-shadow: none;
+}
+
+.theme-dark .modal.mod-settings select,
+.theme-dark .modal.mod-settings .dropdown,
+.theme-dark .modal.mod-settings input,
+.theme-dark .modal.mod-settings textarea,
+.theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
+  background: #0B151C;
+  color: #DCE6E9;
+  border-color: rgba(41, 68, 82, 0.86);
+}
+
+.theme-light .modal.mod-settings select,
+.theme-light .modal.mod-settings .dropdown,
+.theme-light .modal.mod-settings input,
+.theme-light .modal.mod-settings textarea,
+.theme-light .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
+  background: #FFFFFF;
+  color: #17232B;
+  border-color: #C6D2D8;
+}
+
+.theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning):hover {
+  background: #18313F;
+  border-color: rgba(111, 240, 232, 0.28);
+}
+
+.theme-light .modal.mod-settings button:not(.mod-cta):not(.mod-warning):hover {
+  background: #E8EEF1;
+  border-color: rgba(22, 123, 120, 0.28);
+}
+
+.theme-dark .modal.mod-settings button.mod-cta,
+.theme-dark .modal.mod-settings .mod-cta,
+.theme-light .modal.mod-settings button.mod-cta,
+.theme-light .modal.mod-settings .mod-cta {
+  border-radius: 6px;
+  background: var(--trailmark-harvest-orange);
+  border-color: var(--trailmark-harvest-orange);
+  color: #FFFFFF;
+}
+
+.theme-dark .modal.mod-settings .checkbox-container,
+.theme-light .modal.mod-settings .checkbox-container {
+  border-radius: 999px;
+  box-shadow: none;
+}
+
+.theme-dark .modal.mod-settings .checkbox-container.is-enabled,
+.theme-light .modal.mod-settings .checkbox-container.is-enabled {
+  background-color: var(--trailmark-harvest-orange);
+  border-color: var(--trailmark-harvest-orange);
+}
+
+/* Mobile/light folder pane: remove legacy beacon bar from active items. */
+.theme-light .nav-files-container .tree-item-self.is-active,
+.theme-light .nav-files-container .tree-item-self.nav-file-title.is-active,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title.is-active,
+.theme-light .nav-files-container .nav-folder-title.is-active,
+.theme-light .nav-files-container .nav-file-title.is-active {
+  border-left: 0;
+  border-right: 0;
+  background: #DDE7EB;
+  box-shadow:
+    inset 2px 0 0 rgba(22, 123, 120, 0.38),
+    inset 10px 0 18px rgba(22, 123, 120, 0.04);
+}
+
+.theme-light .nav-files-container .nav-file-title.is-active::before,
+.theme-light .nav-files-container .nav-folder-title.is-active::before,
+.theme-light .nav-files-container .tree-item-self.nav-file-title.is-active::before,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title.is-active::before {
+  content: none;
+  display: none;
+}
+
+/* Mobile light drawer picker: keep the bottom selector legible. */
+.theme-light.is-mobile .workspace-drawer,
+.theme-light.is-mobile .workspace-drawer-inner,
+.theme-light.is-mobile .workspace-drawer-active-tab-container,
+.theme-light.is-mobile .mobile-navbar,
+.theme-light.is-mobile .mobile-toolbar,
+.theme-light.is-mobile .mobile-tab-switcher,
+.theme-light.is-mobile .workspace-drawer-tab-option-item,
+.theme-light.is-mobile .workspace-drawer-ribbon-action,
+.theme-light.is-mobile .workspace-drawer-header,
+.is-mobile .theme-light .workspace-drawer-active-tab-container,
+.is-mobile .theme-light .workspace-drawer,
+.is-mobile .theme-light .workspace-drawer-inner,
+.is-mobile .theme-light .mobile-tab-switcher,
+.is-mobile .theme-light .mobile-navbar,
+.is-mobile .theme-light .mobile-toolbar,
+.is-mobile .theme-light .workspace-drawer-tab-option-item,
+.is-mobile .theme-light .workspace-drawer-ribbon-action,
+.is-mobile .theme-light .workspace-drawer-header {
+  color: #1B3240;
+  background: #F0F5F7;
+  background-color: #F0F5F7;
+  border-color: #CDD7DC;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.86),
+    0 8px 22px rgba(17, 35, 47, 0.13);
+}
+
+.theme-light.is-mobile .mobile-navbar .clickable-icon,
+.theme-light.is-mobile .mobile-toolbar .clickable-icon,
+.theme-light.is-mobile .mobile-tab-switcher .clickable-icon,
+.theme-light.is-mobile .workspace-drawer-tab-option-item,
+.theme-light.is-mobile .workspace-drawer-ribbon-action,
+.is-mobile .theme-light .mobile-navbar .clickable-icon,
+.is-mobile .theme-light .mobile-toolbar .clickable-icon,
+.is-mobile .theme-light .mobile-tab-switcher .clickable-icon,
+.is-mobile .theme-light .workspace-drawer-tab-option-item,
+.is-mobile .theme-light .workspace-drawer-ribbon-action {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+.theme-light.is-mobile .workspace-drawer-tab-option-item.is-active .clickable-icon,
+.theme-light.is-mobile .workspace-drawer-ribbon-action.is-active .clickable-icon,
+.theme-light.is-mobile .mobile-navbar .clickable-icon.is-active,
+.theme-light.is-mobile .mobile-toolbar .clickable-icon.is-active,
+.is-mobile .theme-light .workspace-drawer-tab-option-item.is-active .clickable-icon,
+.is-mobile .theme-light .workspace-drawer-ribbon-action.is-active .clickable-icon,
+.is-mobile .theme-light .mobile-navbar .clickable-icon.is-active,
+.is-mobile .theme-light .mobile-toolbar .clickable-icon.is-active {
+  color: #167B78;
+  fill: #167B78;
+  stroke: #167B78;
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-header,
+.theme-light.is-mobile .workspace-drawer-active-tab-title,
+.theme-light.is-mobile .workspace-drawer-active-tab-icon,
+.theme-light.is-mobile .workspace-drawer-active-tab-chevron,
+.theme-light.is-mobile .workspace-drawer-active-tab-container .clickable-icon,
+.is-mobile .theme-light .workspace-drawer-active-tab-header,
+.is-mobile .theme-light .workspace-drawer-active-tab-title,
+.is-mobile .theme-light .workspace-drawer-active-tab-icon,
+.is-mobile .theme-light .workspace-drawer-active-tab-chevron,
+.is-mobile .theme-light .workspace-drawer-active-tab-container .clickable-icon {
+  color: #1B3240;
+  fill: #1B3240;
+  stroke: #1B3240;
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-header,
+.theme-light.is-mobile .workspace-drawer-active-tab-container,
+.is-mobile .theme-light .workspace-drawer-active-tab-header,
+.is-mobile .theme-light .workspace-drawer-active-tab-container {
+  --background-secondary: #EEF4F6;
+  --background-secondary-alt: #E4ECEF;
+  --background-primary-alt: #F0F5F7;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #C9D5DA;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.82),
+    0 8px 18px rgba(17, 35, 47, 0.14);
+}
+
+body.theme-light.is-mobile .workspace-drawer-active-tab-container,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header,
+body.theme-light.is-mobile .mobile-navbar,
+body.theme-light.is-mobile .mobile-toolbar,
+body.theme-light.is-mobile .mobile-tab-switcher,
+.theme-light.is-mobile .workspace-drawer-active-tab-container,
+.theme-light.is-mobile .workspace-drawer-active-tab-header,
+.theme-light.is-mobile .mobile-navbar,
+.theme-light.is-mobile .mobile-toolbar,
+.theme-light.is-mobile .mobile-tab-switcher {
+  --background-secondary: #EEF4F6;
+  --background-secondary-alt: #E4ECEF;
+  --background-primary-alt: #F0F5F7;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #C9D5DA;
+}
+
+body.theme-light.is-mobile .workspace-drawer-active-tab-container *,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header *,
+body.theme-light.is-mobile .mobile-navbar .clickable-icon,
+body.theme-light.is-mobile .mobile-toolbar .clickable-icon,
+body.theme-light.is-mobile .mobile-tab-switcher .clickable-icon {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+body.theme-light.is-mobile .mobile-navbar .clickable-icon.is-active,
+body.theme-light.is-mobile .mobile-navbar .is-active > .clickable-icon,
+body.theme-light.is-mobile .mobile-toolbar .clickable-icon.is-active,
+body.theme-light.is-mobile .mobile-toolbar .is-active > .clickable-icon {
+  color: #167B78;
+  fill: #167B78;
+  stroke: #167B78;
+}
+
+body.theme-light.is-mobile .workspace-drawer,
+body.theme-light.is-mobile .workspace-drawer-inner,
+body.theme-light.is-mobile .workspace-drawer-active-tab-container,
+body.theme-light.is-mobile .workspace-drawer-header,
+body.theme-light.is-mobile .mobile-tab-switcher {
+  --background-primary: #E8EEF1;
+  --background-primary-alt: #F0F5F7;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+  background: #E8EEF1;
+  background-color: #E8EEF1;
+  border-color: #CDD7DC;
+  color: #1B3240;
+}
+
+body.theme-light.is-mobile .workspace-drawer-tab-option-item,
+body.theme-light.is-mobile .workspace-drawer-ribbon-action,
+body.theme-light.is-mobile .mobile-tab-switcher .workspace-drawer-tab-option-item,
+body.theme-light.is-mobile .mobile-tab-switcher .workspace-drawer-ribbon-action {
+  background: #E8EEF1;
+  background-color: #E8EEF1;
+  color: #536A74;
+  border-color: #CDD7DC;
+}
+
+body.theme-light.is-mobile .workspace-drawer-tab-option-item .clickable-icon,
+body.theme-light.is-mobile .workspace-drawer-ribbon-action .clickable-icon,
+body.theme-light.is-mobile .mobile-tab-switcher .clickable-icon {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+body.theme-light.is-mobile .workspace-drawer-tab-option-item.is-active,
+body.theme-light.is-mobile .workspace-drawer-ribbon-action.is-active {
+  background: #F6F9FA;
+  background-color: #F6F9FA;
+  color: #11232F;
+  border-bottom: 2px solid #B74430;
+}
+
+body.theme-light.is-mobile .workspace-drawer-tab-option-item.is-active .clickable-icon,
+body.theme-light.is-mobile .workspace-drawer-ribbon-action.is-active .clickable-icon {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+.theme-light .workspace-drawer.mod-left .workspace-drawer-active-tab-container,
+.theme-light .workspace-drawer.mod-right .workspace-drawer-active-tab-container,
+.theme-light .workspace-drawer.mod-left .workspace-drawer-active-tab-header,
+.theme-light .workspace-drawer.mod-right .workspace-drawer-active-tab-header,
+.theme-light .workspace-drawer-active-tab-container,
+.theme-light .workspace-drawer-active-tab-header {
+  --background-primary: #F0F5F7;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.86),
+    0 8px 18px rgba(17, 35, 47, 0.14);
+}
+
+.theme-light .workspace-drawer-active-tab-container .clickable-icon,
+.theme-light .workspace-drawer-active-tab-container .workspace-drawer-active-tab-icon,
+.theme-light .workspace-drawer-active-tab-container .workspace-drawer-active-tab-title,
+.theme-light .workspace-drawer-active-tab-container .workspace-drawer-active-tab-chevron,
+.theme-light .workspace-drawer-active-tab-header .clickable-icon,
+.theme-light .workspace-drawer-active-tab-header .workspace-drawer-active-tab-icon,
+.theme-light .workspace-drawer-active-tab-header .workspace-drawer-active-tab-title,
+.theme-light .workspace-drawer-active-tab-header .workspace-drawer-active-tab-chevron {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container,
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-container,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-header,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header {
+  --background-primary: #F0F5F7;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.86),
+    0 8px 18px rgba(17, 35, 47, 0.14);
+}
+
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container::before,
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container::after,
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header::before,
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header::after,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-container::before,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-container::after,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-header::before,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-header::after,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container::before,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container::after,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header::before,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header::after {
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+}
+
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container *,
+body.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header *,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-container *,
+body.is-mobile:not([data-theme='dark']) .workspace-drawer-active-tab-header *,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-container *,
+.is-mobile:not(.theme-dark) .workspace-drawer-active-tab-header * {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+/* Light-mode border repair: keep dark trail chrome from leaking into light surfaces. */
+.theme-light,
+body[data-theme='light'] {
+  --background-secondary: var(--trailmark-light-surface);
+  --background-secondary-alt: var(--trailmark-light-bg-subtle);
+  --background-modifier-border: #CDD7DC;
+  --border-color: #CDD7DC;
+  --titlebar-background: #E8EEF1;
+  --titlebar-background-focused: #E8EEF1;
+  --ribbon-background: #DDE7EB;
+}
+
+.theme-light .workspace-leaf.mod-active {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 0 1px rgba(205, 215, 220, 0.36);
+}
+
+.theme-light .view-header,
+.theme-light .workspace-tabs,
+.theme-light .workspace-tab-container,
+.theme-light .workspace-leaf-content,
+.theme-light .workspace-leaf-content[data-type],
+.theme-light .metadata-container,
+.theme-light .metadata-properties,
+.theme-light .callout,
+.theme-light .markdown-embed,
+.theme-light .modal,
+.theme-light .prompt,
+.theme-light .popover,
+.theme-light .menu,
+.theme-light .suggestion-container,
+.theme-light .search-result-container,
+.theme-light .setting-item,
+.theme-light .forge-health-dashboard,
+.theme-light .forge-modal .modal-content,
+.theme-light .forge-ms-panel,
+.theme-light .forge-restore-item,
+.theme-light .forge-health-issue-group,
+.theme-light .forge-health-issue,
+.theme-light .forge-health-metric,
+.theme-light .forge-field-order-item,
+.theme-light .forge-shape-fields,
+.theme-light .forge-ms-trigger {
+  border-color: #CDD7DC;
+}
+
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-right-split,
+.theme-light .workspace-leaf-resize-handle,
+.theme-light .workspace-sidedock-vault-profile,
+.theme-light .status-bar {
+  border-color: #CDD7DC;
+}
+
+.theme-light .titlebar,
+.theme-light .titlebar-button-container,
+.theme-light .titlebar-button-container.mod-left,
+.theme-light .workspace-tabs .workspace-tab-header-container,
+.theme-light .workspace-tab-header-container,
+.theme-light .workspace-sidedock-vault-profile,
+.theme-light .workspace-sidedock-vault-profile:hover,
+.theme-light .status-bar,
+body.theme-light .titlebar,
+body.theme-light .titlebar-button-container,
+body.theme-light .titlebar-button-container.mod-left,
+body.theme-light .workspace-tabs .workspace-tab-header-container,
+body.theme-light .workspace-tab-header-container,
+body.theme-light .workspace-sidedock-vault-profile,
+body.theme-light .workspace-sidedock-vault-profile:hover,
+body.theme-light .status-bar {
+  background: #E8EEF1;
+  background-color: #E8EEF1;
+  border-color: #CDD7DC;
+  color: #536A74;
+}
+
+.theme-light .workspace-ribbon,
+.theme-light .workspace-ribbon.mod-left,
+.theme-light .workspace-ribbon.mod-right,
+body.theme-light .workspace-ribbon,
+body.theme-light .workspace-ribbon.mod-left,
+body.theme-light .workspace-ribbon.mod-right {
+  background: #DDE7EB;
+  background-color: #DDE7EB;
+  border-color: #CDD7DC;
+  color: #536A74;
+}
+
+.theme-light .workspace-ribbon .clickable-icon,
+.theme-light .workspace-sidedock-vault-profile .clickable-icon,
+.theme-light .workspace-sidedock-vault-profile-name,
+.theme-light .workspace-sidedock-vault-profile-icon,
+body.theme-light .workspace-ribbon .clickable-icon,
+body.theme-light .workspace-sidedock-vault-profile .clickable-icon,
+body.theme-light .workspace-sidedock-vault-profile-name,
+body.theme-light .workspace-sidedock-vault-profile-icon {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+.theme-light .forge-health-section-header,
+.theme-light .forge-health-section-toggle,
+.theme-light .forge-health-section-status,
+.theme-light .forge-health-pill {
+  border-color: #BDD0D5;
+}
+
+.theme-light.is-mobile,
+body.theme-light.is-mobile,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) {
+  --background-primary: #F5F7F8;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --background-modifier-border: #CDD7DC;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-container,
+.theme-light.is-mobile .workspace-drawer-active-tab-header,
+body.theme-light.is-mobile .workspace-drawer-active-tab-container,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-container,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-header {
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.86),
+    0 8px 18px rgba(17, 35, 47, 0.14);
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-container *,
+.theme-light.is-mobile .workspace-drawer-active-tab-header *,
+body.theme-light.is-mobile .workspace-drawer-active-tab-container *,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header *,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-container *,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-header * {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+/* Mobile light active picker: fake-ID specificity for Obsidian mobile chrome. */
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) {
+  --mobile-sidebar-background: #E8EEF1;
+  --mobile-toolbar-background: #EEF4F6;
+  --mobile-navbar-background: #EEF4F6;
+  --mobile-tab-switcher-background: #EEF4F6;
+  --interactive-normal: #F6F9FA;
+  --interactive-hover: #E8EEF1;
+  --background-primary: #F5F7F8;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --background-modifier-border: #CDD7DC;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer,
+  .workspace-drawer-inner,
+  .workspace-drawer-header,
+  .workspace-drawer-active-tab-container,
+  .workspace-drawer-active-tab-header,
+  .workspace-drawer-active-tab-selector,
+  .workspace-drawer-active-tab-selector-container,
+  .workspace-drawer-tab-container,
+  .workspace-drawer-tab-option-container,
+  .workspace-drawer-tab-option-item,
+  .workspace-drawer-ribbon-action,
+  .mobile-navbar,
+  .mobile-toolbar,
+  .mobile-tab-switcher,
+  .mobile-tab-switcher-container
+) {
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-container::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-container::after,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-header::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-header::after,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .mobile-tab-switcher::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .mobile-tab-switcher::after {
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-tab-option-item.is-active,
+  .workspace-drawer-ribbon-action.is-active,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active
+) {
+  color: #11232F;
+  background: #F6F9FA;
+  background-color: #F6F9FA;
+  border-color: #C9D5DA;
+  box-shadow:
+    inset 0 -2px 0 rgba(201, 74, 50, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-active-tab-container *,
+  .workspace-drawer-active-tab-header *,
+  .workspace-drawer-tab-option-item *,
+  .workspace-drawer-ribbon-action *,
+  .mobile-navbar .clickable-icon,
+  .mobile-toolbar .clickable-icon,
+  .mobile-tab-switcher .clickable-icon
+) {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-tab-option-item.is-active *,
+  .workspace-drawer-ribbon-action.is-active *,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active > .clickable-icon,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active > .clickable-icon,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active > .clickable-icon
+) {
+  color: #167B78;
+  fill: #167B78;
+  stroke: #167B78;
 }

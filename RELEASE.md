@@ -4,6 +4,25 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.12
+
+- Ported the remaining standard parity layer into Trailmark while preserving the Trailmark palette.
+- Added a Trailmark identity layer with winding route gradients, waypoint dots, and trail-edge active states.
+- Added stronger path cues with quiet path gutters, dashed folder trails, and table row route markers while avoiding noisy page texture.
+- Added a few very muted winding-trail cues on H3s, blockquotes, active tabs, and folder waypoints.
+- Replaced the H1 dot-and-rail marker with a quiet trailhead underline so headings feel less beacon-like.
+- Repaired the light-mode folder pane with a cleaner fog surface, no folder waypoint dots, calmer rails, and clearer file/folder contrast.
+- Added a Trailmark-specific settings pass: cleaner map-like settings shell, route-edge active tabs, flatter rows, and calmer controls without copying Night Ridge CSS.
+- Forced final rendered H1 rules to remove stale left rails, and improved dark-mode Mermaid label contrast.
+- Removed legacy mobile/light folder active beacon bars and added explicit light-mode Mermaid label contrast.
+- Removed all Mermaid overrides to restore native SVG label positioning, and matched Night Ridge's no-`!important` mobile drawer cascade for the light picker.
+- Adjusted light mobile drawer picker colors for the actual dark picker surface without changing selectors or layout.
+- Restored muted light-mode folder depth colors and slim folder identifier bars without bringing back the heavy active beacon bar.
+- Added callout title tabs, nested-callout restraint, collapsed-callout waypoint markers, and typed Live Preview callout gutters.
+- Added Forge current-note title marker support for stable `data-status`, `data-current-note-status`, and `data-forge-current-note-status` hooks.
+- Added inline title waypoint polish, backlink/search waypoint ticks, hover preview framing, command palette trail-edge selection, and tab/status bar refinements.
+- Documented the reference standard checklist in the README: modes, headings, folders, Forge, callouts, Dataview, search, graph, and metadata.
+
 ### 0.1.11
 
 - Added Forge Health `data-status` hooks so headings, status badges, section header tint, and section borders follow good, warning, critical, and muted states.

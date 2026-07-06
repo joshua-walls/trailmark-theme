@@ -10,6 +10,20 @@
   --trailmark-fog: #F5F7F8;
   --trailmark-cloud: #FFFFFF;
   --trailmark-black: #111820;
+  --trailmark-copper: #C94A32;
+  --trailmark-canyon: #B74430;
+  --trailmark-clay: #D86147;
+  --trailmark-campfire: #FF8A70;
+  --trailmark-route: #167B78;
+  --trailmark-route-muted-base: #456C7D;
+  --trailmark-route-muted: var(--trailmark-route-muted-base);
+  --trailmark-route-soft: #5F91A5;
+  --trailmark-route-pale: #9DC8D4;
+  --trailmark-seafoam-soft: #A8FFF8;
+  --trailmark-stone: #9DAEB6;
+  --trailmark-stone-muted: #7896A3;
+  --trailmark-trail-brown: #8A4E16;
+  --trailmark-trail-olive: #6D5E1E;
 
   --trailmark-light-bg: #F5F7F8;
   --trailmark-light-bg-subtle: #EEF1F3;
@@ -17,6 +31,12 @@
   --trailmark-light-surface-alt: #F9FAFB;
   --trailmark-light-border: #D7DEE3;
   --trailmark-light-text-muted: #5B6670;
+  --trailmark-light-chrome: #E8EEF1;
+  --trailmark-light-chrome-subtle: #EEF4F6;
+  --trailmark-light-chrome-border: #CDD7DC;
+  --trailmark-light-ink: #1B3240;
+  --trailmark-light-ink-muted: #536A74;
+  --trailmark-light-file: #415761;
 
   --trailmark-dark-bg: #071016;
   --trailmark-dark-bg-subtle: #0B151C;
@@ -25,6 +45,8 @@
   --trailmark-dark-border: #294452;
   --trailmark-dark-text-muted: #B8C2C8;
   --trailmark-dark-nav-bg: #081119;
+  --trailmark-dark-text: #DCE6E9;
+  --trailmark-dark-file: #C4D0D5;
 
   --trailmark-radius-s: 4px;
   --trailmark-radius-m: 6px;
@@ -96,6 +118,13 @@ body[data-theme='dark'] {
   --nav-item-background-hover: rgba(255,255,255,0.08);
   --nav-item-background-active: var(--trailmark-cloud);
   --nav-item-color-active: var(--trailmark-moonstone);
+  --graph-text: var(--trailmark-light-text-muted);
+  --graph-line: rgba(17, 35, 47, 0.2);
+  --graph-node: rgba(201, 74, 50, 0.62);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: #167B78;
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
 
   --h1-color: var(--text-title-h1);
   --h2-color: var(--text-title-h2);
@@ -143,7 +172,7 @@ body[data-theme='dark'] {
   --text-faint: #7F929B;
   --text-title-h1: var(--trailmark-cloud);
   --text-title-h2: #F4F7F8;
-  --text-title-h3: #DCE6E9;
+  --text-title-h3: var(--trailmark-dark-text);
   --text-title-h4: #B8C4CA;
   --text-title-h5: #B8C4CA;
   --text-title-h6: #7F929B;
@@ -168,6 +197,13 @@ body[data-theme='dark'] {
   --nav-item-background-hover: rgba(255,255,255,0.08);
   --nav-item-background-active: var(--trailmark-dark-surface-alt);
   --nav-item-color-active: var(--trailmark-cloud);
+  --graph-text: var(--trailmark-dark-text-muted);
+  --graph-line: rgba(184, 196, 202, 0.22);
+  --graph-node: rgba(255, 84, 50, 0.72);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: var(--trailmark-seafoam);
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
 
   --h1-color: var(--text-title-h1);
   --h2-color: var(--text-title-h2);
@@ -484,10 +520,6 @@ body:not(.is-grabbing) .nav-folder-title:hover {
   color: var(--text-normal);
 }
 
-.graph-view.color-line {
-  color: var(--text-accent);
-}
-
 .markdown-embed,
 .markdown-preview-view .markdown-embed .markdown-embed-content {
   background: var(--background-primary-alt);
@@ -659,7 +691,7 @@ body[data-theme='light'] {
 .theme-dark h2,
 .theme-dark .cm-header-2,
 .theme-dark .markdown-preview-view h2 {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark h3,
@@ -671,7 +703,7 @@ body[data-theme='light'] {
 .theme-dark h4,
 .theme-dark .cm-header-4,
 .theme-dark .markdown-preview-view h4 {
-  color: #9DAEB6;
+  color: var(--trailmark-stone);
 }
 
 .theme-dark h5,
@@ -750,16 +782,16 @@ body[data-theme='dark'] {
   --background-modifier-hover: #18313F;
   --background-modifier-active-hover: #1E3A49;
 
-  --text-normal: #DCE6E9;
-  --text-muted: #9DAEB6;
+  --text-normal: var(--trailmark-dark-text);
+  --text-muted: var(--trailmark-stone);
   --text-faint: #6F838D;
   --text-accent: #FF5432;
   --text-accent-hover: #FF7259;
 
   --h1-color: #F4F7F8;
-  --h2-color: #DCE6E9;
+  --h2-color: var(--trailmark-dark-text);
   --h3-color: #B8C4CA;
-  --h4-color: #9DAEB6;
+  --h4-color: var(--trailmark-stone);
   --h5-color: #8CA0A9;
   --h6-color: #6F838D;
   --inline-title-color: #F4F7F8;
@@ -817,37 +849,17 @@ body[data-theme='dark'] {
 .theme-dark .metadata-property-key-input,
 .theme-dark .metadata-property-icon {
   background: transparent;
-  color: #9DAEB6;
+  color: var(--trailmark-stone);
 }
 
 .theme-dark .metadata-property-value {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .metadata-container {
   border: 1px solid #294452;
   border-radius: 6px;
   padding: 10px 12px;
-}
-
-.theme-dark .graph-view.color-line,
-.theme-dark .graph-view.color-arrow {
-  color: rgba(255, 84, 50, 0.5);
-}
-
-.theme-dark .graph-view.color-fill,
-.theme-dark .graph-view.color-circle,
-.theme-dark .graph-view.color-fill-highlight {
-  color: #FF5432;
-}
-
-.theme-dark .graph-view.color-text {
-  color: #B8C4CA;
-}
-
-.theme-dark .graph-view.color-fill-tag,
-.theme-dark .graph-view.color-fill-attachment {
-  color: #6F838D;
 }
 
 .theme-dark .internal-link,
@@ -862,14 +874,14 @@ body[data-theme='dark'] {
 .theme-dark .external-link,
 .theme-dark .cm-link,
 .theme-dark .cm-url {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-dark .internal-link:hover,
 .theme-dark .cm-hmd-internal-link:hover,
 .theme-dark .markdown-rendered .internal-link:hover,
 .theme-dark .markdown-preview-view .internal-link:hover {
-  color: #A8FFF8;
+  color: var(--trailmark-seafoam-soft);
 }
 
 .theme-dark a:not(.internal-link):not(.tag):hover,
@@ -910,20 +922,20 @@ body[data-theme='dark'] {
 .theme-dark .tree-item-self.nav-file-title,
 .theme-dark .nav-file-title .nav-file-title-content,
 .theme-dark .tree-item-self.nav-file-title .tree-item-inner {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .nav-folder-title,
 .theme-dark .tree-item-self.nav-folder-title,
 .theme-dark .nav-folder-title .nav-folder-title-content,
 .theme-dark .tree-item-self.nav-folder-title .tree-item-inner {
-  color: #9DAEB6;
+  color: var(--trailmark-stone);
 }
 
 .theme-dark .nav-folder-title:hover,
 .theme-dark .nav-file-title:hover,
 .theme-dark .tree-item-self:hover {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .tree-item-self.nav-file-title.is-active,
@@ -960,17 +972,17 @@ body[data-theme='dark'] {
 .theme-dark .titlebar,
 .theme-dark .workspace-sidedock-vault-profile {
   background: #0B141A;
-  color: #9DAEB6;
+  color: var(--trailmark-stone);
 }
 
 /* Final dark tuning: graph and headings need explicit CM6/graph overrides. */
 .theme-dark {
   --h1-color: #FF5432;
   --h2-color: #6FF0E8;
-  --h3-color: #5F91A5;
-  --h4-color: #FF8A70;
-  --h5-color: #A8FFF8;
-  --h6-color: #DCE6E9;
+  --h3-color: var(--trailmark-route-soft);
+  --h4-color: var(--trailmark-campfire);
+  --h5-color: var(--trailmark-seafoam-soft);
+  --h6-color: var(--trailmark-dark-text);
 }
 
 .theme-dark .markdown-preview-view h1,
@@ -996,7 +1008,7 @@ body[data-theme='dark'] {
 .theme-dark .cm-header-3,
 .theme-dark .cm-line.HyperMD-header-3,
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-3 {
-  color: #5F91A5;
+  color: var(--trailmark-route-soft);
 }
 
 .theme-dark .markdown-preview-view h4,
@@ -1004,7 +1016,7 @@ body[data-theme='dark'] {
 .theme-dark .cm-header-4,
 .theme-dark .cm-line.HyperMD-header-4,
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-4 {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-dark .markdown-preview-view h5,
@@ -1012,7 +1024,7 @@ body[data-theme='dark'] {
 .theme-dark .cm-header-5,
 .theme-dark .cm-line.HyperMD-header-5,
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-5 {
-  color: #A8FFF8;
+  color: var(--trailmark-seafoam-soft);
   text-transform: none;
 }
 
@@ -1021,40 +1033,11 @@ body[data-theme='dark'] {
 .theme-dark .cm-header-6,
 .theme-dark .cm-line.HyperMD-header-6,
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-6 {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .markdown-source-view.mod-cm6 .cm-formatting-header {
   color: #FF5432;
-}
-
-.theme-dark .graph-view.color-line,
-.theme-dark .graph-view.color-arrow,
-.theme-dark .graph-view.color-line-highlight {
-  color: rgba(184, 196, 202, 0.22);
-}
-
-.theme-dark .graph-view.color-circle,
-.theme-dark .graph-view.color-fill {
-  color: rgba(255, 84, 50, 0.72);
-}
-
-.theme-dark .graph-view.color-line-highlight,
-.theme-dark .graph-view.color-fill-highlight {
-  color: #6FF0E8;
-}
-
-.theme-dark .graph-view.color-fill-tag {
-  color: #FF5432;
-}
-
-.theme-dark .graph-view.color-fill-attachment,
-.theme-dark .graph-view.color-fill-unresolved {
-  color: #7896A3;
-}
-
-.theme-dark .graph-view.color-text {
-  color: #B8C4CA;
 }
 
 .theme-dark .workspace-leaf-content[data-type='graph'] .view-content,
@@ -1070,7 +1053,7 @@ body[data-theme='dark'] {
 
 .theme-dark .markdown-source-view.mod-cm6 .cm-link,
 .theme-dark .markdown-source-view.mod-cm6 .cm-url {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-light .markdown-source-view.mod-cm6 .cm-hmd-internal-link,
@@ -1356,25 +1339,6 @@ body[data-theme='light'] {
   border-color: #CDD7DC;
 }
 
-.theme-light .graph-view.color-line,
-.theme-light .graph-view.color-arrow,
-.theme-light .graph-view.color-line-highlight {
-  color: rgba(17, 35, 47, 0.2);
-}
-
-.theme-light .graph-view.color-circle,
-.theme-light .graph-view.color-fill {
-  color: rgba(201, 74, 50, 0.62);
-}
-
-.theme-light .graph-view.color-fill-highlight {
-  color: #167B78;
-}
-
-.theme-light .graph-view.color-text {
-  color: #53646E;
-}
-
 .theme-light .workspace-leaf-content[data-type='graph'] .view-content,
 .theme-light .workspace-leaf-content[data-type='localgraph'] .view-content {
   background: #F6F8F9;
@@ -1418,7 +1382,7 @@ body[data-theme='light'] {
 .theme-dark .markdown-rendered th,
 .theme-dark .markdown-preview-view th {
   background: #11232F;
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
   border-color: #294452;
   border-bottom: 2px solid #FF5432;
 }
@@ -1521,10 +1485,10 @@ body[data-theme='light'] {
 
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-1 { color: #FF5432; }
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-2 { color: #6FF0E8; }
-.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 { color: #5F91A5; }
-.theme-dark .markdown-source-view.mod-cm6 .cm-header-4 { color: #FF8A70; }
-.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 { color: #A8FFF8; }
-.theme-dark .markdown-source-view.mod-cm6 .cm-header-6 { color: #DCE6E9; }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 { color: var(--trailmark-route-soft); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-4 { color: var(--trailmark-campfire); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 { color: var(--trailmark-seafoam-soft); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-6 { color: var(--trailmark-dark-text); }
 
 .theme-light .markdown-source-view.mod-cm6 .cm-header-1 { color: #C94A32; }
 .theme-light .markdown-source-view.mod-cm6 .cm-header-2 { color: #167B78; }
@@ -1537,7 +1501,7 @@ body[data-theme='light'] {
 .theme-dark .modal.mod-settings,
 .theme-dark .modal.mod-settings .modal-content {
   background: #071016;
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .modal.mod-settings .vertical-tab-header {
@@ -1570,7 +1534,7 @@ body[data-theme='light'] {
 }
 
 .theme-dark .modal.mod-settings .setting-item-description {
-  color: #9DAEB6;
+  color: var(--trailmark-stone);
 }
 
 .theme-dark .modal.mod-settings .setting-item {
@@ -1587,7 +1551,7 @@ body[data-theme='light'] {
 .theme-dark .modal.mod-settings h2,
 .theme-dark .modal.mod-settings h3,
 .theme-dark .modal.mod-settings .setting-item-heading {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
   border: 0;
   padding-left: 0;
 }
@@ -1597,14 +1561,14 @@ body[data-theme='light'] {
 .theme-dark .modal.mod-settings input,
 .theme-dark .modal.mod-settings textarea {
   background: #0B141A;
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
   border: 1px solid #294452;
   box-shadow: none;
 }
 
 .theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
   background: #0B141A;
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
   border: 1px solid #294452;
 }
 
@@ -1646,7 +1610,7 @@ body[data-theme='light'] {
   margin-top: 18px;
   padding: 6px 0;
   background: transparent;
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
   border-bottom: 1px solid #294452;
 }
 
@@ -1747,7 +1711,7 @@ body[data-theme='light'] {
 .theme-dark code:not(pre code),
 .theme-dark .cm-inline-code {
   background: #132631;
-  color: #A8FFF8;
+  color: var(--trailmark-seafoam-soft);
   border: 1px solid #294452;
   border-radius: 4px;
   padding: 0.08em 0.32em;
@@ -2078,19 +2042,19 @@ body[data-theme='light'] {
 .markdown-rendered li[data-task="/"] > input,
 .markdown-preview-view li[data-task="/"] > input { border-color: #6FF0E8; }
 .markdown-rendered li[data-task="-"] > input,
-.markdown-preview-view li[data-task="-"] > input { border-color: #7896A3; }
+.markdown-preview-view li[data-task="-"] > input { border-color: var(--trailmark-stone-muted); }
 .markdown-rendered li[data-task=">"] > input,
-.markdown-preview-view li[data-task=">"] > input { border-color: #FF8A70; }
+.markdown-preview-view li[data-task=">"] > input { border-color: var(--trailmark-campfire); }
 .markdown-rendered li[data-task="?"] > input,
-.markdown-preview-view li[data-task="?"] > input { border-color: #A8FFF8; }
+.markdown-preview-view li[data-task="?"] > input { border-color: var(--trailmark-seafoam-soft); }
 .markdown-rendered li[data-task="!"] > input,
 .markdown-preview-view li[data-task="!"] > input { border-color: #FF5432; }
 .markdown-rendered li[data-task="*"] > input,
-.markdown-preview-view li[data-task="*"] > input { border-color: #FF8A70; }
+.markdown-preview-view li[data-task="*"] > input { border-color: var(--trailmark-campfire); }
 .markdown-rendered li[data-task="i"] > input,
 .markdown-preview-view li[data-task="i"] > input { border-color: #6FF0E8; }
 .markdown-rendered li[data-task="I"] > input,
-.markdown-preview-view li[data-task="I"] > input { border-color: #A8FFF8; }
+.markdown-preview-view li[data-task="I"] > input { border-color: var(--trailmark-seafoam-soft); }
 .markdown-rendered li[data-task="p"] > input,
 .markdown-rendered li[data-task="w"] > input,
 .markdown-preview-view li[data-task="p"] > input,
@@ -2223,7 +2187,7 @@ body[data-theme='light'] {
 }
 
 .theme-dark .dataview-error-message {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-light .dataview-error-message {
@@ -2265,7 +2229,7 @@ body[data-theme='light'] {
 .theme-dark .forge-health-section-status.is-good,
 .theme-dark .forge-count-changed,
 .theme-dark .forge-success-msg {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-light .forge-health-header h2,
@@ -2278,11 +2242,11 @@ body[data-theme='light'] {
 }
 
 .theme-dark .forge-health-header h2 {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-dark .forge-health-section-header h3 {
-  color: #9DC8D4;
+  color: var(--trailmark-route-pale);
 }
 
 .theme-light .forge-health-header h2 {
@@ -2294,7 +2258,7 @@ body[data-theme='light'] {
 }
 
 .theme-dark .forge-health-section-toggle {
-  color: #9DC8D4;
+  color: var(--trailmark-route-pale);
 }
 
 .theme-light .forge-health-section-toggle {
@@ -2361,6 +2325,13 @@ body[data-theme='light'] {
   --pre-code: var(--trailmark-light-surface);
   --nav-item-background-active: var(--trailmark-light-surface);
   --nav-item-color-active: var(--trailmark-moonstone);
+  --graph-text: var(--trailmark-light-text-muted);
+  --graph-line: rgba(17, 35, 47, 0.2);
+  --graph-node: rgba(201, 74, 50, 0.62);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: #167B78;
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
 }
 
 .theme-dark,
@@ -2401,6 +2372,13 @@ body[data-theme='dark'] {
   --pre-code: var(--trailmark-dark-bg-subtle);
   --nav-item-background-active: var(--trailmark-dark-surface-alt);
   --nav-item-color-active: var(--trailmark-cloud);
+  --graph-text: var(--trailmark-dark-text-muted);
+  --graph-line: rgba(184, 196, 202, 0.22);
+  --graph-node: rgba(255, 84, 50, 0.72);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: var(--trailmark-seafoam);
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
 }
 
 .theme-light .view-header,
@@ -2529,7 +2507,7 @@ body[data-theme='dark'] {
 .theme-dark .cm-header-3,
 .theme-dark .cm-line.HyperMD-header-3,
 .theme-dark .markdown-source-view.mod-cm6 .cm-header-3 {
-  color: #5F91A5;
+  color: var(--trailmark-route-soft);
 }
 
 .theme-light h4,
@@ -2557,21 +2535,21 @@ body[data-theme='dark'] {
 .theme-dark .markdown-preview-view h4,
 .theme-dark .markdown-rendered h4,
 .theme-dark .cm-header-4 {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-dark h5,
 .theme-dark .markdown-preview-view h5,
 .theme-dark .markdown-rendered h5,
 .theme-dark .cm-header-5 {
-  color: #A8FFF8;
+  color: var(--trailmark-seafoam-soft);
 }
 
 .theme-dark h6,
 .theme-dark .markdown-preview-view h6,
 .theme-dark .markdown-rendered h6,
 .theme-dark .cm-header-6 {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
 }
 
 .theme-light .tree-item-self.nav-file-title.is-active,
@@ -2645,7 +2623,7 @@ body[data-theme='dark'] {
 
 .theme-dark .dataview.table-view-table th {
   background: var(--trailmark-dark-nav-bg);
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-light .dataview.table-view-table th {
@@ -2727,7 +2705,7 @@ body[data-theme='dark'] {
 .theme-dark .forge-health-dashboard {
   --forge-health-good: var(--trailmark-seafoam);
   --forge-health-warning: #FFB36A;
-  --forge-health-critical: #FF8A70;
+  --forge-health-critical: var(--trailmark-campfire);
   --forge-health-muted: var(--text-muted);
 }
 
@@ -2777,7 +2755,7 @@ body[data-theme='dark'] {
 
 .theme-dark .forge-health-header h1,
 .theme-dark .forge-health-header h2 {
-  color: #FF8A70;
+  color: var(--trailmark-campfire);
 }
 
 .theme-light .forge-health-header h1,
@@ -2787,7 +2765,7 @@ body[data-theme='dark'] {
 
 .theme-dark .forge-health-section-header h2,
 .theme-dark .forge-health-section-header h3 {
-  color: #9DC8D4;
+  color: var(--trailmark-route-pale);
 }
 
 .theme-light .forge-health-section-header h2,
@@ -2843,7 +2821,7 @@ body[data-theme='dark'] {
 .theme-dark .forge-health-issue-group-count[data-severity="critical"] {
   background: rgba(255, 84, 50, 0.12);
   border-color: rgba(255, 84, 50, 0.58);
-  color: var(--forge-health-status-color, #FF8A70);
+  color: var(--forge-health-status-color, var(--trailmark-campfire));
 }
 
 .theme-light :is(.forge-health-section-status, .forge-health-pill)[data-status="critical"],
@@ -3063,11 +3041,11 @@ body[data-theme='dark'] {
 .theme-dark .modal.mod-settings .vertical-tab-content,
 .theme-dark .modal.mod-settings .vertical-tab-content-container,
 .theme-dark .modal.mod-settings .settings-container {
-  background: #02070B;
+  background: color-mix(in srgb, var(--trailmark-dark-bg) 76%, #000);
 }
 
 .theme-dark .modal.mod-settings .vertical-tab-content > div:not(.setting-item):not(.setting-item-heading) {
-  background: #071923;
+  background: var(--trailmark-dark-bg);
   border: 0;
   border-radius: 28px;
   box-shadow: none;
@@ -3100,9 +3078,9 @@ body[data-theme='dark'] {
 .theme-dark .modal.mod-settings input,
 .theme-dark .modal.mod-settings textarea,
 .theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
-  background: #03101A;
-  border-color: #102C38;
-  color: #DCE6E9;
+  background: var(--trailmark-dark-bg-subtle);
+  border-color: var(--trailmark-dark-border);
+  color: var(--trailmark-dark-text);
 }
 
 .theme-dark .modal.mod-settings button.mod-cta,
@@ -3114,13 +3092,13 @@ body[data-theme='dark'] {
 }
 
 .theme-dark .modal.mod-settings .checkbox-container {
-  background-color: #12333D;
-  border-color: #102C38;
+  background-color: var(--trailmark-dark-surface-alt);
+  border-color: var(--trailmark-dark-border);
   border-radius: 999px;
 }
 
 .theme-dark .modal.mod-settings .setting-item-heading {
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
   margin-top: 18px;
   border-bottom: 0;
 }
@@ -3163,7 +3141,7 @@ body[data-theme='dark'] {
 }
 
 .theme-dark .nav-files-container {
-  --trailmark-folder-depth-color: #FF8A70;
+  --trailmark-folder-depth-color: var(--trailmark-campfire);
 }
 
 .theme-dark .nav-files-container .nav-folder-title,
@@ -3175,7 +3153,7 @@ body[data-theme='dark'] {
 
 .theme-dark .nav-files-container .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children {
-  --trailmark-folder-depth-color: #6FF0E8;
+  --trailmark-folder-depth-color: var(--trailmark-seafoam);
   border-left-width: 1px;
   border-left-style: solid;
   border-left-color: rgba(255, 138, 112, 0.34);
@@ -3183,43 +3161,43 @@ body[data-theme='dark'] {
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #5F91A5;
+  --trailmark-folder-depth-color: var(--trailmark-route-soft);
   border-left-color: rgba(111, 240, 232, 0.30);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #FF5432;
+  --trailmark-folder-depth-color: var(--trailmark-harvest-orange);
   border-left-color: rgba(95, 145, 165, 0.32);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #A8FFF8;
+  --trailmark-folder-depth-color: var(--trailmark-seafoam-soft);
   border-left-color: rgba(255, 84, 50, 0.30);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #9DAEB6;
+  --trailmark-folder-depth-color: var(--trailmark-stone);
   border-left-color: rgba(168, 255, 248, 0.28);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #FF8A70;
+  --trailmark-folder-depth-color: var(--trailmark-campfire);
   border-left-color: rgba(157, 174, 182, 0.30);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #6FF0E8;
+  --trailmark-folder-depth-color: var(--trailmark-seafoam);
   border-left-color: rgba(255, 138, 112, 0.34);
 }
 
 .theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #5F91A5;
+  --trailmark-folder-depth-color: var(--trailmark-route-soft);
   border-left-color: rgba(111, 240, 232, 0.30);
 }
 
@@ -3227,7 +3205,7 @@ body[data-theme='dark'] {
 .theme-dark .nav-files-container .tree-item-self.nav-file-title,
 .theme-dark .nav-files-container .nav-file-title .nav-file-title-content,
 .theme-dark .nav-files-container .tree-item-self.nav-file-title .tree-item-inner {
-  color: #C4D0D5;
+  color: var(--trailmark-dark-file);
 }
 
 .theme-dark .workspace-leaf.mod-active {
@@ -3241,30 +3219,6 @@ body[data-theme='dark'] {
   border-bottom-color: rgba(111, 240, 232, 0.38);
 }
 
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-line,
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-arrow,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-line,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-arrow {
-  color: #132630;
-}
-
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-fill,
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-circle,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-fill,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-circle {
-  color: #245D63;
-}
-
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-fill-tag,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-fill-tag {
-  color: #4B7888;
-}
-
-.theme-dark .workspace-leaf-content[data-type='graph'] .graph-view.color-fill-attachment,
-.theme-dark .workspace-leaf-content[data-type='localgraph'] .graph-view.color-fill-attachment {
-  color: #4F6470;
-}
-
 .theme-dark .metadata-properties {
   background: #08141D;
   border-color: #263A45;
@@ -3273,7 +3227,7 @@ body[data-theme='dark'] {
     0 0 0 1px rgba(5, 8, 12, 0.72);
 }
 
-/* Mermaid: CSS-only control, using fake-ID specificity without !important. */
+/* Mermaid: CSS-only control, using fake-ID specificity for SVG internals. */
 .theme-dark .mermaid,
 .theme-dark .mermaid svg,
 .theme-light .mermaid,
@@ -3385,8 +3339,8 @@ body[data-theme='dark'] {
 body[data-theme='dark'] {
   --trailmark-signal-primary: var(--trailmark-seafoam);
   --trailmark-signal-action: var(--trailmark-harvest-orange);
-  --trailmark-signal-support: #5F91A5;
-  --trailmark-signal-danger: #FF8A70;
+  --trailmark-signal-support: var(--trailmark-route-soft);
+  --trailmark-signal-danger: var(--trailmark-campfire);
   --trailmark-signal-muted: #8EA1AA;
   --trailmark-callout-signal: var(--trailmark-signal-action);
   --trailmark-current-note-title-signal: var(--trailmark-seafoam);
@@ -3396,7 +3350,7 @@ body[data-theme='dark'] {
 body[data-theme='light'] {
   --trailmark-signal-primary: #167B78;
   --trailmark-signal-action: var(--trailmark-harvest-orange);
-  --trailmark-signal-support: #456C7D;
+  --trailmark-signal-support: var(--trailmark-route-muted);
   --trailmark-signal-danger: #C94A32;
   --trailmark-signal-muted: #647784;
   --trailmark-callout-signal: var(--trailmark-signal-action);
@@ -3467,31 +3421,49 @@ body[data-theme='light'] {
 }
 
 .theme-dark .callout[data-callout='warning'],
+.theme-dark .callout[data-callout='caution'],
 .theme-dark .callout[data-callout='question'],
+.theme-dark .callout[data-callout='help'],
+.theme-dark .callout[data-callout='faq'],
 .theme-dark .callout[data-callout='attention'],
 .theme-light .callout[data-callout='warning'],
+.theme-light .callout[data-callout='caution'],
 .theme-light .callout[data-callout='question'],
+.theme-light .callout[data-callout='help'],
+.theme-light .callout[data-callout='faq'],
 .theme-light .callout[data-callout='attention'] {
   --trailmark-callout-signal: var(--trailmark-signal-action);
 }
 
 .theme-dark .callout[data-callout='danger'],
 .theme-dark .callout[data-callout='error'],
+.theme-dark .callout[data-callout='fail'],
 .theme-dark .callout[data-callout='failure'],
+.theme-dark .callout[data-callout='missing'],
 .theme-dark .callout[data-callout='bug'],
 .theme-light .callout[data-callout='danger'],
 .theme-light .callout[data-callout='error'],
+.theme-light .callout[data-callout='fail'],
 .theme-light .callout[data-callout='failure'],
+.theme-light .callout[data-callout='missing'],
 .theme-light .callout[data-callout='bug'] {
   --trailmark-callout-signal: var(--trailmark-signal-danger);
 }
 
+.theme-dark .callout[data-callout='default'],
 .theme-dark .callout[data-callout='note'],
 .theme-dark .callout[data-callout='abstract'],
 .theme-dark .callout[data-callout='summary'],
+.theme-dark .callout[data-callout='tldr'],
+.theme-dark .callout[data-callout='example'],
+.theme-dark .callout[data-callout='important'],
+.theme-light .callout[data-callout='default'],
 .theme-light .callout[data-callout='note'],
 .theme-light .callout[data-callout='abstract'],
-.theme-light .callout[data-callout='summary'] {
+.theme-light .callout[data-callout='summary'],
+.theme-light .callout[data-callout='tldr'],
+.theme-light .callout[data-callout='example'],
+.theme-light .callout[data-callout='important'] {
   --trailmark-callout-signal: var(--trailmark-signal-muted);
 }
 
@@ -3567,44 +3539,34 @@ body[data-theme='light'] {
   text-shadow: none;
 }
 
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='info' i], .cm-callout-info, .cm-hmd-callout-info),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='tip' i], .cm-callout-tip, .cm-hmd-callout-tip),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='hint' i], .cm-callout-hint, .cm-hmd-callout-hint),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='info' i], .cm-callout-info, .cm-hmd-callout-info),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='tip' i], .cm-callout-tip, .cm-hmd-callout-tip),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='hint' i], .cm-callout-hint, .cm-hmd-callout-hint) {
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-info, .cm-callout-tip, .cm-callout-hint, .cm-hmd-callout-info, .cm-hmd-callout-tip, .cm-hmd-callout-hint),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-info, .cm-callout-tip, .cm-callout-hint, .cm-hmd-callout-info, .cm-hmd-callout-tip, .cm-hmd-callout-hint) {
   border-left-color: color-mix(in srgb, var(--trailmark-signal-primary) 48%, transparent);
 }
 
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='success' i], .cm-callout-success, .cm-hmd-callout-success),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='check' i], .cm-callout-check, .cm-hmd-callout-check),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='done' i], .cm-callout-done, .cm-hmd-callout-done),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='todo' i], .cm-callout-todo, .cm-hmd-callout-todo),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='success' i], .cm-callout-success, .cm-hmd-callout-success),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='check' i], .cm-callout-check, .cm-hmd-callout-check),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='done' i], .cm-callout-done, .cm-hmd-callout-done),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='todo' i], .cm-callout-todo, .cm-hmd-callout-todo) {
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-success, .cm-callout-check, .cm-callout-done, .cm-callout-todo, .cm-hmd-callout-success, .cm-hmd-callout-check, .cm-hmd-callout-done, .cm-hmd-callout-todo),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-success, .cm-callout-check, .cm-callout-done, .cm-callout-todo, .cm-hmd-callout-success, .cm-hmd-callout-check, .cm-hmd-callout-done, .cm-hmd-callout-todo) {
   border-left-color: color-mix(in srgb, var(--trailmark-seafoam) 46%, transparent);
 }
 
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='warning' i], .cm-callout-warning, .cm-hmd-callout-warning),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='question' i], .cm-callout-question, .cm-hmd-callout-question),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='attention' i], .cm-callout-attention, .cm-hmd-callout-attention),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='warning' i], .cm-callout-warning, .cm-hmd-callout-warning),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='question' i], .cm-callout-question, .cm-hmd-callout-question),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='attention' i], .cm-callout-attention, .cm-hmd-callout-attention) {
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-warning, .cm-callout-caution, .cm-callout-question, .cm-callout-help, .cm-callout-faq, .cm-callout-attention, .cm-hmd-callout-warning, .cm-hmd-callout-caution, .cm-hmd-callout-question, .cm-hmd-callout-help, .cm-hmd-callout-faq, .cm-hmd-callout-attention),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-warning, .cm-callout-caution, .cm-callout-question, .cm-callout-help, .cm-callout-faq, .cm-callout-attention, .cm-hmd-callout-warning, .cm-hmd-callout-caution, .cm-hmd-callout-question, .cm-hmd-callout-help, .cm-hmd-callout-faq, .cm-hmd-callout-attention) {
   border-left-color: color-mix(in srgb, var(--trailmark-signal-action) 50%, transparent);
 }
 
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='danger' i], .cm-callout-danger, .cm-hmd-callout-danger),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='error' i], .cm-callout-error, .cm-hmd-callout-error),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='failure' i], .cm-callout-failure, .cm-hmd-callout-failure),
-.theme-dark .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='bug' i], .cm-callout-bug, .cm-hmd-callout-bug),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='danger' i], .cm-callout-danger, .cm-hmd-callout-danger),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='error' i], .cm-callout-error, .cm-hmd-callout-error),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='failure' i], .cm-callout-failure, .cm-hmd-callout-failure),
-.theme-light .markdown-source-view.mod-cm6 .cm-line:has(.cm-callout[data-callout='bug' i], .cm-callout-bug, .cm-hmd-callout-bug) {
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-danger, .cm-callout-error, .cm-callout-fail, .cm-callout-failure, .cm-callout-missing, .cm-callout-bug, .cm-hmd-callout-danger, .cm-hmd-callout-error, .cm-hmd-callout-fail, .cm-hmd-callout-failure, .cm-hmd-callout-missing, .cm-hmd-callout-bug),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-danger, .cm-callout-error, .cm-callout-fail, .cm-callout-failure, .cm-callout-missing, .cm-callout-bug, .cm-hmd-callout-danger, .cm-hmd-callout-error, .cm-hmd-callout-fail, .cm-hmd-callout-failure, .cm-hmd-callout-missing, .cm-hmd-callout-bug) {
   border-left-color: color-mix(in srgb, var(--trailmark-signal-danger) 52%, transparent);
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-default, .cm-callout-note, .cm-callout-abstract, .cm-callout-summary, .cm-callout-tldr, .cm-callout-example, .cm-callout-important, .cm-hmd-callout-default, .cm-hmd-callout-note, .cm-hmd-callout-abstract, .cm-hmd-callout-summary, .cm-hmd-callout-tldr, .cm-hmd-callout-example, .cm-hmd-callout-important),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-default, .cm-callout-note, .cm-callout-abstract, .cm-callout-summary, .cm-callout-tldr, .cm-callout-example, .cm-callout-important, .cm-hmd-callout-default, .cm-hmd-callout-note, .cm-hmd-callout-abstract, .cm-hmd-callout-summary, .cm-hmd-callout-tldr, .cm-hmd-callout-example, .cm-hmd-callout-important) {
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-muted) 44%, transparent);
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-quote, .cm-callout-cite, .cm-hmd-callout-quote, .cm-hmd-callout-cite),
+.theme-light .markdown-source-view.mod-cm6 .cm-line.HyperMD-callout:is(.cm-callout-quote, .cm-callout-cite, .cm-hmd-callout-quote, .cm-hmd-callout-cite) {
+  border-left-color: color-mix(in srgb, var(--trailmark-signal-support) 44%, transparent);
 }
 
 .theme-dark .metadata-properties-heading,
@@ -3618,6 +3580,57 @@ body[data-theme='light'] {
   color: var(--text-muted);
   letter-spacing: 0;
   text-transform: none;
+}
+
+.theme-dark .metadata-property,
+.theme-light .metadata-property {
+  --trailmark-property-signal: var(--trailmark-route);
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-property-signal) 42%, transparent);
+}
+
+.theme-dark .metadata-property:nth-child(6n + 1),
+.theme-light .metadata-property:nth-child(6n + 1) {
+  --trailmark-property-signal: var(--trailmark-route);
+}
+
+.theme-dark .metadata-property:nth-child(6n + 2),
+.theme-light .metadata-property:nth-child(6n + 2) {
+  --trailmark-property-signal: var(--trailmark-canyon);
+}
+
+.theme-dark .metadata-property:nth-child(6n + 3),
+.theme-light .metadata-property:nth-child(6n + 3) {
+  --trailmark-property-signal: var(--trailmark-route-muted);
+}
+
+.theme-dark .metadata-property:nth-child(6n + 4),
+.theme-light .metadata-property:nth-child(6n + 4) {
+  --trailmark-property-signal: var(--trailmark-trail-brown);
+}
+
+.theme-dark .metadata-property:nth-child(6n + 5),
+.theme-light .metadata-property:nth-child(6n + 5) {
+  --trailmark-property-signal: var(--trailmark-campfire);
+}
+
+.theme-dark .metadata-property:nth-child(6n),
+.theme-light .metadata-property:nth-child(6n) {
+  --trailmark-property-signal: var(--trailmark-stone);
+}
+
+.theme-dark .metadata-property-key,
+.theme-dark .metadata-property-key-input,
+.theme-dark .metadata-property-icon,
+.theme-light .metadata-property-key,
+.theme-light .metadata-property-key-input,
+.theme-light .metadata-property-icon {
+  color: color-mix(in srgb, var(--trailmark-property-signal) 78%, var(--text-muted));
+}
+
+.theme-dark .metadata-property:hover,
+.theme-light .metadata-property:hover {
+  background: color-mix(in srgb, var(--trailmark-property-signal) 8%, var(--background-primary-alt));
+  border-left-color: color-mix(in srgb, var(--trailmark-property-signal) 68%, transparent);
 }
 
 .theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is(
@@ -3744,10 +3757,8 @@ body[data-theme='light'] {
   --trailmark-current-note-title-signal: var(--trailmark-signal-muted);
 }
 
-.theme-dark .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .inline-title,
-.theme-dark .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .view-header-title,
-.theme-light .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .inline-title,
-.theme-light .workspace-leaf.mod-active:has(:is([data-status], [data-current-note-status], [data-forge-current-note-status])) .view-header-title {
+.theme-dark :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is([data-status], [data-current-note-status], [data-forge-current-note-status]) :is(.inline-title, .view-header-title),
+.theme-light :is(.workspace-leaf.mod-active, .workspace-leaf-content, .markdown-source-view, .markdown-preview-view, .view-content):is([data-status], [data-current-note-status], [data-forge-current-note-status]) :is(.inline-title, .view-header-title) {
   border-bottom: 1px solid color-mix(in srgb, var(--trailmark-current-note-title-signal) 26%, transparent);
   text-shadow: 0 0 10px color-mix(in srgb, var(--trailmark-current-note-title-signal) 5%, transparent);
 }
@@ -3992,14 +4003,14 @@ body[data-theme='light'] {
 body[data-theme='dark'] {
   --trailmark-waypoint: var(--trailmark-harvest-orange);
   --trailmark-route: var(--trailmark-seafoam);
-  --trailmark-route-muted: #5F91A5;
+  --trailmark-route-muted: var(--trailmark-route-soft);
 }
 
 .theme-light,
 body[data-theme='light'] {
   --trailmark-waypoint: #C94A32;
   --trailmark-route: #167B78;
-  --trailmark-route-muted: #456C7D;
+  --trailmark-route-muted: var(--trailmark-route-muted-base);
 }
 
 .theme-dark .markdown-rendered h1,
@@ -4313,100 +4324,124 @@ body[data-theme='light'] {
 .theme-light .workspace-split.mod-right-split,
 .theme-light .nav-files-container,
 .theme-light .workspace-leaf-content[data-type='file-explorer'] {
-  background: #E8EEF1;
+  background: var(--trailmark-light-chrome);
 }
 
 .theme-light .nav-files-container {
-  --trailmark-folder-depth-color: #167B78;
+  --trailmark-folder-depth-color: var(--trailmark-trail-brown);
+  --nav-item-size: 0.95em;
+  --nav-item-color: color-mix(in srgb, var(--trailmark-moonstone) 78%, var(--trailmark-light-ink-muted));
+  --nav-item-color-hover: var(--trailmark-moonstone);
+  --nav-item-color-active: var(--trailmark-moonstone);
+  --nav-item-background-hover: rgba(17, 35, 47, 0.06);
+  --nav-item-background-active: color-mix(in srgb, var(--trailmark-light-chrome) 68%, var(--trailmark-route) 8%);
+  --nav-item-padding: 0.28em 0.62em;
+  --nav-item-children-margin-start: 0.62em;
+  --nav-item-children-padding-start: 0.74em;
+  --nav-indentation-guide-width: 1px;
+  --nav-indentation-guide-color: rgba(83, 106, 116, 0.18);
 }
 
 .theme-light .nav-header,
 .theme-light .nav-buttons-container,
 .theme-light .workspace-leaf-content[data-type='file-explorer'] .view-header {
-  background: #E8EEF1;
-  border-color: #CDD7DC;
+  background: var(--trailmark-light-chrome);
+  border-color: var(--trailmark-light-chrome-border);
 }
 
 .theme-light .nav-files-container .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children {
-  --trailmark-folder-depth-color: #8A4E16;
+  --trailmark-folder-depth-color: var(--trailmark-route);
   border-left-style: solid;
-  border-left-color: rgba(22, 123, 120, 0.24);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 24%, transparent);
+  margin-left: var(--nav-item-children-margin-start);
+  padding-left: var(--nav-item-children-padding-start);
 }
 
 .theme-light .nav-files-container .nav-folder-children .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #456C7D;
-  border-left-color: rgba(138, 78, 22, 0.24);
+  --trailmark-folder-depth-color: var(--trailmark-route-muted);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 22%, transparent);
 }
 
 .theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #B74430;
-  border-left-color: rgba(69, 108, 125, 0.24);
+  --trailmark-folder-depth-color: var(--trailmark-canyon);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 22%, transparent);
 }
 
 .theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #167B78;
-  border-left-color: rgba(183, 68, 48, 0.22);
+  --trailmark-folder-depth-color: var(--trailmark-route);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
 }
 
 .theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #5B6F7A;
-  border-left-color: rgba(22, 123, 120, 0.22);
+  --trailmark-folder-depth-color: color-mix(in srgb, var(--trailmark-route-muted) 62%, var(--trailmark-moonstone));
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
 }
 
 .theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
 .theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
-  --trailmark-folder-depth-color: #8A4E16;
-  border-left-color: rgba(91, 111, 122, 0.22);
+  --trailmark-folder-depth-color: var(--trailmark-trail-brown);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
 }
 
 .theme-light .nav-files-container .nav-folder-title,
 .theme-light .nav-files-container .tree-item-self.nav-folder-title,
 .theme-light .nav-files-container .nav-folder-title .nav-folder-title-content,
 .theme-light .nav-files-container .tree-item-self.nav-folder-title .tree-item-inner {
-  color: var(--trailmark-folder-depth-color);
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 86%, var(--trailmark-moonstone));
+  font-weight: 560;
 }
 
 .theme-light .nav-files-container .nav-folder-title .collapse-icon,
 .theme-light .nav-files-container .tree-item-self.nav-folder-title .collapse-icon {
-  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 86%, #536A74);
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 72%, var(--trailmark-light-ink-muted));
 }
 
 .theme-light .nav-files-container .nav-file-title,
 .theme-light .nav-files-container .tree-item-self.nav-file-title,
 .theme-light .nav-files-container .nav-file-title .nav-file-title-content,
 .theme-light .nav-files-container .tree-item-self.nav-file-title .tree-item-inner {
-  color: #1B3240;
+  color: var(--trailmark-light-file);
+  font-weight: 430;
+}
+
+.theme-light .nav-files-container .tree-item-self.nav-folder-title,
+.theme-light .nav-files-container .tree-item-self.nav-file-title,
+.theme-light .nav-files-container .nav-folder-title,
+.theme-light .nav-files-container .nav-file-title {
+  min-height: 2.1em;
+  margin-block: 0.08em;
+  border-radius: 3px;
 }
 
 .theme-light .nav-files-container .nav-folder-title:hover,
 .theme-light .nav-files-container .nav-file-title:hover,
 .theme-light .nav-files-container .tree-item-self:hover {
-  color: #11232F;
-  background: rgba(17, 35, 47, 0.055);
-  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, #167B78) 28%, transparent);
+  color: var(--trailmark-moonstone);
+  background: var(--nav-item-background-hover);
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 36%, transparent);
 }
 
 .theme-light .nav-files-container .tree-item-self.is-active,
 .theme-light .nav-files-container .nav-folder-title.is-active,
 .theme-light .nav-files-container .nav-file-title.is-active {
-  color: #11232F;
-  background: #DDE7EB;
+  color: var(--trailmark-moonstone);
+  background: var(--nav-item-background-active);
   border-left-color: transparent;
   box-shadow:
-    inset 2px 0 0 rgba(22, 123, 120, 0.38),
-    inset 10px 0 18px rgba(22, 123, 120, 0.04);
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 58%, transparent),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 7%, transparent);
 }
 
 .theme-light .nav-files-container .tree-item-self.is-active .tree-item-inner,
 .theme-light .nav-files-container .nav-folder-title.is-active .nav-folder-title-content,
 .theme-light .nav-files-container .nav-file-title.is-active .nav-file-title-content,
 .theme-light .nav-files-container .tree-item-self.is-active .collapse-icon {
-  color: #11232F;
+  color: var(--trailmark-moonstone);
 }
 
 /* Settings concept pass: Trailmark settings as a clean trail map, not a beacon console. */
@@ -4577,7 +4612,7 @@ body[data-theme='light'] {
 .theme-dark .modal.mod-settings textarea,
 .theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
   background: #0B151C;
-  color: #DCE6E9;
+  color: var(--trailmark-dark-text);
   border-color: rgba(41, 68, 82, 0.86);
 }
 
@@ -4631,10 +4666,10 @@ body[data-theme='light'] {
 .theme-light .nav-files-container .nav-file-title.is-active {
   border-left: 0;
   border-right: 0;
-  background: #DDE7EB;
+  background: var(--nav-item-background-active);
   box-shadow:
-    inset 2px 0 0 rgba(22, 123, 120, 0.38),
-    inset 10px 0 18px rgba(22, 123, 120, 0.04);
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 58%, transparent),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 7%, transparent);
 }
 
 .theme-light .nav-files-container .nav-file-title.is-active::before,
@@ -4813,7 +4848,7 @@ body.theme-light.is-mobile .workspace-drawer-ribbon-action.is-active {
   background: #F6F9FA;
   background-color: #F6F9FA;
   color: #11232F;
-  border-bottom: 2px solid #B74430;
+  border-bottom: 2px solid var(--trailmark-canyon);
 }
 
 body.theme-light.is-mobile .workspace-drawer-tab-option-item.is-active .clickable-icon,
@@ -5150,4 +5185,177 @@ body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-activ
   color: #167B78;
   fill: #167B78;
   stroke: #167B78;
+}
+
+/* Mobile light file explorer: restore folder-depth color after broad drawer chrome rules. */
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-folder-title,
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title .nav-folder-title-content,
+  .tree-item-self.nav-folder-title .tree-item-inner
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 88%, var(--trailmark-moonstone));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-folder-title .collapse-icon,
+  .tree-item-self.nav-folder-title .collapse-icon,
+  .nav-folder-title svg,
+  .tree-item-self.nav-folder-title svg
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 74%, var(--trailmark-light-ink-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-file-title,
+  .tree-item-self.nav-file-title,
+  .nav-file-title .nav-file-title-content,
+  .tree-item-self.nav-file-title .tree-item-inner
+) {
+  color: var(--trailmark-light-file);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .tree-item-self.is-active *,
+  .tree-item-self.nav-file-title.is-active *,
+  .tree-item-self.nav-folder-title.is-active *,
+  .nav-folder-title.is-active *,
+  .nav-file-title.is-active *
+) {
+  color: var(--trailmark-moonstone);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+/* Mobile dark drawer picker: prevent light-mode picker borders from leaking into dark mode. */
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer,
+  .workspace-drawer-inner,
+  .workspace-drawer-header,
+  .workspace-drawer-active-tab-container,
+  .workspace-drawer-active-tab-header,
+  .workspace-drawer-active-tab-selector,
+  .workspace-drawer-active-tab-selector-container,
+  .workspace-drawer-tab-container,
+  .workspace-drawer-tab-option-container,
+  .workspace-drawer-tab-option-item,
+  .workspace-drawer-ribbon-action,
+  .mobile-navbar,
+  .mobile-toolbar,
+  .mobile-tab-switcher,
+  .mobile-tab-switcher-container
+) {
+  color: var(--trailmark-dark-text-muted);
+  background: var(--trailmark-dark-nav-bg);
+  background-color: var(--trailmark-dark-nav-bg);
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 78%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-header::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-header::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .mobile-tab-switcher::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .mobile-tab-switcher::after {
+  background: var(--trailmark-dark-nav-bg);
+  background-color: var(--trailmark-dark-nav-bg);
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 78%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container {
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-seafoam) 11%, transparent),
+    0 8px 22px color-mix(in srgb, #000 34%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer-active-tab-container *,
+  .workspace-drawer-active-tab-header *,
+  .workspace-drawer-tab-option-item *,
+  .workspace-drawer-ribbon-action *,
+  .mobile-navbar .clickable-icon,
+  .mobile-toolbar .clickable-icon,
+  .mobile-tab-switcher .clickable-icon
+) {
+  color: var(--trailmark-dark-text-muted);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer-tab-option-item.is-active,
+  .workspace-drawer-ribbon-action.is-active,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active
+) {
+  color: var(--trailmark-seafoam);
+  background: color-mix(in srgb, var(--trailmark-dark-surface-alt) 78%, var(--trailmark-dark-nav-bg));
+  background-color: color-mix(in srgb, var(--trailmark-dark-surface-alt) 78%, var(--trailmark-dark-nav-bg));
+  border-color: color-mix(in srgb, var(--trailmark-seafoam) 22%, var(--trailmark-dark-border));
+}
+
+/* Mobile dark file explorer: restore folder-depth color after broad drawer chrome rules. */
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-folder-title,
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title .nav-folder-title-content,
+  .tree-item-self.nav-folder-title .tree-item-inner
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-seafoam)) 86%, var(--trailmark-dark-text-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-folder-title .collapse-icon,
+  .tree-item-self.nav-folder-title .collapse-icon,
+  .nav-folder-title svg,
+  .tree-item-self.nav-folder-title svg
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-seafoam)) 72%, var(--trailmark-dark-text-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-file-title,
+  .tree-item-self.nav-file-title,
+  .nav-file-title .nav-file-title-content,
+  .tree-item-self.nav-file-title .tree-item-inner
+) {
+  color: var(--trailmark-dark-file);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .tree-item-self.is-active *,
+  .tree-item-self.nav-file-title.is-active *,
+  .tree-item-self.nav-folder-title.is-active *,
+  .nav-folder-title.is-active *,
+  .nav-file-title.is-active *
+) {
+  color: var(--trailmark-cloud);
+  fill: currentColor;
+  stroke: currentColor;
 }

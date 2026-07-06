@@ -4,6 +4,13 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.13
+
+- Removed the remaining CSS lint `:has()` warnings from Live Preview callout gutters and Forge current-note title markers.
+- Moved graph coloring to official Obsidian `--graph-*` variables and aligned callout alias coverage with the published callout type table.
+- Reworked light-mode file explorer folder contrast, spacing, and active route cues.
+- Restored Trailmark property color cycling for frontmatter rows.
+
 ### 0.1.12
 
 - Ported the remaining standard parity layer into Trailmark while preserving the Trailmark palette.
@@ -12,10 +19,10 @@ This file is for maintainers.
 - Added a few very muted winding-trail cues on H3s, blockquotes, active tabs, and folder waypoints.
 - Replaced the H1 dot-and-rail marker with a quiet trailhead underline so headings feel less beacon-like.
 - Repaired the light-mode folder pane with a cleaner fog surface, no folder waypoint dots, calmer rails, and clearer file/folder contrast.
-- Added a Trailmark-specific settings pass: cleaner map-like settings shell, route-edge active tabs, flatter rows, and calmer controls without copying Night Ridge CSS.
+- Added a Trailmark-specific settings pass: cleaner map-like settings shell, route-edge active tabs, flatter rows, and calmer controls.
 - Forced final rendered H1 rules to remove stale left rails, and improved dark-mode Mermaid label contrast.
 - Removed legacy mobile/light folder active beacon bars and added explicit light-mode Mermaid label contrast.
-- Removed all Mermaid overrides to restore native SVG label positioning, and matched Night Ridge's no-`!important` mobile drawer cascade for the light picker.
+- Removed all Mermaid overrides to restore native SVG label positioning, and kept the mobile drawer cascade no-`!important`.
 - Adjusted light mobile drawer picker colors for the actual dark picker surface without changing selectors or layout.
 - Restored muted light-mode folder depth colors and slim folder identifier bars without bringing back the heavy active beacon bar.
 - Added callout title tabs, nested-callout restraint, collapsed-callout waypoint markers, and typed Live Preview callout gutters.
@@ -30,7 +37,7 @@ This file is for maintainers.
 
 ### 0.1.10
 
-- Ported Night Ridge-style settings, folder depth, graph, and metadata refinements into Trailmark while preserving Trailmark colors and pill controls.
+- Added Trailmark settings, folder depth, graph, and metadata refinements while preserving Trailmark colors and pill controls.
 - Added cyclic folder depth coloring and visible depth rails for deep folder trees.
 - Fixed mobile settings section spacing so headings sit outside their settings panels.
 

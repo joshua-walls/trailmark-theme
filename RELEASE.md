@@ -4,6 +4,10 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.14
+
+- Refined status bar route cues with safe inset shadows that preserve Obsidian's floating status bar behavior.
+
 ### 0.1.13
 
 - Removed the remaining CSS lint `:has()` warnings from Live Preview callout gutters and Forge current-note title markers.

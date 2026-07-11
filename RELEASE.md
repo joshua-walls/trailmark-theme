@@ -4,6 +4,11 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.16
+
+- Completed the H1/H2 underline swap by moving the full H2 rule to H1 and leaving H2 with the shorter trail underline.
+- Stabilized file explorer rows so folder and file labels no longer shift when active or hovered in dark and light modes.
+
 ### 0.1.15
 
 - Sharpened dark-mode contrast with deeper ridge surfaces, clearer text, and stronger Obsidian chrome alignment.

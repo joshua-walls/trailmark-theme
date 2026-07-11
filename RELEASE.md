@@ -4,6 +4,13 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.15
+
+- Sharpened dark-mode contrast with deeper ridge surfaces, clearer text, and stronger Obsidian chrome alignment.
+- Refined dark-mode navigation, folder-depth colors, metadata, callouts, links, tags, code, and table surfaces.
+- Tuned heading trail markers and source-mode quote/callout contrast in both dark and light modes.
+- Refreshed the published theme screenshot from the current dark and light theme states.
+
 ### 0.1.14
 
 - Refined status bar route cues with safe inset shadows that preserve Obsidian's floating status bar behavior.

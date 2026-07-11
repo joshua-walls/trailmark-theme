@@ -5772,3 +5772,57 @@ body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-activ
   fill: currentColor;
   stroke: currentColor;
 }
+
+/* Heading underline completion: fully move the H2 rule to H1 and leave H2 with the shorter trail underline. */
+:is(#trailmark-heading-underline-swap, .theme-dark) :is(.markdown-rendered h1, .markdown-preview-view h1) {
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-seafoam) 30%, transparent);
+}
+
+:is(#trailmark-heading-underline-swap, .theme-light) :is(.markdown-rendered h1, .markdown-preview-view h1) {
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-route) 28%, transparent);
+}
+
+:is(#trailmark-heading-underline-swap, .theme-dark, .theme-light) :is(.markdown-rendered h2, .markdown-preview-view h2) {
+  border-bottom: 0;
+  padding-bottom: 0;
+}
+
+/* File explorer stability: active and hover cues must not change row width or folder text alignment. */
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-file-title,
+  .tree-item-self.nav-folder-title,
+  .nav-file-title,
+  .nav-folder-title
+) {
+  box-sizing: border-box;
+  border-left: 0;
+  border-right: 0;
+}
+
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-file-title,
+  .tree-item-self.nav-folder-title,
+  .nav-file-title,
+  .nav-folder-title
+)::before,
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title
+)::after {
+  content: none;
+  display: none;
+}
+
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .nav-folder-title.is-active
+) {
+  border-left: 0;
+  border-right: 0;
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-harvest-orange)) 76%, var(--trailmark-harvest-orange)),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 8%, transparent);
+}

@@ -4,6 +4,11 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.17
+
+- Separated adjacent heading levels with clearer warm, cool, and neutral color changes.
+- Added a subtle depth indent for H3-H6 while keeping H1 and H2 flush.
+
 ### 0.1.16
 
 - Completed the H1/H2 underline swap by moving the full H2 rule to H1 and leaving H2 with the shorter trail underline.

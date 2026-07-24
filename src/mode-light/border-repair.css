@@ -1,0 +1,147 @@
+
+/* Light-mode border repair: keep dark trail chrome from leaking into light surfaces. */
+.theme-light,
+body[data-theme='light'] {
+  --background-secondary: var(--trailmark-light-surface);
+  --background-secondary-alt: var(--trailmark-light-bg-subtle);
+  --background-modifier-border: #CDD7DC;
+  --border-color: #CDD7DC;
+  --titlebar-background: #E8EEF1;
+  --titlebar-background-focused: #E8EEF1;
+  --ribbon-background: #DDE7EB;
+}
+
+.theme-light .workspace-leaf.mod-active {
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.72),
+    0 0 0 1px rgba(205, 215, 220, 0.36);
+}
+
+.theme-light .view-header,
+.theme-light .workspace-tabs,
+.theme-light .workspace-tab-container,
+.theme-light .workspace-leaf-content,
+.theme-light .workspace-leaf-content[data-type],
+.theme-light .metadata-container,
+.theme-light .metadata-properties,
+.theme-light .callout,
+.theme-light .markdown-embed,
+.theme-light .modal,
+.theme-light .prompt,
+.theme-light .popover,
+.theme-light .menu,
+.theme-light .suggestion-container,
+.theme-light .search-result-container,
+.theme-light .setting-item,
+.theme-light .forge-health-dashboard,
+.theme-light .forge-modal .modal-content,
+.theme-light .forge-ms-panel,
+.theme-light .forge-restore-item,
+.theme-light .forge-health-issue-group,
+.theme-light .forge-health-issue,
+.theme-light .forge-health-metric,
+.theme-light .forge-field-order-item,
+.theme-light .forge-shape-fields,
+.theme-light .forge-ms-trigger {
+  border-color: #CDD7DC;
+}
+
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-right-split,
+.theme-light .workspace-leaf-resize-handle,
+.theme-light .workspace-sidedock-vault-profile,
+.theme-light .status-bar {
+  border-color: #CDD7DC;
+}
+
+.theme-light .titlebar,
+.theme-light .titlebar-button-container,
+.theme-light .titlebar-button-container.mod-left,
+.theme-light .workspace-tabs .workspace-tab-header-container,
+.theme-light .workspace-tab-header-container,
+.theme-light .workspace-sidedock-vault-profile,
+.theme-light .workspace-sidedock-vault-profile:hover,
+.theme-light .status-bar,
+body.theme-light .titlebar,
+body.theme-light .titlebar-button-container,
+body.theme-light .titlebar-button-container.mod-left,
+body.theme-light .workspace-tabs .workspace-tab-header-container,
+body.theme-light .workspace-tab-header-container,
+body.theme-light .workspace-sidedock-vault-profile,
+body.theme-light .workspace-sidedock-vault-profile:hover,
+body.theme-light .status-bar {
+  background: #E8EEF1;
+  background-color: #E8EEF1;
+  border-color: #CDD7DC;
+  color: #536A74;
+}
+
+.theme-light .workspace-ribbon,
+.theme-light .workspace-ribbon.mod-left,
+.theme-light .workspace-ribbon.mod-right,
+body.theme-light .workspace-ribbon,
+body.theme-light .workspace-ribbon.mod-left,
+body.theme-light .workspace-ribbon.mod-right {
+  background: #DDE7EB;
+  background-color: #DDE7EB;
+  border-color: #CDD7DC;
+  color: #536A74;
+}
+
+.theme-light .workspace-ribbon .clickable-icon,
+.theme-light .workspace-sidedock-vault-profile .clickable-icon,
+.theme-light .workspace-sidedock-vault-profile-name,
+.theme-light .workspace-sidedock-vault-profile-icon,
+body.theme-light .workspace-ribbon .clickable-icon,
+body.theme-light .workspace-sidedock-vault-profile .clickable-icon,
+body.theme-light .workspace-sidedock-vault-profile-name,
+body.theme-light .workspace-sidedock-vault-profile-icon {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+.theme-light .forge-health-section-header,
+.theme-light .forge-health-section-toggle,
+.theme-light .forge-health-section-status,
+.theme-light .forge-health-pill {
+  border-color: #BDD0D5;
+}
+
+.theme-light.is-mobile,
+body.theme-light.is-mobile,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) {
+  --background-primary: #F5F7F8;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --background-modifier-border: #CDD7DC;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-container,
+.theme-light.is-mobile .workspace-drawer-active-tab-header,
+body.theme-light.is-mobile .workspace-drawer-active-tab-container,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-container,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-header {
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.86),
+    0 8px 18px rgba(17, 35, 47, 0.14);
+}
+
+.theme-light.is-mobile .workspace-drawer-active-tab-container *,
+.theme-light.is-mobile .workspace-drawer-active-tab-header *,
+body.theme-light.is-mobile .workspace-drawer-active-tab-container *,
+body.theme-light.is-mobile .workspace-drawer-active-tab-header *,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-container *,
+body.is-mobile:not(.theme-dark):not([data-theme='dark']) .workspace-drawer-active-tab-header * {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}

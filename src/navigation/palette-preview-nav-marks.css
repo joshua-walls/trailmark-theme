@@ -1,0 +1,5 @@
+
+/* Keep palette preview asset and nav marks intact */
+.trailmark-palette-preview {
+  color: var(--text-normal);
+}

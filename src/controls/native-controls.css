@@ -1,0 +1,51 @@
+/* Native controls: quiet route-map affordances without changing Trailmark palette. */
+.theme-dark,
+body[data-theme='dark'] {
+  --trailmark-control-focus: color-mix(in srgb, var(--trailmark-seafoam) 52%, var(--trailmark-dark-border));
+  --trailmark-control-focus-ring: color-mix(in srgb, var(--trailmark-seafoam) 18%, transparent);
+  --trailmark-control-warning-bg: color-mix(in srgb, var(--trailmark-campfire) 82%, var(--trailmark-dark-surface));
+}
+
+.theme-light,
+body[data-theme='light'] {
+  --trailmark-control-focus: color-mix(in srgb, var(--trailmark-route) 58%, var(--trailmark-light-chrome-border));
+  --trailmark-control-focus-ring: color-mix(in srgb, var(--trailmark-route) 15%, transparent);
+  --trailmark-control-warning-bg: color-mix(in srgb, var(--trailmark-canyon) 84%, var(--trailmark-harvest-orange));
+}
+
+.theme-dark :is(input, textarea, select, .dropdown),
+.theme-light :is(input, textarea, select, .dropdown) {
+  border-radius: var(--trailmark-radius-m);
+  box-shadow: none;
+  transition: border-color 140ms ease, box-shadow 140ms ease, background-color 140ms ease;
+}
+
+.theme-dark :is(input, textarea, select, .dropdown):is(:focus, :focus-visible),
+.theme-light :is(input, textarea, select, .dropdown):is(:focus, :focus-visible) {
+  border-color: var(--trailmark-control-focus);
+  box-shadow: 0 0 0 2px var(--trailmark-control-focus-ring);
+  outline: 0;
+}
+
+.theme-dark :is(button, .clickable-icon, .nav-action-button, .menu-item, .suggestion-item),
+.theme-light :is(button, .clickable-icon, .nav-action-button, .menu-item, .suggestion-item) {
+  border-radius: var(--trailmark-radius-s);
+}
+
+.theme-dark :is(button, .clickable-icon, .nav-action-button):is(:focus-visible),
+.theme-light :is(button, .clickable-icon, .nav-action-button):is(:focus-visible) {
+  box-shadow: 0 0 0 2px var(--trailmark-control-focus-ring);
+  outline: 0;
+}
+
+.theme-dark button.mod-warning,
+.theme-light button.mod-warning {
+  background-color: var(--trailmark-control-warning-bg);
+  border-color: var(--trailmark-control-warning-bg);
+  color: var(--trailmark-cloud);
+}
+
+.theme-dark :is(input, textarea, select, button):disabled,
+.theme-light :is(input, textarea, select, button):disabled {
+  opacity: 0.58;
+}

@@ -1,0 +1,51 @@
+
+/* Mobile dark file explorer: restore folder-depth color after broad drawer chrome rules. */
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-folder-title,
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title .nav-folder-title-content,
+  .tree-item-self.nav-folder-title .tree-item-inner
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-seafoam)) 86%, var(--trailmark-dark-text-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-folder-title .collapse-icon,
+  .tree-item-self.nav-folder-title .collapse-icon,
+  .nav-folder-title svg,
+  .tree-item-self.nav-folder-title svg
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-seafoam)) 72%, var(--trailmark-dark-text-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .nav-file-title,
+  .tree-item-self.nav-file-title,
+  .nav-file-title .nav-file-title-content,
+  .tree-item-self.nav-file-title .tree-item-inner
+) {
+  color: var(--trailmark-dark-file);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .tree-item-self.is-active *,
+  .tree-item-self.nav-file-title.is-active *,
+  .tree-item-self.nav-folder-title.is-active *,
+  .nav-folder-title.is-active *,
+  .nav-file-title.is-active *
+) {
+  color: var(--trailmark-cloud);
+  fill: currentColor;
+  stroke: currentColor;
+}

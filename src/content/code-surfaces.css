@@ -1,0 +1,96 @@
+
+/* Code surfaces */
+.theme-dark code:not(pre code),
+.theme-dark .cm-inline-code {
+  border: 1px solid #294452;
+  border-radius: 4px;
+  padding: 0.08em 0.32em;
+}
+
+.theme-light code:not(pre code),
+.theme-light .cm-inline-code {
+  background: #E8EEF1;
+  color: #167B78;
+  border: 1px solid #CDD7DC;
+  border-radius: 4px;
+  padding: 0.08em 0.32em;
+}
+
+.theme-dark pre,
+.theme-dark .markdown-preview-view pre,
+.theme-dark .markdown-rendered pre,
+.theme-dark .HyperMD-codeblock-bg {
+  border: 1px solid #294452;
+  border-left: 3px solid #6FF0E8;
+  border-radius: 6px;
+}
+
+.theme-light pre,
+.theme-light .markdown-preview-view pre,
+.theme-light .markdown-rendered pre,
+.theme-light .HyperMD-codeblock-bg {
+  background: #FBFCFD;
+  border: 1px solid #CDD7DC;
+  border-left: 3px solid #167B78;
+  border-radius: 6px;
+}
+
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .HyperMD-codeblock-bg,
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .HyperMD-codeblock-bg {
+  border: 0;
+  border-radius: 0;
+}
+
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock {
+  background: #0B141A;
+  border-left: 3px solid #6FF0E8;
+  border-right: 1px solid #294452;
+}
+
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock {
+  background: #FBFCFD;
+  border-left: 3px solid #167B78;
+  border-right: 1px solid #CDD7DC;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock {
+  box-sizing: border-box;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  padding-right: 3.5em;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-begin,
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-begin {
+  border-top: 1px solid var(--background-modifier-border);
+  border-radius: 6px 6px 0 0;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-begin:not(.cm-active),
+.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-end:not(.cm-active) {
+  color: transparent;
+}
+
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-end,
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-codeblock-end {
+  border-bottom: 1px solid var(--background-modifier-border);
+  border-radius: 0 0 6px 6px;
+}
+
+.theme-dark pre code,
+.theme-dark .markdown-preview-view pre code,
+.theme-dark .markdown-rendered pre code,
+.theme-dark .cm-s-obsidian pre.HyperMD-codeblock {
+  background: transparent;
+  color: #E8EEF1;
+}
+
+.theme-light pre code,
+.theme-light .markdown-preview-view pre code,
+.theme-light .markdown-rendered pre code,
+.theme-light .cm-s-obsidian pre.HyperMD-codeblock {
+  background: transparent;
+  color: #111820;
+}

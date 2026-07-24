@@ -4,6 +4,12 @@ This file is for maintainers.
 
 ## Changelog
 
+### 0.1.18
+
+- Added the modular `src/` stylesheet source tree and PostCSS build flow while keeping root `theme.css` as the install artifact.
+- Added release-safe CSS validation for banned Obsidian patterns and exact cascade override checks.
+- Refined desktop and mobile Trailmark surfaces across properties, drawers, folder panes, Mermaid diagrams, and live note validation surfaces.
+
 ### 0.1.17
 
 - Separated adjacent heading levels with clearer warm, cool, and neutral color changes.

@@ -1,0 +1,14 @@
+
+/* Heading underline completion: fully move the H2 rule to H1 and leave H2 with the shorter trail underline. */
+:is(#trailmark-heading-underline-swap, .theme-dark) :is(.markdown-rendered h1, .markdown-preview-view h1) {
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-seafoam) 30%, transparent);
+}
+
+:is(#trailmark-heading-underline-swap, .theme-light) :is(.markdown-rendered h1, .markdown-preview-view h1) {
+  border-bottom: 1px solid color-mix(in srgb, var(--trailmark-route) 28%, transparent);
+}
+
+:is(#trailmark-heading-underline-swap, .theme-dark, .theme-light) :is(.markdown-rendered h2, .markdown-preview-view h2) {
+  border-bottom: 0;
+  padding-bottom: 0;
+}

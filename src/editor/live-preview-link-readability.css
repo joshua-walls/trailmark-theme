@@ -1,0 +1,39 @@
+
+/* Dark Live Preview/source readability: reduce dense wikilink noise. */
+.theme-dark .markdown-source-view.mod-cm6 .cm-hmd-internal-link,
+.theme-dark .markdown-source-view.mod-cm6 .cm-hmd-internal-link .cm-underline {
+  color: #6FF0E8;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-link,
+.theme-dark .markdown-source-view.mod-cm6 .cm-url {
+  color: var(--trailmark-campfire);
+}
+
+.theme-light .markdown-source-view.mod-cm6 .cm-hmd-internal-link,
+.theme-light .markdown-source-view.mod-cm6 .cm-hmd-internal-link .cm-underline {
+  color: #167B78;
+}
+
+.theme-light .markdown-source-view.mod-cm6 .cm-link,
+.theme-light .markdown-source-view.mod-cm6 .cm-url {
+  color: #C94A32;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-link,
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-link-string,
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-link-start,
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-link-end,
+.theme-dark .markdown-source-view.mod-cm6 .cm-hmd-internal-link .cm-formatting,
+.theme-dark .markdown-source-view.mod-cm6 .cm-string.cm-url {
+  color: #6F838D;
+}
+
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-link,
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-link-string,
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-link-start,
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-link-end,
+.theme-light .markdown-source-view.mod-cm6 .cm-hmd-internal-link .cm-formatting,
+.theme-light .markdown-source-view.mod-cm6 .cm-string.cm-url {
+  color: #7B8790;
+}

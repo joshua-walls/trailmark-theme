@@ -1,0 +1,99 @@
+
+/* Mobile light active picker: fake-ID specificity for Obsidian mobile chrome. */
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) {
+  --mobile-sidebar-background: #E8EEF1;
+  --mobile-toolbar-background: #EEF4F6;
+  --mobile-navbar-background: #EEF4F6;
+  --mobile-tab-switcher-background: #EEF4F6;
+  --interactive-normal: #F6F9FA;
+  --interactive-hover: #E8EEF1;
+  --background-primary: #F5F7F8;
+  --background-primary-alt: #EEF4F6;
+  --background-secondary: #E8EEF1;
+  --background-secondary-alt: #DDE7EB;
+  --background-modifier-border: #CDD7DC;
+  --text-normal: #1B3240;
+  --text-muted: #536A74;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer,
+  .workspace-drawer-inner,
+  .workspace-drawer-header,
+  .workspace-drawer-active-tab-container,
+  .workspace-drawer-active-tab-header,
+  .workspace-drawer-active-tab-selector,
+  .workspace-drawer-active-tab-selector-container,
+  .workspace-drawer-tab-container,
+  .workspace-drawer-tab-option-container,
+  .workspace-drawer-tab-option-item,
+  .workspace-drawer-ribbon-action,
+  .mobile-navbar,
+  .mobile-toolbar,
+  .mobile-tab-switcher,
+  .mobile-tab-switcher-container
+) {
+  color: #1B3240;
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-container::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-container::after,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-header::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .workspace-drawer-active-tab-header::after,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .mobile-tab-switcher::before,
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .mobile-tab-switcher::after {
+  background: #EEF4F6;
+  background-color: #EEF4F6;
+  border-color: #CDD7DC;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-tab-option-item.is-active,
+  .workspace-drawer-ribbon-action.is-active,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active
+) {
+  color: #11232F;
+  background: #F6F9FA;
+  background-color: #F6F9FA;
+  border-color: #C9D5DA;
+  box-shadow:
+    inset 0 -2px 0 rgba(201, 74, 50, 0.62),
+    inset 0 1px 0 rgba(255, 255, 255, 0.88);
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-active-tab-container *,
+  .workspace-drawer-active-tab-header *,
+  .workspace-drawer-tab-option-item *,
+  .workspace-drawer-ribbon-action *,
+  .mobile-navbar .clickable-icon,
+  .mobile-toolbar .clickable-icon,
+  .mobile-tab-switcher .clickable-icon
+) {
+  color: #536A74;
+  fill: #536A74;
+  stroke: #536A74;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) :is(
+  .workspace-drawer-tab-option-item.is-active *,
+  .workspace-drawer-ribbon-action.is-active *,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active > .clickable-icon,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active > .clickable-icon,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active > .clickable-icon
+) {
+  color: #167B78;
+  fill: #167B78;
+  stroke: #167B78;
+}

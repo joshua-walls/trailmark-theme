@@ -1,0 +1,126 @@
+/* Properties/frontmatter: field-note rows with stable labels and waypoint edges. */
+.theme-dark,
+body[data-theme='dark'] {
+  --trailmark-property-row-bg: color-mix(in srgb, var(--trailmark-dark-surface) 58%, var(--trailmark-dark-bg));
+  --trailmark-property-key-bg: color-mix(in srgb, var(--trailmark-route-muted) 7%, transparent);
+  --trailmark-property-row-border: color-mix(in srgb, var(--trailmark-dark-border) 64%, var(--trailmark-dark-bg));
+  --trailmark-property-panel-bg: color-mix(in srgb, var(--trailmark-dark-surface) 36%, var(--trailmark-dark-bg));
+  --trailmark-property-value-color: var(--trailmark-dark-text);
+  --trailmark-property-label-width: minmax(9.25rem, 34%);
+}
+
+.theme-light,
+body[data-theme='light'] {
+  --trailmark-property-row-bg: color-mix(in srgb, var(--trailmark-light-bg-subtle) 62%, var(--trailmark-cloud));
+  --trailmark-property-key-bg: color-mix(in srgb, var(--trailmark-route) 5%, transparent);
+  --trailmark-property-row-border: color-mix(in srgb, var(--trailmark-moonstone) 18%, transparent);
+  --trailmark-property-panel-bg: color-mix(in srgb, var(--trailmark-light-bg-subtle) 68%, var(--trailmark-cloud));
+  --trailmark-property-value-color: var(--trailmark-light-ink);
+  --trailmark-property-label-width: minmax(9.25rem, 34%);
+}
+
+.theme-dark .metadata-container,
+.theme-light .metadata-container {
+  padding: 0;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.theme-dark .metadata-properties,
+.theme-light .metadata-properties {
+  overflow: hidden;
+  background: var(--trailmark-property-panel-bg);
+  border: 1px solid var(--trailmark-property-row-border);
+  border-radius: var(--trailmark-radius-m);
+  box-shadow: none;
+}
+
+.theme-dark .metadata-properties > .metadata-property,
+.theme-light .metadata-properties > .metadata-property {
+  display: grid;
+  grid-template-columns: var(--trailmark-property-label-width) minmax(0, 1fr);
+  align-items: stretch;
+  min-height: 2.3rem;
+  margin-block: 0;
+  overflow: hidden;
+  background: var(--trailmark-property-row-bg);
+  border: 0;
+  border-bottom: 1px solid var(--trailmark-property-row-border);
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-property-signal, var(--trailmark-route)) 48%, transparent);
+  border-radius: 0;
+}
+
+.theme-dark .metadata-properties > .metadata-property:last-child,
+.theme-light .metadata-properties > .metadata-property:last-child {
+  border-bottom: 0;
+}
+
+.theme-dark .metadata-properties .metadata-property > .metadata-property-key,
+.theme-light .metadata-properties .metadata-property > .metadata-property-key {
+  display: flex;
+  align-items: center;
+  width: auto;
+  min-width: 0;
+  max-width: none;
+  padding: 0.25rem 0.55rem;
+  overflow: hidden;
+  background: var(--trailmark-property-key-bg);
+}
+
+.theme-dark .metadata-properties :is(.metadata-property-key-input, .metadata-property-icon),
+.theme-light .metadata-properties :is(.metadata-property-key-input, .metadata-property-icon) {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.theme-dark .metadata-properties .metadata-property-icon,
+.theme-light .metadata-properties .metadata-property-icon {
+  flex: 0 0 auto;
+  margin-inline-end: 0.35rem;
+}
+
+.theme-dark .metadata-properties .metadata-property-value,
+.theme-light .metadata-properties .metadata-property-value {
+  display: flex;
+  align-items: center;
+  min-width: 0;
+  padding: 0.25rem 0.6rem;
+  color: var(--trailmark-property-value-color);
+  border-left: 1px solid var(--trailmark-property-row-border);
+  overflow-wrap: anywhere;
+}
+
+.theme-dark .metadata-properties .metadata-property-value :is(a, .internal-link, .external-link, .metadata-link),
+.theme-light .metadata-properties .metadata-property-value :is(a, .internal-link, .external-link, .metadata-link) {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  word-break: break-word;
+}
+
+.theme-dark .metadata-properties .metadata-property-value :is(input, textarea, .metadata-input, .metadata-input-longtext, .multi-select-container, .multi-select-pill-container),
+.theme-light .metadata-properties .metadata-property-value :is(input, textarea, .metadata-input, .metadata-input-longtext, .multi-select-container, .multi-select-pill-container) {
+  min-width: 0;
+  max-width: 100%;
+}
+
+.theme-dark .metadata-property[data-property-key='tags'],
+.theme-light .metadata-property[data-property-key='tags'] {
+  align-items: stretch;
+}
+
+.theme-dark .metadata-property[data-property-key='tags'] .metadata-property-value,
+.theme-light .metadata-property[data-property-key='tags'] .metadata-property-value {
+  align-items: flex-start;
+  padding-block: 0.35rem;
+}
+
+.theme-dark .metadata-property[data-property-key='tags'] :is(.multi-select-container, .multi-select-pill-container),
+.theme-light .metadata-property[data-property-key='tags'] :is(.multi-select-container, .multi-select-pill-container) {
+  align-items: center;
+  row-gap: 0.32rem;
+}

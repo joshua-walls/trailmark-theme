@@ -1,0 +1,51 @@
+
+/* Tables: make headers and row labels read as structure, not plain cells. */
+.theme-dark th,
+.theme-dark thead,
+.theme-dark .markdown-rendered th,
+.theme-dark .markdown-preview-view th {
+  border-color: #294452;
+  border-bottom: 2px solid #FF5432;
+}
+
+.theme-dark td:first-child,
+.theme-dark .markdown-rendered td:first-child,
+.theme-dark .markdown-preview-view td:first-child {
+  color: #6FF0E8;
+  font-weight: 650;
+}
+
+.theme-dark td,
+.theme-dark .markdown-rendered td,
+.theme-dark .markdown-preview-view td {
+  background: #132631;
+  border-color: #294452;
+}
+
+.theme-dark tr:nth-child(even) td,
+.theme-dark .markdown-rendered tr:nth-child(even) td,
+.theme-dark .markdown-preview-view tr:nth-child(even) td {
+  background: #18313F;
+}
+
+.theme-dark tr:hover td,
+.theme-dark .markdown-rendered tr:hover td,
+.theme-dark .markdown-preview-view tr:hover td {
+  background: #203A49;
+}
+
+.theme-light th,
+.theme-light thead,
+.theme-light .markdown-rendered th,
+.theme-light .markdown-preview-view th {
+  background: #11232F;
+  color: #FBFCFD;
+  border-color: #294452;
+}
+
+.theme-light td:first-child,
+.theme-light .markdown-rendered td:first-child,
+.theme-light .markdown-preview-view td:first-child {
+  color: #C94A32;
+  font-weight: 650;
+}

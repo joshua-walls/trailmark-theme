@@ -1,0 +1,123 @@
+
+/* Light folder pane repair: clean map surface, not waypoint-heavy. */
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-right-split,
+.theme-light .nav-files-container,
+.theme-light .workspace-leaf-content[data-type='file-explorer'] {
+  background: var(--trailmark-light-chrome);
+}
+
+.theme-light .nav-files-container {
+  --trailmark-folder-depth-color: var(--trailmark-trail-brown);
+  --nav-item-size: 0.95em;
+  --nav-item-color: color-mix(in srgb, var(--trailmark-moonstone) 78%, var(--trailmark-light-ink-muted));
+  --nav-item-color-hover: var(--trailmark-moonstone);
+  --nav-item-color-active: var(--trailmark-moonstone);
+  --nav-item-background-hover: rgba(17, 35, 47, 0.06);
+  --nav-item-background-active: color-mix(in srgb, var(--trailmark-light-chrome) 68%, var(--trailmark-route) 8%);
+  --nav-item-padding: 0.28em 0.62em;
+  --nav-item-children-margin-start: 0.62em;
+  --nav-item-children-padding-start: 0.74em;
+  --nav-indentation-guide-width: 1px;
+  --nav-indentation-guide-color: rgba(83, 106, 116, 0.18);
+}
+
+.theme-light .nav-header,
+.theme-light .nav-buttons-container,
+.theme-light .workspace-leaf-content[data-type='file-explorer'] .view-header {
+  background: var(--trailmark-light-chrome);
+  border-color: var(--trailmark-light-chrome-border);
+}
+
+.theme-light .nav-files-container .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-route);
+  border-left-style: solid;
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 24%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-route-muted);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 22%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-canyon);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 22%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-route);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: color-mix(in srgb, var(--trailmark-route-muted) 62%, var(--trailmark-moonstone));
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-light .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-trail-brown);
+  border-left-color: color-mix(in srgb, var(--trailmark-folder-depth-color) 20%, transparent);
+}
+
+.theme-light .nav-files-container .nav-folder-title,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title,
+.theme-light .nav-files-container .nav-folder-title .nav-folder-title-content,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title .tree-item-inner {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 86%, var(--trailmark-moonstone));
+  font-weight: 560;
+}
+
+.theme-light .nav-files-container .nav-folder-title .collapse-icon,
+.theme-light .nav-files-container .tree-item-self.nav-folder-title .collapse-icon {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color) 72%, var(--trailmark-light-ink-muted));
+}
+
+.theme-light .nav-files-container .nav-file-title,
+.theme-light .nav-files-container .tree-item-self.nav-file-title,
+.theme-light .nav-files-container .nav-file-title .nav-file-title-content,
+.theme-light .nav-files-container .tree-item-self.nav-file-title .tree-item-inner {
+  color: var(--trailmark-light-file);
+  font-weight: 430;
+}
+
+.theme-light .nav-files-container .tree-item-self.nav-folder-title,
+.theme-light .nav-files-container .tree-item-self.nav-file-title,
+.theme-light .nav-files-container .nav-folder-title,
+.theme-light .nav-files-container .nav-file-title {
+  min-height: 2.1em;
+  margin-block: 0.08em;
+  border-radius: 3px;
+}
+
+.theme-light .nav-files-container .nav-folder-title:hover,
+.theme-light .nav-files-container .nav-file-title:hover,
+.theme-light .nav-files-container .tree-item-self:hover {
+  color: var(--trailmark-moonstone);
+  background: var(--nav-item-background-hover);
+  box-shadow: inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 36%, transparent);
+}
+
+.theme-light .nav-files-container .tree-item-self.is-active,
+.theme-light .nav-files-container .nav-folder-title.is-active,
+.theme-light .nav-files-container .nav-file-title.is-active {
+  color: var(--trailmark-moonstone);
+  background: var(--nav-item-background-active);
+  border-left-color: transparent;
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 58%, transparent),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 7%, transparent);
+}
+
+.theme-light .nav-files-container .tree-item-self.is-active .tree-item-inner,
+.theme-light .nav-files-container .nav-folder-title.is-active .nav-folder-title-content,
+.theme-light .nav-files-container .nav-file-title.is-active .nav-file-title-content,
+.theme-light .nav-files-container .tree-item-self.is-active .collapse-icon {
+  color: var(--trailmark-moonstone);
+}

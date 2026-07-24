@@ -1,0 +1,30 @@
+
+/* Image filters via image link fragments, e.g. ![[image.png#invert]] */
+.theme-dark img[alt*="#invert"],
+.theme-dark img[src*="#invert"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.theme-light img[alt*="#invertW"],
+.theme-light img[src*="#invertW"] {
+  filter: invert(1) hue-rotate(180deg);
+}
+
+.markdown-rendered img[alt*="#circle"],
+.markdown-rendered img[src*="#circle"] {
+  aspect-ratio: 1;
+  border-radius: 999px;
+  object-fit: cover;
+}
+
+.theme-dark .markdown-rendered img[alt*="#outline"],
+.theme-dark .markdown-rendered img[src*="#outline"] {
+  border: 1px solid #294452;
+  box-shadow: 0 0 0 3px rgba(111, 240, 232, 0.08);
+}
+
+.theme-light .markdown-rendered img[alt*="#outline"],
+.theme-light .markdown-rendered img[src*="#outline"] {
+  border: 1px solid #CDD7DC;
+  box-shadow: 0 0 0 3px rgba(17, 35, 47, 0.05);
+}

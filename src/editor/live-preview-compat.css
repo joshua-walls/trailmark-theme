@@ -1,0 +1,29 @@
+
+/* Compatibility with live-preview/editor wrappers */
+.markdown-source-view.mod-cm6 .cm-editor,
+.markdown-source-view.mod-cm6 .cm-scroller {
+  background: transparent;
+}
+
+.side-dock-ribbon-tab:hover,
+.side-dock-ribbon-action:hover {
+  color: var(--text-accent-hover);
+}
+
+.search-result-file-match,
+.search-result-file-title,
+.search-result-file-matches,
+.search-empty-state {
+  color: var(--text-normal);
+}
+
+.markdown-embed,
+.markdown-preview-view .markdown-embed .markdown-embed-content {
+  background: var(--background-primary-alt);
+  border: 1px solid var(--border-color);
+}
+
+.popover {
+  border-color: var(--border-color);
+  background: var(--background-primary);
+}

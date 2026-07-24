@@ -1,0 +1,31 @@
+
+/* Width helpers for tables, images, and iframes */
+.markdown-rendered.table-100 table,
+.markdown-rendered.img-100 img,
+.markdown-rendered.iframe-100 iframe,
+.markdown-preview-view.table-100 table,
+.markdown-preview-view.img-100 img,
+.markdown-preview-view.iframe-100 iframe {
+  width: 100%;
+  max-width: 100%;
+}
+
+.markdown-rendered.table-max table,
+.markdown-rendered.img-max img,
+.markdown-rendered.iframe-max iframe,
+.markdown-preview-view.table-max table,
+.markdown-preview-view.img-max img,
+.markdown-preview-view.iframe-max iframe {
+  width: 88%;
+  max-width: 88%;
+}
+
+.markdown-rendered.table-wide table,
+.markdown-rendered.img-wide img,
+.markdown-rendered.iframe-wide iframe,
+.markdown-preview-view.table-wide table,
+.markdown-preview-view.img-wide img,
+.markdown-preview-view.iframe-wide iframe {
+  width: min(100%, 1100px);
+  max-width: min(100%, 1100px);
+}

@@ -1,0 +1,143 @@
+
+/* Mobile dark drawer picker: prevent light-mode picker borders from leaking into dark mode. */
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer,
+  .workspace-drawer-inner,
+  .workspace-drawer-header,
+  .workspace-drawer-active-tab-container,
+  .workspace-drawer-active-tab-header,
+  .workspace-drawer-active-tab-selector,
+  .workspace-drawer-active-tab-selector-container,
+  .workspace-drawer-tab-container,
+  .workspace-drawer-tab-option-container,
+  .workspace-drawer-tab-option-item,
+  .workspace-drawer-ribbon-action,
+  .mobile-navbar,
+  .mobile-toolbar,
+  .mobile-tab-switcher,
+  .mobile-tab-switcher-container
+) {
+  color: var(--trailmark-dark-text-muted);
+  background: var(--trailmark-dark-nav-bg);
+  background-color: var(--trailmark-dark-nav-bg);
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 78%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-header::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-header::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .mobile-tab-switcher::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .mobile-tab-switcher::after {
+  background: var(--trailmark-dark-nav-bg);
+  background-color: var(--trailmark-dark-nav-bg);
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 78%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer-active-tab-container {
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-seafoam) 11%, transparent),
+    0 8px 22px color-mix(in srgb, #000 34%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer-active-tab-container *,
+  .workspace-drawer-active-tab-header *,
+  .workspace-drawer-tab-option-item *,
+  .workspace-drawer-ribbon-action *,
+  .mobile-navbar .clickable-icon,
+  .mobile-toolbar .clickable-icon,
+  .mobile-tab-switcher .clickable-icon
+) {
+  color: var(--trailmark-dark-text-muted);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer-tab-option-item.is-active,
+  .workspace-drawer-ribbon-action.is-active,
+  .mobile-navbar .clickable-icon.is-active,
+  .mobile-navbar .is-active,
+  .mobile-toolbar .clickable-icon.is-active,
+  .mobile-toolbar .is-active,
+  .mobile-tab-switcher .clickable-icon.is-active,
+  .mobile-tab-switcher .is-active
+) {
+  color: var(--trailmark-seafoam);
+  background: color-mix(in srgb, var(--trailmark-dark-surface-alt) 78%, var(--trailmark-dark-nav-bg));
+  background-color: color-mix(in srgb, var(--trailmark-dark-surface-alt) 78%, var(--trailmark-dark-nav-bg));
+  border-color: color-mix(in srgb, var(--trailmark-seafoam) 22%, var(--trailmark-dark-border));
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) :is(
+  .workspace-drawer.mod-right,
+  .workspace-drawer.mod-right .workspace-drawer-inner,
+  .workspace-drawer.mod-right .workspace-drawer-tab-container,
+  .workspace-drawer.mod-right .workspace-leaf,
+  .workspace-drawer.mod-right .workspace-leaf-content,
+  .workspace-drawer.mod-right .view-content,
+  .workspace-drawer.mod-right .view-header,
+  .workspace-drawer.mod-right .view-header-title-container,
+  .workspace-drawer.mod-right .backlink-pane,
+  .workspace-drawer.mod-right .outgoing-link-pane,
+  .workspace-drawer.mod-right .search-result-container,
+  .workspace-drawer.mod-right .search-results-children,
+  .workspace-drawer.mod-right .search-empty-state,
+  .workspace-drawer.mod-right .empty-state,
+  .workspace-drawer.mod-right .tree-item-children
+) {
+  color: var(--trailmark-dark-text-muted);
+  background: var(--trailmark-dark-bg);
+  background-color: var(--trailmark-dark-bg);
+  background-image: none;
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 76%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right :is(
+  .tree-item-self,
+  .search-result-file-title,
+  .search-result-file-match,
+  .search-result-file-matches,
+  .search-info-container,
+  .backlink-pane > .tree-item-self,
+  .outgoing-link-pane > .tree-item-self
+) {
+  color: var(--trailmark-dark-text-muted);
+  background: transparent;
+  background-color: transparent;
+  border-color: color-mix(in srgb, var(--trailmark-dark-border) 60%, transparent);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right :is(
+  .tree-item-self.is-clickable:hover,
+  .tree-item-self.is-clickable:active,
+  .search-result-file-match:hover
+) {
+  color: var(--trailmark-dark-text);
+  background: color-mix(in srgb, var(--trailmark-dark-surface) 78%, var(--trailmark-dark-bg));
+  background-color: color-mix(in srgb, var(--trailmark-dark-surface) 78%, var(--trailmark-dark-bg));
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right :is(
+  .tree-item-inner,
+  .search-result-file-title,
+  .search-result-file-match,
+  .empty-state,
+  .search-empty-state,
+  .workspace-leaf-content[data-type='backlink'] .view-content,
+  .workspace-leaf-content[data-type='outgoing-link'] .view-content
+) {
+  color: var(--trailmark-dark-text-muted);
+}
+
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .view-content::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .view-content::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .workspace-leaf-content::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .workspace-leaf-content::after,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .workspace-drawer-active-tab-container::before,
+:is(#trailmark-mobile-dark-override, body.theme-dark.is-mobile, body.is-mobile.theme-dark, body.is-mobile[data-theme='dark'], .theme-dark.is-mobile, .is-mobile .theme-dark) .workspace-drawer.mod-right .workspace-drawer-active-tab-container::after {
+  background: var(--trailmark-dark-bg);
+  background-color: var(--trailmark-dark-bg);
+  background-image: none;
+}

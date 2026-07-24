@@ -1,0 +1,66 @@
+
+/* Dataview card tables */
+.markdown-rendered.cards .dataview.table-view-table,
+.markdown-preview-view.cards .dataview.table-view-table {
+  display: block;
+}
+
+.markdown-rendered.cards .dataview.table-view-table thead,
+.markdown-preview-view.cards .dataview.table-view-table thead {
+  display: none;
+}
+
+.markdown-rendered.cards .dataview.table-view-table tbody,
+.markdown-preview-view.cards .dataview.table-view-table tbody {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 10px;
+}
+
+.markdown-rendered.cards.cards-cols-1 .dataview.table-view-table tbody,
+.markdown-preview-view.cards.cards-cols-1 .dataview.table-view-table tbody { grid-template-columns: repeat(1, minmax(0, 1fr)); }
+.markdown-rendered.cards.cards-cols-2 .dataview.table-view-table tbody,
+.markdown-preview-view.cards.cards-cols-2 .dataview.table-view-table tbody { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.markdown-rendered.cards.cards-cols-3 .dataview.table-view-table tbody,
+.markdown-preview-view.cards.cards-cols-3 .dataview.table-view-table tbody { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.markdown-rendered.cards.cards-cols-4 .dataview.table-view-table tbody,
+.markdown-preview-view.cards.cards-cols-4 .dataview.table-view-table tbody { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+
+.markdown-rendered.cards .dataview.table-view-table tr,
+.markdown-preview-view.cards .dataview.table-view-table tr {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--border-color);
+  border-radius: 6px;
+  background: var(--background-primary-alt);
+}
+
+.markdown-rendered.cards.cards-align-bottom .dataview.table-view-table td:last-child,
+.markdown-preview-view.cards.cards-align-bottom .dataview.table-view-table td:last-child {
+  margin-top: auto;
+}
+
+.markdown-rendered.cards .dataview.table-view-table td,
+.markdown-preview-view.cards .dataview.table-view-table td {
+  display: block;
+  border: 0;
+  background: transparent;
+}
+
+.markdown-rendered.cards.cards-cover .dataview.table-view-table img,
+.markdown-preview-view.cards.cards-cover .dataview.table-view-table img {
+  width: 100%;
+  object-fit: cover;
+}
+
+.markdown-rendered.cards.cards-16-9 .dataview.table-view-table img,
+.markdown-preview-view.cards.cards-16-9 .dataview.table-view-table img { aspect-ratio: 16 / 9; }
+.markdown-rendered.cards.cards-1-1 .dataview.table-view-table img,
+.markdown-preview-view.cards.cards-1-1 .dataview.table-view-table img { aspect-ratio: 1 / 1; }
+.markdown-rendered.cards.cards-2-1 .dataview.table-view-table img,
+.markdown-preview-view.cards.cards-2-1 .dataview.table-view-table img { aspect-ratio: 2 / 1; }
+.markdown-rendered.cards.cards-2-3 .dataview.table-view-table img,
+.markdown-preview-view.cards.cards-2-3 .dataview.table-view-table img { aspect-ratio: 2 / 3; }

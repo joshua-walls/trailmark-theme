@@ -1,0 +1,127 @@
+
+/* Path emphasis pass: quiet trail structure without noisy page texture. */
+
+.theme-dark .markdown-preview-sizer,
+.theme-light .markdown-preview-sizer {
+  position: relative;
+}
+
+.theme-dark .markdown-preview-sizer::before,
+.theme-light .markdown-preview-sizer::before {
+  content: "";
+  position: absolute;
+  left: -1.05rem;
+  top: 1.2rem;
+  bottom: 2.4rem;
+  width: 10px;
+  pointer-events: none;
+  opacity: 0.28;
+  background:
+    radial-gradient(
+      circle at 50% 0.4rem,
+      color-mix(in srgb, var(--trailmark-waypoint) 32%, transparent) 0 1.3px,
+      transparent 1.8px
+    ),
+    radial-gradient(
+      circle at 50% 2rem,
+      color-mix(in srgb, var(--trailmark-route) 24%, transparent) 0 1px,
+      transparent 1.6px
+    ),
+    linear-gradient(
+      180deg,
+      transparent,
+      color-mix(in srgb, var(--trailmark-route-muted) 12%, transparent) 14%,
+      color-mix(in srgb, var(--trailmark-waypoint) 10%, transparent) 46%,
+      color-mix(in srgb, var(--trailmark-route) 11%, transparent) 76%,
+      transparent
+    );
+  background-size: 10px 4.8rem, 10px 4.8rem, 2px 100%;
+  background-position: 0 0, 0 2.4rem, 4px 0;
+  background-repeat: repeat-y, repeat-y, no-repeat;
+}
+
+.theme-dark .markdown-rendered h3::after,
+.theme-dark .markdown-preview-view h3::after,
+.theme-light .markdown-rendered h3::after,
+.theme-light .markdown-preview-view h3::after {
+  content: "";
+  display: block;
+  width: min(4.5rem, 24%);
+  height: 1px;
+  margin-top: 0.22em;
+  border-radius: 999px;
+  opacity: 0.34;
+  background:
+    linear-gradient(
+      92deg,
+      transparent,
+      color-mix(in srgb, var(--trailmark-route) 44%, transparent) 22%,
+      color-mix(in srgb, var(--trailmark-waypoint) 30%, transparent) 56%,
+      transparent
+    );
+}
+
+.theme-dark blockquote,
+.theme-light blockquote,
+.theme-dark .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-quote,
+.theme-light .markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-quote {
+  box-shadow: inset 7px 0 14px color-mix(in srgb, var(--trailmark-route) 3%, transparent);
+}
+
+.theme-dark .nav-files-container .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children {
+  border-left-style: dashed;
+}
+
+.theme-dark .nav-files-container .nav-folder-title.is-active::after,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title.is-active::after {
+  width: 5px;
+  height: 5px;
+  opacity: 0.66;
+  box-shadow: none;
+}
+
+.theme-dark .workspace-leaf.mod-active,
+.theme-light .workspace-leaf.mod-active {
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 82%, transparent),
+    inset 7px 0 18px color-mix(in srgb, var(--trailmark-route) 6%, transparent),
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-route) 18%, transparent);
+}
+
+.theme-dark .workspace-tab-header.is-active::before,
+.theme-light .workspace-tab-header.is-active::before {
+  content: "";
+  position: absolute;
+  left: 0.88rem;
+  right: 0.88rem;
+  bottom: 2px;
+  height: 5px;
+  border-radius: 999px;
+  opacity: 0.16;
+  background:
+    radial-gradient(
+      ellipse at 35% 50%,
+      var(--trailmark-waypoint),
+      color-mix(in srgb, var(--trailmark-route) 56%, transparent) 42%,
+      transparent 72%
+    );
+}
+
+.theme-dark table,
+.theme-dark .markdown-rendered table,
+.theme-dark .markdown-preview-view table,
+.theme-light table,
+.theme-light .markdown-rendered table,
+.theme-light .markdown-preview-view table {
+  border-left: 2px solid color-mix(in srgb, var(--trailmark-waypoint) 46%, transparent);
+}
+
+.theme-dark tbody tr:hover td:first-child,
+.theme-dark .markdown-rendered tbody tr:hover td:first-child,
+.theme-dark .markdown-preview-view tbody tr:hover td:first-child,
+.theme-light tbody tr:hover td:first-child,
+.theme-light .markdown-rendered tbody tr:hover td:first-child,
+.theme-light .markdown-preview-view tbody tr:hover td:first-child {
+  box-shadow: inset 3px 0 0 color-mix(in srgb, var(--trailmark-route) 68%, transparent);
+}

@@ -1,0 +1,401 @@
+
+/* Dark ridge pass: sharper Trailmark contrast, guided by Night Ridge without copying it. */
+.theme-dark,
+body[data-theme='dark'] {
+  --background-primary: var(--trailmark-dark-bg);
+  --background-primary-alt: var(--trailmark-dark-bg-subtle);
+  --background-secondary: var(--trailmark-dark-nav-bg);
+  --background-secondary-alt: var(--trailmark-dark-surface);
+  --background-accent: var(--trailmark-dark-surface-alt);
+  --background-modifier-hover: color-mix(in srgb, var(--trailmark-seafoam) 8%, var(--trailmark-dark-surface));
+  --background-modifier-active-hover: color-mix(in srgb, var(--trailmark-harvest-orange) 10%, var(--trailmark-dark-surface-alt));
+  --background-modifier-border: color-mix(in srgb, var(--trailmark-dark-border) 82%, var(--trailmark-dark-bg));
+  --background-modifier-border-hover: color-mix(in srgb, var(--trailmark-seafoam) 28%, var(--trailmark-dark-border));
+  --background-modifier-border-focus: color-mix(in srgb, var(--trailmark-harvest-orange) 58%, var(--trailmark-dark-border));
+  --background-modifier-form-field: color-mix(in srgb, var(--trailmark-dark-surface) 68%, var(--trailmark-dark-bg));
+  --background-modifier-form-field-highlighted: color-mix(in srgb, var(--trailmark-seafoam) 11%, var(--trailmark-dark-surface));
+
+  --text-normal: var(--trailmark-dark-text);
+  --text-muted: var(--trailmark-dark-text-muted);
+  --text-faint: color-mix(in srgb, var(--trailmark-dark-text-muted) 58%, var(--trailmark-dark-bg));
+  --text-accent: var(--trailmark-harvest-orange);
+  --text-accent-hover: var(--trailmark-seafoam);
+  --text-selection: color-mix(in srgb, var(--trailmark-harvest-orange) 24%, transparent);
+  --text-highlight-bg: color-mix(in srgb, var(--trailmark-harvest-orange) 30%, var(--trailmark-dark-bg));
+  --text-on-accent: #061016;
+
+  --h1-color: var(--trailmark-harvest-orange);
+  --h2-color: var(--trailmark-seafoam);
+  --h3-color: color-mix(in srgb, var(--trailmark-seafoam) 82%, var(--trailmark-cloud));
+  --h4-color: color-mix(in srgb, var(--trailmark-harvest-orange) 82%, var(--trailmark-campfire));
+  --h5-color: var(--trailmark-seafoam);
+  --h6-color: color-mix(in srgb, var(--trailmark-stone) 84%, var(--trailmark-dark-text));
+  --inline-title-color: color-mix(in srgb, var(--trailmark-cloud) 82%, var(--trailmark-seafoam));
+  --h1-weight: 720;
+  --h2-weight: 690;
+  --h3-weight: 640;
+
+  --link-color: var(--trailmark-seafoam);
+  --link-color-hover: var(--trailmark-harvest-orange);
+  --link-external-color: var(--trailmark-harvest-orange);
+  --link-external-color-hover: var(--trailmark-harvest-orange);
+  --link-unresolved-color: color-mix(in srgb, var(--trailmark-harvest-orange) 76%, var(--trailmark-dark-text-muted));
+  --link-decoration: none;
+  --link-decoration-hover: underline;
+
+  --tag-color: color-mix(in srgb, var(--trailmark-harvest-orange) 90%, var(--trailmark-cloud));
+  --tag-color-hover: var(--trailmark-cloud);
+  --tag-background: color-mix(in srgb, var(--trailmark-harvest-orange) 14%, var(--trailmark-dark-bg));
+  --tag-background-hover: color-mix(in srgb, var(--trailmark-harvest-orange) 28%, var(--trailmark-dark-surface));
+  --tag-border-color: color-mix(in srgb, var(--trailmark-harvest-orange) 35%, transparent);
+  --tag-border-color-hover: color-mix(in srgb, var(--trailmark-harvest-orange) 58%, transparent);
+
+  --inline-code: var(--trailmark-seafoam);
+  --code-background: color-mix(in srgb, var(--trailmark-dark-bg) 82%, #000);
+  --code-normal: color-mix(in srgb, var(--trailmark-dark-text) 84%, var(--trailmark-seafoam));
+  --code-comment: color-mix(in srgb, var(--trailmark-stone) 68%, var(--trailmark-dark-bg));
+  --pre-code: color-mix(in srgb, var(--trailmark-dark-bg) 86%, #000);
+  --code-block: color-mix(in srgb, var(--trailmark-dark-text) 92%, var(--trailmark-seafoam));
+
+  --nav-item-size: 0.95em;
+  --nav-item-color: color-mix(in srgb, var(--trailmark-dark-text-muted) 78%, var(--trailmark-dark-bg));
+  --nav-item-color-hover: color-mix(in srgb, var(--trailmark-cloud) 88%, var(--trailmark-seafoam));
+  --nav-item-color-active: var(--trailmark-cloud);
+  --nav-item-background-hover: color-mix(in srgb, var(--trailmark-seafoam) 7%, transparent);
+  --nav-item-background-active: color-mix(in srgb, var(--trailmark-dark-surface-alt) 74%, var(--trailmark-harvest-orange) 12%);
+  --nav-item-weight-active: 620;
+  --nav-indentation-guide-color: color-mix(in srgb, var(--trailmark-route-soft) 24%, transparent);
+
+  --metadata-background: color-mix(in srgb, var(--trailmark-dark-surface) 55%, var(--trailmark-dark-bg));
+  --metadata-border-color: color-mix(in srgb, var(--trailmark-seafoam) 16%, var(--trailmark-dark-border));
+  --metadata-label-text-color: color-mix(in srgb, var(--trailmark-dark-text-muted) 76%, var(--trailmark-seafoam));
+  --metadata-input-text-color: var(--trailmark-dark-text);
+
+  --table-background: color-mix(in srgb, var(--trailmark-dark-bg-subtle) 82%, var(--trailmark-dark-bg));
+  --table-header-background: color-mix(in srgb, var(--trailmark-dark-surface) 84%, var(--trailmark-seafoam) 4%);
+  --table-row-background-hover: color-mix(in srgb, var(--trailmark-seafoam) 7%, var(--trailmark-dark-surface));
+  --table-border-color: color-mix(in srgb, var(--trailmark-dark-border) 76%, var(--trailmark-dark-bg));
+
+  --blockquote-border: var(--trailmark-harvest-orange);
+  --border-color: var(--background-modifier-border);
+  --hr-color: color-mix(in srgb, var(--trailmark-dark-border) 64%, transparent);
+  --ribbon-background: var(--trailmark-dark-nav-bg);
+  --titlebar-background: var(--trailmark-dark-nav-bg);
+  --titlebar-background-focused: var(--trailmark-dark-nav-bg);
+}
+
+.theme-dark .workspace-split.mod-left-split,
+.theme-dark .workspace-split.mod-right-split,
+.theme-dark .workspace-ribbon,
+.theme-dark .nav-files-container,
+.theme-dark .workspace-tabs .workspace-tab-header-container,
+.theme-dark .view-header,
+.theme-dark .titlebar,
+.theme-dark .titlebar-button-container,
+.theme-dark .workspace-sidedock-vault-profile,
+.theme-dark .status-bar {
+  background: var(--trailmark-dark-nav-bg);
+  background-color: var(--trailmark-dark-nav-bg);
+  border-color: var(--background-modifier-border);
+}
+
+.theme-dark .workspace-tabs,
+.theme-dark .workspace-tab-container,
+.theme-dark .workspace-leaf-content,
+.theme-dark .workspace-leaf-content[data-type],
+.theme-dark .markdown-source-view,
+.theme-dark .markdown-preview-view,
+.theme-dark .view-content {
+  background: var(--background-primary);
+  background-color: var(--background-primary);
+}
+
+.theme-dark .metadata-container,
+.theme-dark .metadata-properties,
+.theme-dark .callout,
+.theme-dark .markdown-embed,
+.theme-dark .modal,
+.theme-dark .prompt,
+.theme-dark .popover,
+.theme-dark .menu,
+.theme-dark .suggestion-container,
+.theme-dark .search-result-container,
+.theme-dark .setting-item {
+  background: var(--background-primary-alt);
+  border-color: var(--background-modifier-border);
+}
+
+.theme-dark .metadata-properties {
+  background: var(--metadata-background);
+  border-color: var(--metadata-border-color);
+  box-shadow:
+    inset 0 1px 0 color-mix(in srgb, var(--trailmark-seafoam) 7%, transparent),
+    0 0 0 1px color-mix(in srgb, #000 44%, transparent);
+}
+
+.theme-dark .callout {
+  background:
+    linear-gradient(
+      92deg,
+      color-mix(in srgb, var(--trailmark-callout-signal, var(--trailmark-harvest-orange)) 8%, var(--background-primary-alt)),
+      var(--background-primary-alt) 38%,
+      color-mix(in srgb, var(--trailmark-dark-bg) 28%, var(--background-primary-alt))
+    );
+  border-color: color-mix(in srgb, var(--trailmark-callout-signal, var(--trailmark-harvest-orange)) 30%, var(--background-modifier-border));
+}
+
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-rendered h1,
+.theme-dark .cm-header-1,
+.theme-dark .cm-line.HyperMD-header-1,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-1 {
+  color: var(--h1-color);
+}
+
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-rendered h2,
+.theme-dark .cm-header-2,
+.theme-dark .cm-line.HyperMD-header-2,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 {
+  color: var(--h2-color);
+  border-bottom-color: color-mix(in srgb, var(--trailmark-seafoam) 30%, transparent);
+}
+
+.theme-dark .markdown-preview-view h3,
+.theme-dark .markdown-rendered h3,
+.theme-dark .cm-header-3,
+.theme-dark .cm-line.HyperMD-header-3,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 {
+  color: var(--h3-color);
+}
+
+.theme-dark .markdown-preview-view h4,
+.theme-dark .markdown-rendered h4,
+.theme-dark .cm-header-4,
+.theme-dark .cm-line.HyperMD-header-4,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-4 {
+  color: var(--h4-color);
+}
+
+.theme-dark .markdown-preview-view h5,
+.theme-dark .markdown-rendered h5,
+.theme-dark .cm-header-5,
+.theme-dark .cm-line.HyperMD-header-5,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 {
+  color: var(--h5-color);
+}
+
+.theme-dark .markdown-preview-view h6,
+.theme-dark .markdown-rendered h6,
+.theme-dark .cm-header-6,
+.theme-dark .cm-line.HyperMD-header-6,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-6 {
+  color: var(--h6-color);
+}
+
+.theme-dark .inline-title,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title {
+  color: var(--inline-title-color);
+}
+
+.theme-dark .internal-link,
+.theme-dark .cm-hmd-internal-link,
+.theme-dark .cm-hmd-internal-link .cm-underline,
+.theme-dark .markdown-rendered .internal-link,
+.theme-dark .markdown-preview-view .internal-link {
+  color: var(--link-color);
+}
+
+.theme-dark a:not(.internal-link):not(.tag),
+.theme-dark .external-link,
+.theme-dark .cm-link,
+.theme-dark .cm-url {
+  color: var(--link-external-color);
+}
+
+.theme-dark .internal-link:hover,
+.theme-dark .cm-hmd-internal-link:hover,
+.theme-dark .markdown-rendered .internal-link:hover,
+.theme-dark .markdown-preview-view .internal-link:hover {
+  color: var(--link-color-hover);
+}
+
+.theme-dark a:not(.internal-link):not(.tag):hover,
+.theme-dark .external-link:hover,
+.theme-dark .cm-link:hover,
+.theme-dark .cm-url:hover {
+  color: var(--link-external-color-hover);
+}
+
+.theme-dark .cm-hashtag,
+.theme-dark a.tag,
+.theme-dark .metadata-property[data-property-key='tags'] .multi-select-pill {
+  color: var(--tag-color);
+  background: var(--tag-background);
+  border-color: var(--tag-border-color);
+}
+
+.theme-dark .cm-hashtag:hover,
+.theme-dark a.tag:hover,
+.theme-dark .metadata-property[data-property-key='tags'] .multi-select-pill:hover {
+  color: var(--tag-color-hover);
+  background: var(--tag-background-hover);
+  border-color: var(--tag-border-color-hover);
+}
+
+.theme-dark .nav-files-container {
+  --trailmark-folder-depth-color: var(--trailmark-harvest-orange);
+}
+
+.theme-dark .nav-files-container .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-seafoam);
+}
+
+.theme-dark .nav-files-container .nav-folder-children .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: color-mix(in srgb, var(--trailmark-harvest-orange) 84%, var(--trailmark-campfire));
+}
+
+.theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: var(--trailmark-seafoam-soft);
+}
+
+.theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: color-mix(in srgb, var(--trailmark-harvest-orange) 76%, var(--trailmark-cloud));
+}
+
+.theme-dark .nav-files-container .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children .nav-folder-children,
+.theme-dark .nav-files-container .tree-item-children .tree-item-children .tree-item-children .tree-item-children .tree-item-children {
+  --trailmark-folder-depth-color: color-mix(in srgb, var(--trailmark-seafoam) 78%, var(--trailmark-cloud));
+}
+
+.theme-dark .nav-files-container .nav-folder-title,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title,
+.theme-dark .nav-files-container .nav-folder-title .nav-folder-title-content,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title .tree-item-inner {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-harvest-orange)) 90%, var(--trailmark-cloud));
+  font-weight: 560;
+}
+
+.theme-dark .nav-files-container .nav-folder-title .collapse-icon,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title .collapse-icon {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-harvest-orange)) 76%, var(--trailmark-dark-text-muted));
+}
+
+.theme-dark .nav-files-container .nav-file-title,
+.theme-dark .nav-files-container .tree-item-self.nav-file-title,
+.theme-dark .nav-files-container .nav-file-title .nav-file-title-content,
+.theme-dark .nav-files-container .tree-item-self.nav-file-title .tree-item-inner {
+  color: var(--trailmark-dark-file);
+  font-weight: 430;
+}
+
+.theme-dark .nav-files-container .nav-folder-title:hover,
+.theme-dark .nav-files-container .nav-file-title:hover,
+.theme-dark .nav-files-container .tree-item-self:hover {
+  color: var(--nav-item-color-hover);
+  background: var(--nav-item-background-hover);
+}
+
+.theme-dark .nav-files-container .tree-item-self.is-active,
+.theme-dark .nav-files-container .tree-item-self.nav-file-title.is-active,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title.is-active,
+.theme-dark .nav-files-container .nav-folder-title.is-active,
+.theme-dark .nav-files-container .nav-file-title.is-active {
+  color: var(--nav-item-color-active);
+  background:
+    radial-gradient(
+      ellipse 48px 100% at 0 50%,
+      color-mix(in srgb, var(--trailmark-harvest-orange) 20%, transparent),
+      color-mix(in srgb, var(--trailmark-seafoam) 8%, transparent) 48%,
+      transparent 78%
+    ),
+    var(--nav-item-background-active);
+  border-left: 0;
+  border-right: 0;
+  box-shadow: inset 2px 0 0 var(--trailmark-harvest-orange);
+}
+
+.theme-dark code:not(pre code),
+.theme-dark .cm-inline-code {
+  color: var(--inline-code);
+  background: color-mix(in srgb, var(--trailmark-seafoam) 9%, var(--trailmark-dark-bg));
+  border-color: color-mix(in srgb, var(--trailmark-seafoam) 20%, transparent);
+}
+
+.theme-dark pre,
+.theme-dark .markdown-preview-view pre,
+.theme-dark .markdown-rendered pre,
+.theme-dark .HyperMD-codeblock-bg {
+  background: var(--code-background);
+  border-color: color-mix(in srgb, var(--trailmark-seafoam) 18%, var(--background-modifier-border));
+}
+
+.theme-dark table,
+.theme-dark .markdown-rendered table,
+.theme-dark .markdown-preview-view table {
+  background: var(--table-background);
+  border-color: var(--table-border-color);
+}
+
+.theme-dark th,
+.theme-dark thead,
+.theme-dark .markdown-rendered th,
+.theme-dark .markdown-preview-view th {
+  background: var(--table-header-background);
+  color: color-mix(in srgb, var(--trailmark-cloud) 84%, var(--trailmark-seafoam));
+}
+
+.theme-dark tbody tr:hover td,
+.theme-dark .markdown-rendered tbody tr:hover td,
+.theme-dark .markdown-preview-view tbody tr:hover td {
+  background: var(--table-row-background-hover);
+}
+
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote,
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote *,
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout,
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout * {
+  color: color-mix(in srgb, var(--trailmark-dark-text-muted) 86%, var(--trailmark-dark-text));
+}
+
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote .cm-formatting-quote,
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout .cm-formatting-quote {
+  color: color-mix(in srgb, var(--trailmark-route-soft) 58%, var(--trailmark-dark-text-muted));
+}
+
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout:is(.cm-callout-info, .cm-callout-tip, .cm-callout-hint, .cm-hmd-callout-info, .cm-hmd-callout-tip, .cm-hmd-callout-hint) :is(.cm-hmd-callout, .cm-callout, .cm-formatting),
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout:is(.cm-callout-success, .cm-callout-check, .cm-callout-done, .cm-callout-todo, .cm-hmd-callout-success, .cm-hmd-callout-check, .cm-hmd-callout-done, .cm-hmd-callout-todo) :is(.cm-hmd-callout, .cm-callout, .cm-formatting) {
+  color: var(--trailmark-seafoam);
+}
+
+.theme-dark .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout:is(.cm-callout-warning, .cm-callout-caution, .cm-callout-question, .cm-callout-help, .cm-callout-faq, .cm-callout-attention, .cm-callout-danger, .cm-callout-error, .cm-callout-fail, .cm-callout-failure, .cm-callout-missing, .cm-callout-bug, .cm-hmd-callout-warning, .cm-hmd-callout-caution, .cm-hmd-callout-question, .cm-hmd-callout-help, .cm-hmd-callout-faq, .cm-hmd-callout-attention, .cm-hmd-callout-danger, .cm-hmd-callout-error, .cm-hmd-callout-fail, .cm-hmd-callout-failure, .cm-hmd-callout-missing, .cm-hmd-callout-bug) :is(.cm-hmd-callout, .cm-callout, .cm-formatting) {
+  color: var(--trailmark-campfire);
+}
+
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote,
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote *,
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout,
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout * {
+  color: color-mix(in srgb, var(--trailmark-light-ink-muted) 88%, var(--trailmark-light-ink));
+}
+
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-quote .cm-formatting-quote,
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout .cm-formatting-quote {
+  color: color-mix(in srgb, var(--trailmark-route-muted-base) 58%, var(--trailmark-light-text-muted));
+}
+
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout:is(.cm-callout-info, .cm-callout-tip, .cm-callout-hint, .cm-callout-success, .cm-callout-check, .cm-callout-done, .cm-callout-todo, .cm-hmd-callout-info, .cm-hmd-callout-tip, .cm-hmd-callout-hint, .cm-hmd-callout-success, .cm-hmd-callout-check, .cm-hmd-callout-done, .cm-hmd-callout-todo) :is(.cm-hmd-callout, .cm-callout, .cm-formatting) {
+  color: var(--trailmark-route);
+}
+
+.theme-light .markdown-source-view.mod-cm6:not(.is-live-preview) .cm-line.HyperMD-callout:is(.cm-callout-warning, .cm-callout-caution, .cm-callout-question, .cm-callout-help, .cm-callout-faq, .cm-callout-attention, .cm-callout-danger, .cm-callout-error, .cm-callout-fail, .cm-callout-failure, .cm-callout-missing, .cm-callout-bug, .cm-hmd-callout-warning, .cm-hmd-callout-caution, .cm-hmd-callout-question, .cm-hmd-callout-help, .cm-hmd-callout-faq, .cm-hmd-callout-attention, .cm-hmd-callout-danger, .cm-hmd-callout-error, .cm-hmd-callout-fail, .cm-hmd-callout-failure, .cm-hmd-callout-missing, .cm-hmd-callout-bug) :is(.cm-hmd-callout, .cm-callout, .cm-formatting) {
+  color: var(--trailmark-canyon);
+}
+
+.theme-dark .markdown-preview-sizer::before {
+  opacity: 0.34;
+}

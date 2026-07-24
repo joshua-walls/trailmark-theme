@@ -1,0 +1,246 @@
+
+/* Trailmark palette contract: keep the effective theme aligned to the base palette. */
+.theme-light,
+body[data-theme='light'] {
+  --background-primary: var(--trailmark-light-bg);
+  --background-primary-alt: var(--trailmark-light-surface);
+  --background-accent: var(--trailmark-light-surface-alt);
+  --background-modifier-hover: var(--trailmark-light-bg-subtle);
+  --background-modifier-active-hover: var(--trailmark-light-bg-subtle);
+  --background-modifier-success: var(--trailmark-seafoam);
+
+  --text-normal: var(--trailmark-black);
+  --text-muted: var(--trailmark-light-text-muted);
+  --text-faint: var(--trailmark-light-text-muted);
+  --text-accent: var(--trailmark-harvest-orange);
+  --text-accent-hover: var(--trailmark-moonstone);
+  --text-on-accent: var(--trailmark-cloud);
+
+  --h1-color: var(--trailmark-moonstone);
+  --h2-color: var(--trailmark-moonstone);
+  --h3-color: var(--trailmark-moonstone);
+  --h4-color: var(--trailmark-black);
+  --h5-color: var(--trailmark-light-text-muted);
+  --h6-color: var(--trailmark-light-text-muted);
+  --inline-title-color: var(--trailmark-moonstone);
+
+  --interactive-accent: var(--trailmark-harvest-orange);
+  --interactive-accent-hover: var(--trailmark-harvest-orange);
+  --interactive-accent-rgb: 255, 84, 50;
+  --hr-color: var(--trailmark-light-border);
+  --blockquote-border: var(--trailmark-harvest-orange);
+  --inline-code: var(--trailmark-moonstone);
+  --code-block: var(--trailmark-black);
+  --pre-code: var(--trailmark-light-surface);
+  --nav-item-background-active: var(--trailmark-light-surface);
+  --nav-item-color-active: var(--trailmark-moonstone);
+  --graph-text: var(--trailmark-light-text-muted);
+  --graph-line: rgba(17, 35, 47, 0.2);
+  --graph-node: rgba(201, 74, 50, 0.62);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: #167B78;
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
+}
+
+.theme-dark,
+body[data-theme='dark'] {
+  --background-modifier-success: var(--trailmark-seafoam);
+
+  --interactive-accent: var(--trailmark-harvest-orange);
+  --interactive-accent-hover: var(--trailmark-harvest-orange);
+  --interactive-accent-rgb: 255, 84, 50;
+  --graph-text: var(--trailmark-dark-text-muted);
+  --graph-line: rgba(184, 196, 202, 0.22);
+  --graph-node: rgba(255, 84, 50, 0.72);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: var(--trailmark-seafoam);
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
+}
+
+.theme-light .view-header,
+.theme-light .workspace-tabs,
+.theme-light .workspace-tab-container,
+.theme-light .workspace-leaf-content,
+.theme-light .workspace-leaf-content[data-type],
+.theme-light .markdown-source-view,
+.theme-light .markdown-preview-view,
+.theme-light .view-content {
+  background: var(--trailmark-light-bg);
+}
+
+.theme-light .workspace-split.mod-left-split,
+.theme-light .workspace-split.mod-right-split,
+.theme-light .nav-files-container,
+.theme-light .workspace-ribbon,
+.theme-light .workspace-tabs .workspace-tab-header-container {
+  background: var(--trailmark-moonstone);
+  border-color: var(--trailmark-moonstone);
+}
+
+.theme-light .metadata-container,
+.theme-light .metadata-properties,
+.theme-light .callout,
+.theme-light .markdown-embed,
+.theme-light .modal,
+.theme-light .prompt,
+.theme-light .popover,
+.theme-light .menu,
+.theme-light .suggestion-container,
+.theme-light .search-result-container,
+.theme-light .setting-item,
+.theme-light pre,
+.theme-light code,
+.theme-light .markdown-preview-view pre,
+.theme-light .cm-s-obsidian pre.HyperMD-codeblock {
+  background: var(--trailmark-light-surface);
+  border-color: var(--trailmark-light-border);
+}
+
+.theme-dark .workspace-split.mod-left-split,
+.theme-dark .workspace-split.mod-right-split,
+.theme-dark .nav-files-container,
+.theme-dark .workspace-ribbon,
+.theme-dark .workspace-tabs .workspace-tab-header-container,
+.theme-dark .view-header {
+  background: var(--trailmark-dark-nav-bg);
+  border-color: var(--trailmark-dark-border);
+}
+
+.theme-light h1,
+.theme-light .markdown-preview-view h1,
+.theme-light .markdown-rendered h1,
+.theme-light .cm-header-1,
+.theme-light .cm-line.HyperMD-header-1,
+.theme-light .markdown-source-view.mod-cm6 .cm-header-1 {
+  color: #C94A32;
+}
+
+.theme-light h2,
+.theme-light .markdown-preview-view h2,
+.theme-light .markdown-rendered h2,
+.theme-light .cm-header-2,
+.theme-light .cm-line.HyperMD-header-2,
+.theme-light .markdown-source-view.mod-cm6 .cm-header-2 {
+  color: #167B78;
+}
+
+.theme-light h3,
+.theme-light .markdown-preview-view h3,
+.theme-light .markdown-rendered h3,
+.theme-light .cm-header-3,
+.theme-light .cm-line.HyperMD-header-3,
+.theme-light .markdown-source-view.mod-cm6 .cm-header-3 {
+  color: #416F82;
+}
+
+.theme-dark h1,
+.theme-dark .markdown-preview-view h1,
+.theme-dark .markdown-rendered h1,
+.theme-dark .cm-header-1,
+.theme-dark .cm-line.HyperMD-header-1,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-1 {
+  color: #FF5432;
+  border-left-color: var(--trailmark-harvest-orange);
+}
+
+.theme-dark h2,
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-rendered h2,
+.theme-dark .cm-header-2,
+.theme-dark .cm-line.HyperMD-header-2,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 {
+  color: #6FF0E8;
+}
+
+.theme-dark h3,
+.theme-dark .markdown-preview-view h3,
+.theme-dark .markdown-rendered h3,
+.theme-dark .cm-header-3,
+.theme-dark .cm-line.HyperMD-header-3,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 {
+  color: var(--trailmark-route-soft);
+}
+
+.theme-light h4,
+.theme-light .markdown-preview-view h4,
+.theme-light .markdown-rendered h4,
+.theme-light .cm-header-4 {
+  color: #D86147;
+}
+
+.theme-light h5,
+.theme-light .markdown-preview-view h5,
+.theme-light .markdown-rendered h5,
+.theme-light .cm-header-5 {
+  color: #0E918C;
+}
+
+.theme-light h6,
+.theme-light .markdown-preview-view h6,
+.theme-light .markdown-rendered h6,
+.theme-light .cm-header-6 {
+  color: #526773;
+}
+
+.theme-dark h4,
+.theme-dark .markdown-preview-view h4,
+.theme-dark .markdown-rendered h4,
+.theme-dark .cm-header-4 {
+  color: var(--trailmark-campfire);
+}
+
+.theme-dark h5,
+.theme-dark .markdown-preview-view h5,
+.theme-dark .markdown-rendered h5,
+.theme-dark .cm-header-5 {
+  color: var(--trailmark-seafoam-soft);
+}
+
+.theme-dark h6,
+.theme-dark .markdown-preview-view h6,
+.theme-dark .markdown-rendered h6,
+.theme-dark .cm-header-6 {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-light .tree-item-self.nav-file-title.is-active,
+.theme-light .tree-item-self.nav-folder-title.is-active,
+.theme-light .nav-file-title.is-active,
+.theme-light .nav-folder-title.is-active,
+.theme-dark .tree-item-self.nav-file-title.is-active,
+.theme-dark .tree-item-self.nav-folder-title.is-active,
+.theme-dark .nav-file-title.is-active,
+.theme-dark .nav-folder-title.is-active {
+  border-left-color: var(--trailmark-harvest-orange);
+}
+
+.theme-light button.mod-cta,
+.theme-light .mod-cta,
+.theme-dark button.mod-cta,
+.theme-dark .mod-cta,
+.theme-light .checkbox-container.is-enabled,
+.theme-dark .checkbox-container.is-enabled {
+  background-color: var(--trailmark-harvest-orange);
+  border-color: var(--trailmark-harvest-orange);
+  color: var(--trailmark-cloud);
+}
+
+.theme-light .internal-link,
+.theme-light .cm-hmd-internal-link,
+.theme-light .cm-hmd-internal-link .cm-underline,
+.theme-light .markdown-rendered .internal-link,
+.theme-light .markdown-preview-view .internal-link {
+  color: var(--trailmark-moonstone);
+}
+
+.theme-dark .internal-link,
+.theme-dark .cm-hmd-internal-link,
+.theme-dark .cm-hmd-internal-link .cm-underline,
+.theme-dark .markdown-rendered .internal-link,
+.theme-dark .markdown-preview-view .internal-link,
+.theme-dark code:not(pre code),
+.theme-dark .cm-inline-code {
+  color: var(--trailmark-seafoam);
+}

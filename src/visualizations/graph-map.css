@@ -1,0 +1,34 @@
+/* Graph view: map marks use Trailmark graph tokens instead of default app colors. */
+.graph-view.color-line,
+.graph-view.color-arrow {
+  color: var(--graph-line);
+}
+
+.graph-view.color-fill,
+.graph-view.color-circle {
+  color: var(--graph-node);
+}
+
+.graph-view.color-fill-highlight,
+.graph-view.color-circle-highlight {
+  color: var(--graph-node-focused);
+}
+
+.graph-view.color-fill-unresolved,
+.graph-view.color-circle-unresolved {
+  color: var(--graph-node-unresolved);
+}
+
+.graph-view.color-fill-tag,
+.graph-view.color-circle-tag {
+  color: var(--graph-node-tag);
+}
+
+.graph-view.color-fill-attachment,
+.graph-view.color-circle-attachment {
+  color: var(--graph-node-attachment);
+}
+
+.graph-view.color-text {
+  color: var(--graph-text);
+}

@@ -1,0 +1,446 @@
+/*
+  Trailmark Theme
+  Purpose: a grounded Obsidian theme built from a restrained outdoor-industrial palette.
+*/
+
+:root {
+  --trailmark-moonstone: #11232F;
+  --trailmark-harvest-orange: #FF5432;
+  --trailmark-seafoam: #6FF0E8;
+  --trailmark-fog: #F5F7F8;
+  --trailmark-cloud: #FFFFFF;
+  --trailmark-black: #111820;
+  --trailmark-copper: #C94A32;
+  --trailmark-canyon: #B74430;
+  --trailmark-clay: #D86147;
+  --trailmark-campfire: #FF8A70;
+  --trailmark-route: #167B78;
+  --trailmark-route-muted-base: #456C7D;
+  --trailmark-route-muted: var(--trailmark-route-muted-base);
+  --trailmark-route-soft: #5F91A5;
+  --trailmark-route-pale: #9DC8D4;
+  --trailmark-seafoam-soft: #A8FFF8;
+  --trailmark-stone: #9DAEB6;
+  --trailmark-stone-muted: #7896A3;
+  --trailmark-trail-brown: #8A4E16;
+  --trailmark-trail-olive: #6D5E1E;
+
+  --trailmark-light-bg: #F5F7F8;
+  --trailmark-light-bg-subtle: #EEF1F3;
+  --trailmark-light-surface: #FFFFFF;
+  --trailmark-light-surface-alt: #F9FAFB;
+  --trailmark-light-border: #D7DEE3;
+  --trailmark-light-text-muted: #5B6670;
+  --trailmark-light-chrome: #E8EEF1;
+  --trailmark-light-chrome-subtle: #EEF4F6;
+  --trailmark-light-chrome-border: #CDD7DC;
+  --trailmark-light-ink: #1B3240;
+  --trailmark-light-ink-muted: #536A74;
+  --trailmark-light-file: #415761;
+
+  --trailmark-dark-bg: #050B10;
+  --trailmark-dark-bg-subtle: #08131A;
+  --trailmark-dark-surface: #102632;
+  --trailmark-dark-surface-alt: #183A48;
+  --trailmark-dark-border: #315563;
+  --trailmark-dark-text-muted: #B9C8CE;
+  --trailmark-dark-nav-bg: #060E15;
+  --trailmark-dark-text: #E4EEF1;
+  --trailmark-dark-file: #D0DBDF;
+
+  --trailmark-radius-s: 4px;
+  --trailmark-radius-m: 6px;
+  --trailmark-font-stack: "Avenir", "Avenir Next", "Inter", -apple-system, BlinkMacSystemFont, sans-serif;
+
+  --font-family-editor: var(--trailmark-font-stack);
+  --font-family-preview: var(--trailmark-font-stack);
+  --font-family-interface: var(--trailmark-font-stack);
+  --font-family-monospace: "SFMono-Regular", "SFMono", Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  --font-mermaid: var(--trailmark-font-stack);
+  --mermaid-font-family: var(--trailmark-font-stack);
+  --mermaid-alt-font-family: var(--trailmark-font-stack);
+}
+
+.theme-light,
+.theme-dark,
+body[data-theme='light'],
+body[data-theme='dark'] {
+  --accent-h: 9;
+  --accent-s: 100%;
+  --accent-l: 60%;
+  --color-accent: #FF5432;
+  --color-accent-hsl: 9, 100%, 60%;
+  --background-primary: var(--trailmark-light-bg);
+  --background-primary-alt: var(--trailmark-light-surface);
+  --background-secondary: var(--trailmark-light-surface);
+  --background-secondary-alt: var(--trailmark-light-bg-subtle);
+  --background-accent: var(--trailmark-light-surface);
+  --background-modifier-hover: #F1F4F6;
+  --background-modifier-active-hover: #EEF1F3;
+  --background-modifier-border: var(--trailmark-light-border);
+  --background-modifier-form-field: rgba(15, 23, 42, 0.06);
+  --background-modifier-form-field-highlighted: rgba(15, 23, 42, 0.14);
+  --background-modifier-box-shadow: rgba(15, 23, 42, 0.18);
+  --background-modifier-success: #22c55e;
+  --background-modifier-error: #ef4444;
+  --background-modifier-error-rgb: 239, 68, 68;
+  --background-modifier-error-hover: #dc2626;
+  --background-modifier-cover: rgba(2, 6, 23, 0.6);
+
+  --text-accent: var(--trailmark-harvest-orange);
+  --text-accent-hover: var(--trailmark-moonstone);
+  --text-normal: var(--trailmark-black);
+  --text-muted: #5B6670;
+  --text-faint: #5B6670;
+  --text-title-h1: var(--trailmark-moonstone);
+  --text-title-h2: var(--trailmark-moonstone);
+  --text-title-h3: var(--trailmark-moonstone);
+  --text-title-h4: var(--trailmark-moonstone);
+  --text-title-h5: var(--trailmark-moonstone);
+  --text-title-h6: #5B6670;
+  --text-highlight-bg: #fde68a;
+  --text-error: #ef4444;
+  --text-error-hover: #dc2626;
+  --text-selection: rgba(255, 84, 50, 0.22);
+  --text-on-accent: var(--trailmark-cloud);
+
+  --interactive-normal: var(--trailmark-black);
+  --interactive-hover: var(--trailmark-harvest-orange);
+  --interactive-accent: var(--trailmark-harvest-orange);
+  --interactive-accent-hover: var(--trailmark-harvest-orange);
+  --interactive-accent-rgb: 255, 84, 50;
+
+  --blockquote-border: var(--trailmark-harvest-orange);
+  --border-color: var(--trailmark-light-border);
+  --hr-color: var(--trailmark-light-border);
+
+  --inline-code: var(--trailmark-harvest-orange);
+  --code-block: var(--trailmark-black);
+  --pre-code: var(--trailmark-light-bg-subtle);
+  --tag-color: var(--text-accent);
+  --nav-item-background-hover: rgba(255,255,255,0.08);
+  --nav-item-background-active: var(--trailmark-cloud);
+  --nav-item-color-active: var(--trailmark-moonstone);
+  --graph-text: var(--trailmark-light-text-muted);
+  --graph-line: rgba(17, 35, 47, 0.2);
+  --graph-node: rgba(201, 74, 50, 0.62);
+  --graph-node-unresolved: var(--trailmark-stone-muted);
+  --graph-node-focused: #167B78;
+  --graph-node-tag: var(--trailmark-harvest-orange);
+  --graph-node-attachment: var(--trailmark-stone-muted);
+
+  --h1-color: var(--text-title-h1);
+  --h2-color: var(--text-title-h2);
+  --h3-color: var(--text-title-h3);
+  --h4-color: var(--text-title-h4);
+  --h5-color: var(--text-title-h5);
+  --h6-color: var(--text-title-h6);
+  --h1-weight: 650;
+  --h2-weight: 650;
+  --h3-weight: 600;
+  --h4-weight: 600;
+  --h5-weight: 600;
+  --h6-weight: 600;
+  --inline-title-color: var(--text-title-h1);
+  --inline-title-weight: 650;
+
+  --strong-color: var(--trailmark-harvest-orange);
+  --em-color: var(--text-title-h2);
+}
+
+.theme-dark,
+body[data-theme='dark'] {
+  color-scheme: dark;
+  --background-modifier-box-shadow: rgba(0, 0, 0, 0.6);
+  --background-modifier-error: #f87171;
+  --background-modifier-error-rgb: 248, 113, 113;
+  --background-modifier-error-hover: #ef4444;
+  --background-modifier-cover: rgba(2, 6, 23, 0.72);
+  --text-title-h1: var(--trailmark-cloud);
+  --text-title-h2: #F4F7F8;
+  --text-title-h3: var(--trailmark-dark-text);
+  --text-title-h4: #B8C4CA;
+  --text-title-h5: #B8C4CA;
+  --text-title-h6: #7F929B;
+  --text-error: #f87171;
+  --text-error-hover: #ef4444;
+
+  --interactive-normal: #e2e8f0;
+  --interactive-hover: #f8fafc;
+
+  --strong-color: var(--text-accent);
+  --em-color: var(--trailmark-cloud);
+}
+
+.app-container,
+.theme-dark,
+.theme-light {
+  font-family: var(--font-family-editor);
+}
+
+::selection {
+  background: color-mix(in srgb, var(--text-accent) 32%, transparent);
+  color: var(--text-on-accent);
+}
+
+.markdown-preview-view,
+.markdown-source-view.mod-cm6 .cm-editor,
+.cm-s-obsidian {
+  font-family: var(--font-family-editor);
+  color: var(--text-normal);
+}
+
+a,
+.internal-link,
+.cm-link {
+  color: var(--text-accent);
+}
+
+a:hover,
+.internal-link:hover,
+.cm-link:hover {
+  color: var(--text-accent-hover);
+}
+
+.cm-hashtag,
+a.tag {
+  color: var(--text-accent-hover);
+}
+
+pre code,
+.markdown-preview-view pre code,
+.cm-s-obsidian pre.HyperMD-codeblock {
+  font-family: var(--font-family-monospace);
+  background: var(--pre-code);
+  color: var(--code-block);
+}
+
+code,
+.cm-inline-code {
+  color: var(--inline-code);
+}
+
+h1,
+.cm-header-1,
+.markdown-preview-view h1 {
+  color: var(--h1-color);
+  font-weight: var(--h1-weight);
+  line-height: 1.2;
+  margin-top: 1.4em;
+  margin-bottom: 0.55em;
+}
+
+h2,
+.cm-header-2,
+.markdown-preview-view h2 {
+  color: var(--h2-color);
+  font-weight: var(--h2-weight);
+  line-height: 1.25;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+}
+
+h3,
+.cm-header-3,
+.markdown-preview-view h3 {
+  color: var(--h3-color);
+  font-weight: var(--h3-weight);
+  margin-top: 1.15em;
+  margin-bottom: 0.45em;
+}
+
+h4,
+.cm-header-4,
+.markdown-preview-view h4 {
+  color: var(--h4-color);
+  font-weight: var(--h4-weight);
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+}
+
+h5,
+.cm-header-5,
+.markdown-preview-view h5 {
+  color: var(--h5-color);
+  font-weight: var(--h5-weight);
+  margin-top: 0.9em;
+  margin-bottom: 0.35em;
+}
+
+h6,
+.cm-header-6,
+.markdown-preview-view h6 {
+  color: var(--h6-color);
+  font-weight: var(--h6-weight);
+  margin-top: 0.8em;
+  margin-bottom: 0.3em;
+}
+
+.inline-title,
+.markdown-source-view.mod-cm6 .inline-title {
+  color: var(--inline-title-color);
+  font-weight: var(--inline-title-weight);
+}
+
+.cm-formatting-header {
+  color: var(--text-faint);
+}
+
+strong,
+.cm-strong {
+  color: var(--strong-color);
+}
+
+em,
+.cm-em {
+  color: var(--em-color);
+}
+
+blockquote {
+  color: var(--text-normal);
+  border-left: 4px solid var(--blockquote-border);
+  padding-left: 0.9em;
+}
+
+.markdown-source-view.mod-cm6.is-live-preview .cm-line.HyperMD-quote {
+  color: var(--text-normal);
+  border-left: 4px solid var(--blockquote-border);
+  padding-left: 0.9em;
+}
+
+.markdown-source-view.mod-cm6 .cm-quote {
+  color: var(--blockquote-border);
+}
+
+hr {
+  border-color: var(--hr-color);
+}
+
+.workspace-leaf.mod-active .view-header,
+.view-header,
+.workspace-ribbon {
+  background: var(--background-primary-alt);
+  border-color: var(--border-color);
+}
+
+.workspace-split.mod-left-split,
+.workspace-split.mod-right-split,
+.nav-files-container {
+  background: var(--background-secondary);
+}
+
+.workspace-tabs,
+.workspace-tab-container,
+.workspace-leaf-content {
+  background: var(--background-primary);
+}
+
+.workspace-leaf-content[data-type],
+.markdown-source-view,
+.markdown-preview-view {
+  background: var(--background-primary);
+}
+
+.view-content,
+.metadata-container,
+.metadata-properties,
+.metadata-property {
+  background: transparent;
+}
+
+.theme-dark .view-header,
+.theme-dark .workspace-tabs .workspace-tab-header-container,
+.theme-dark .workspace-ribbon {
+  background: var(--trailmark-moonstone);
+}
+
+.theme-dark .modal,
+.theme-dark .prompt,
+.theme-dark .popover,
+.theme-dark .menu,
+.theme-dark .suggestion-container,
+.theme-dark .search-result-container,
+.theme-dark .metadata-property,
+.theme-dark .setting-item,
+.theme-dark .callout,
+.theme-dark .markdown-embed {
+  background: var(--trailmark-dark-surface);
+  border-color: var(--trailmark-dark-border);
+}
+
+.theme-dark input,
+.theme-dark textarea,
+.theme-dark select,
+.theme-dark .dropdown,
+.theme-dark button,
+.theme-dark .clickable-icon,
+.theme-dark .checkbox-container {
+  background-color: var(--trailmark-dark-surface-alt);
+  border-color: var(--trailmark-dark-border);
+  color: var(--text-normal);
+}
+
+.theme-dark button.mod-cta,
+.theme-dark .mod-cta,
+.theme-dark .suggestion-item.is-selected {
+  background-color: var(--trailmark-harvest-orange);
+  color: var(--trailmark-cloud);
+}
+
+.theme-dark tr:hover,
+.theme-dark .tree-item-self:hover {
+  background: #1E3A49;
+}
+
+.status-bar {
+  background: var(--background-secondary);
+  color: var(--text-normal);
+  border-top: 1px solid var(--border-color);
+}
+
+.nav-folder-title,
+.nav-file-title,
+.tree-item-self {
+  border-radius: 0;
+}
+
+body:not(.is-grabbing) .tree-item-self.nav-file-title:hover,
+body:not(.is-grabbing) .tree-item-self.nav-folder-title:hover,
+body:not(.is-grabbing) .nav-file-title:hover,
+body:not(.is-grabbing) .nav-folder-title:hover {
+  background: color-mix(in srgb, var(--interactive-accent) 16%, transparent);
+}
+
+.tree-item-self.nav-file-title.is-active,
+.tree-item-self.nav-folder-title.is-active,
+.nav-file-title.is-active,
+.nav-folder-title.is-active {
+  background: var(--nav-item-background-active);
+  color: var(--nav-item-color-active);
+  border-right: 3px solid var(--trailmark-harvest-orange);
+}
+
+.tree-item-self.nav-file-title.is-active .tree-item-inner,
+.tree-item-self.nav-folder-title.is-active .tree-item-inner,
+.nav-file-title.is-active .nav-file-title-content,
+.nav-folder-title.is-active .nav-folder-title-content,
+.tree-item-self.nav-file-title.is-active .collapse-icon,
+.tree-item-self.nav-folder-title.is-active .collapse-icon,
+.nav-folder-title.is-active .nav-folder-collapse-indicator,
+.nav-file-title.is-active .nav-folder-collapse-indicator,
+.tree-item-self.nav-folder-title.is-active svg,
+.tree-item-self.nav-file-title.is-active svg,
+.nav-file-title.is-active svg,
+.nav-folder-title.is-active svg {
+  color: var(--trailmark-cloud);
+  fill: var(--trailmark-cloud);
+}
+
+.nav-file-title.is-active::before,
+.nav-folder-title.is-active::before {
+  content: '';
+  position: absolute;
+  inset: 0 0 0 0;
+  width: 3px;
+  background: var(--trailmark-harvest-orange);
+}

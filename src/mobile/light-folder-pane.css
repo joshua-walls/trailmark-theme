@@ -1,0 +1,22 @@
+
+/* Mobile/light folder pane: remove legacy beacon bar from active items. */
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .tree-item-self.is-active,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .tree-item-self.nav-file-title.is-active,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .tree-item-self.nav-folder-title.is-active,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .nav-folder-title.is-active,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .nav-file-title.is-active {
+  border-left: 0;
+  border-right: 0;
+  background: var(--nav-item-background-active);
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 58%, transparent),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 7%, transparent);
+}
+
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .nav-file-title.is-active::before,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .nav-folder-title.is-active::before,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .tree-item-self.nav-file-title.is-active::before,
+:is(#trailmark-mobile-light-folder-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark']), .theme-light.is-mobile, .is-mobile .theme-light) .nav-files-container .tree-item-self.nav-folder-title.is-active::before {
+  content: none;
+  display: none;
+}

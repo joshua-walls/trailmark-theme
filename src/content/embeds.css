@@ -1,0 +1,14 @@
+
+/* Embeds */
+.markdown-rendered.embed-strict .markdown-embed,
+.markdown-preview-view.embed-strict .markdown-embed {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+.markdown-rendered.embed-strict .markdown-embed-title,
+.markdown-preview-view.embed-strict .markdown-embed-title {
+  display: none;
+}

@@ -1,0 +1,34 @@
+
+/* Source/Live Preview cleanup: do not apply rendered heading bars to editor lines. */
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-1,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-2,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-3,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-4,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-5,
+.markdown-source-view.mod-cm6 .cm-line.HyperMD-header-6 {
+  border-left: 0;
+  padding-left: 0;
+  border-bottom: 0;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-formatting-header {
+  color: #6F838D;
+}
+
+.theme-light .markdown-source-view.mod-cm6 .cm-formatting-header {
+  color: #7B8790;
+}
+
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-1 { color: #FF5432; }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 { color: #6FF0E8; }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-3 { color: var(--trailmark-route-soft); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-4 { color: var(--trailmark-campfire); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 { color: var(--trailmark-seafoam-soft); }
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-6 { color: var(--trailmark-dark-text); }
+
+.theme-light .markdown-source-view.mod-cm6 .cm-header-1 { color: #C94A32; }
+.theme-light .markdown-source-view.mod-cm6 .cm-header-2 { color: #167B78; }
+.theme-light .markdown-source-view.mod-cm6 .cm-header-3 { color: #416F82; }
+.theme-light .markdown-source-view.mod-cm6 .cm-header-4 { color: #D86147; }
+.theme-light .markdown-source-view.mod-cm6 .cm-header-5 { color: #0E918C; }
+.theme-light .markdown-source-view.mod-cm6 .cm-header-6 { color: #5C707A; }

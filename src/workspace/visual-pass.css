@@ -1,0 +1,122 @@
+
+/* Trailmark visual pass: darker, calmer, and more usable than raw token mapping. */
+.theme-dark,
+body[data-theme='dark'] {
+  --h4-weight: 600;
+  --h5-weight: 600;
+  --h6-weight: 600;
+  --inline-title-weight: 700;
+}
+
+.theme-dark .metadata-container,
+.theme-dark .metadata-properties,
+.theme-dark .metadata-property,
+.theme-dark .callout,
+.theme-dark .markdown-embed,
+.theme-dark .modal,
+.theme-dark .prompt,
+.theme-dark .popover,
+.theme-dark .menu,
+.theme-dark .suggestion-container,
+.theme-dark .search-result-container,
+.theme-dark .setting-item {
+  background: #132631;
+  border-color: #294452;
+}
+
+.theme-dark .metadata-property:hover,
+.theme-dark .setting-item:hover,
+.theme-dark .search-result-file-match:hover,
+.theme-dark .tree-item-self:hover {
+  background: #18313F;
+}
+
+.theme-dark input,
+.theme-dark textarea,
+.theme-dark select,
+.theme-dark .dropdown,
+.theme-dark button,
+.theme-dark .checkbox-container {
+  background-color: #18313F;
+  border-color: #294452;
+  color: #E8EEF1;
+}
+
+.theme-dark .suggestion-item.is-selected,
+.theme-dark .menu-item:hover {
+  background-color: #203A49;
+  color: #FBFCFD;
+}
+
+.theme-dark .status-bar {
+  color: #A8B7BE;
+}
+
+.theme-dark h1,
+.theme-dark .cm-header-1,
+.theme-dark .markdown-preview-view h1 {
+  color: #F4F7F8;
+  letter-spacing: 0;
+  border-left: 3px solid #6FF0E8;
+  padding-left: 0.55em;
+}
+
+.theme-dark h2,
+.theme-dark .cm-header-2,
+.theme-dark .markdown-preview-view h2 {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-dark h3,
+.theme-dark .cm-header-3,
+.theme-dark .markdown-preview-view h3 {
+  color: #B8C4CA;
+}
+
+.theme-dark h4,
+.theme-dark .cm-header-4,
+.theme-dark .markdown-preview-view h4 {
+  color: var(--trailmark-stone);
+}
+
+.theme-dark h5,
+.theme-dark .cm-header-5,
+.theme-dark .markdown-preview-view h5 {
+  color: #8CA0A9;
+}
+
+.theme-dark h6,
+.theme-dark .cm-header-6,
+.theme-dark .markdown-preview-view h6 {
+  color: #6F838D;
+}
+
+.theme-dark .tree-item-self.nav-file-title.is-active .tree-item-inner,
+.theme-dark .tree-item-self.nav-folder-title.is-active .tree-item-inner,
+.theme-dark .nav-file-title.is-active .nav-file-title-content,
+.theme-dark .nav-folder-title.is-active .nav-folder-title-content,
+.theme-dark .tree-item-self.nav-file-title.is-active .collapse-icon,
+.theme-dark .tree-item-self.nav-folder-title.is-active .collapse-icon {
+  color: #FBFCFD;
+}
+
+.theme-dark a,
+.theme-dark .internal-link,
+.theme-dark .cm-link {
+  color: #6FF0E8;
+}
+
+.theme-dark a:hover,
+.theme-dark .internal-link:hover,
+.theme-dark .cm-link:hover {
+  color: #FF5432;
+}
+
+.theme-dark table,
+.theme-dark th {
+  background: #18313F;
+}
+
+.theme-dark tr:hover {
+  background: #1E3A49;
+}

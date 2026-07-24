@@ -1,0 +1,81 @@
+
+/* Enabled plugin support: Forge */
+.theme-dark .forge-health-dashboard,
+.theme-dark .forge-modal .modal-content,
+.theme-dark .forge-ms-panel,
+.theme-dark .forge-restore-item,
+.theme-dark .forge-health-issue-group,
+.theme-dark .forge-health-issue {
+  background: #132631;
+  border-color: #294452;
+}
+
+.theme-light .forge-health-dashboard,
+.theme-light .forge-modal .modal-content,
+.theme-light .forge-ms-panel,
+.theme-light .forge-restore-item,
+.theme-light .forge-health-issue-group,
+.theme-light .forge-health-issue {
+  background: #FBFCFD;
+  border-color: #CDD7DC;
+}
+
+.theme-dark .forge-health-header h2,
+.theme-dark .forge-health-section-header h3 {
+  color: #6FF0E8;
+}
+
+.theme-light .forge-health-header h2,
+.theme-light .forge-health-section-header h3 {
+  color: #167B78;
+}
+
+.theme-dark .forge-health-metric,
+.theme-dark .forge-field-order-item,
+.theme-dark .forge-shape-fields,
+.theme-dark .forge-tag-toggle,
+.theme-dark .forge-ms-trigger {
+  background: #18313F;
+  border-color: #294452;
+}
+
+.theme-light .forge-health-metric,
+.theme-light .forge-field-order-item,
+.theme-light .forge-shape-fields,
+.theme-light .forge-tag-toggle,
+.theme-light .forge-ms-trigger {
+  background: #F6F8F9;
+  border-color: #CDD7DC;
+}
+
+.theme-dark .forge-tab-btn.is-active,
+.theme-dark .forge-ms-chip,
+.theme-dark .forge-tag-toggle.active,
+.theme-dark .forge-ms-box-checked {
+  background: #FF5432;
+  border-color: #FF5432;
+  color: #FBFCFD;
+}
+
+.theme-light .forge-tab-btn.is-active,
+.theme-light .forge-ms-chip,
+.theme-light .forge-tag-toggle.active,
+.theme-light .forge-ms-box-checked {
+  background: #C94A32;
+  border-color: #C94A32;
+  color: #FBFCFD;
+}
+
+.theme-dark .forge-health-pill.is-good,
+.theme-dark .forge-health-section-status.is-good,
+.theme-dark .forge-count-changed,
+.theme-dark .forge-success-msg {
+  color: #6FF0E8;
+}
+
+.theme-light .forge-health-pill.is-good,
+.theme-light .forge-health-section-status.is-good,
+.theme-light .forge-count-changed,
+.theme-light .forge-success-msg {
+  color: #167B78;
+}

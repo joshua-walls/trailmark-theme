@@ -1,0 +1,163 @@
+
+/* Settings modal: dedicated treatment for Appearance/Core/Community settings. */
+.theme-dark .modal.mod-settings,
+.theme-dark .modal.mod-settings .modal-content {
+  background: #071016;
+  color: var(--trailmark-dark-text);
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-content {
+  background: #071016;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-nav-item {
+  color: #B8C4CA;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-nav-item.is-active {
+  border-left: 3px solid #FF5432;
+}
+
+.theme-dark .modal.mod-settings .setting-item-heading,
+.theme-dark .modal.mod-settings .setting-item-name {
+  color: #F4F7F8;
+}
+
+.theme-dark .modal.mod-settings .setting-item-description {
+  color: var(--trailmark-stone);
+}
+
+.theme-dark .modal.mod-settings .setting-item {
+  background: transparent;
+  border-color: #294452;
+  padding: 12px 0;
+}
+
+.theme-dark .modal.mod-settings h1,
+.theme-dark .modal.mod-settings h2,
+.theme-dark .modal.mod-settings h3,
+.theme-dark .modal.mod-settings .setting-item-heading {
+  color: var(--trailmark-dark-text);
+  border: 0;
+  padding-left: 0;
+}
+
+.theme-dark .modal.mod-settings select,
+.theme-dark .modal.mod-settings .dropdown,
+.theme-dark .modal.mod-settings input,
+.theme-dark .modal.mod-settings textarea {
+  background: #0B141A;
+  color: var(--trailmark-dark-text);
+  border: 1px solid #294452;
+  box-shadow: none;
+}
+
+.theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
+  background: #0B141A;
+  color: var(--trailmark-dark-text);
+  border: 1px solid #294452;
+}
+
+.theme-dark .modal.mod-settings button:not(.mod-cta):not(.mod-warning):hover {
+  color: #FBFCFD;
+}
+
+.theme-dark .modal.mod-settings .checkbox-container.is-enabled {
+  background-color: #FF5432;
+}
+
+.theme-dark .modal.mod-settings .setting-item-info {
+  padding-left: 0;
+}
+
+.theme-dark .modal.mod-settings .setting-item-control {
+  padding-right: 0;
+}
+
+.theme-dark .modal.mod-settings .vertical-tab-content-container {
+  background: #071016;
+}
+
+.theme-dark .modal.mod-settings .settings-container {
+  background: #071016;
+}
+
+.theme-dark .modal.mod-settings .setting-item.mod-toggle,
+.theme-dark .modal.mod-settings .setting-item:not(.setting-item-heading) {
+  border-bottom: 1px solid rgba(41, 68, 82, 0.7);
+}
+
+.theme-dark .modal.mod-settings .setting-item-heading {
+  padding: 6px 0;
+  background: transparent;
+}
+
+.theme-light .modal.mod-settings,
+.theme-light .modal.mod-settings .modal-content {
+  background: #F5F7F8;
+  color: #17232B;
+}
+
+.theme-light .modal.mod-settings .vertical-tab-content {
+  background: #F5F7F8;
+}
+
+.theme-light .modal.mod-settings .vertical-tab-nav-item {
+  color: #53646E;
+}
+
+.theme-light .modal.mod-settings .vertical-tab-nav-item.is-active {
+  border-left: 3px solid #C94A32;
+}
+
+.theme-light .modal.mod-settings .setting-item-heading,
+.theme-light .modal.mod-settings .setting-item-name {
+  color: #17232B;
+}
+
+.theme-light .modal.mod-settings .setting-item-description {
+  color: #53646E;
+}
+
+.theme-light .modal.mod-settings .setting-item {
+  background: #FBFCFD;
+  border-color: #CDD7DC;
+  padding: 12px 0;
+}
+
+.theme-light .modal.mod-settings h1,
+.theme-light .modal.mod-settings h2,
+.theme-light .modal.mod-settings h3,
+.theme-light .modal.mod-settings .setting-item-heading {
+  color: #C94A32;
+  border: 0;
+  padding-left: 0;
+}
+
+.theme-light .modal.mod-settings select,
+.theme-light .modal.mod-settings .dropdown,
+.theme-light .modal.mod-settings input,
+.theme-light .modal.mod-settings textarea {
+  background: #FBFCFD;
+  color: #17232B;
+  border: 1px solid #CDD7DC;
+  box-shadow: none;
+}
+
+.theme-light .modal.mod-settings button:not(.mod-cta):not(.mod-warning) {
+  background: #FBFCFD;
+  color: #53646E;
+  border: 1px solid #CDD7DC;
+}
+
+.theme-light .modal.mod-settings button:not(.mod-cta):not(.mod-warning):hover {
+  color: #11232F;
+}
+
+.theme-light .modal.mod-settings .checkbox-container {
+  background-color: #CDD7DC;
+}
+
+.theme-light .modal.mod-settings .checkbox-container.is-enabled {
+  background-color: #C94A32;
+}

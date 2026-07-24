@@ -1,0 +1,100 @@
+
+/* Dark-mode refinement pass: finish dark before revisiting light mode. */
+
+.theme-dark .metadata-property {
+  background: transparent;
+}
+
+.theme-dark .metadata-property-key,
+.theme-dark .metadata-property-key-input,
+.theme-dark .metadata-property-icon {
+  background: transparent;
+  color: var(--trailmark-stone);
+}
+
+.theme-dark .metadata-property-value {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-dark .metadata-container {
+  border: 1px solid #294452;
+  border-radius: 6px;
+  padding: 10px 12px;
+}
+
+.theme-dark .workspace-tab-header.is-active,
+.theme-dark .workspace-tab-header.is-active:hover {
+  background: #132631;
+  color: #F4F7F8;
+  border-bottom: 2px solid #FF5432;
+}
+
+.theme-dark .workspace-tab-header:hover,
+.theme-dark .clickable-icon:hover,
+.theme-dark .nav-action-button:hover {
+  background: #18313F;
+  color: #F4F7F8;
+}
+
+.theme-dark .nav-file-title,
+.theme-dark .nav-folder-title,
+.theme-dark .tree-item-self {
+  color: #A8B7BE;
+}
+
+.theme-dark .nav-file-title,
+.theme-dark .tree-item-self.nav-file-title,
+.theme-dark .nav-file-title .nav-file-title-content,
+.theme-dark .tree-item-self.nav-file-title .tree-item-inner {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-dark .nav-folder-title,
+.theme-dark .tree-item-self.nav-folder-title,
+.theme-dark .nav-folder-title .nav-folder-title-content,
+.theme-dark .tree-item-self.nav-folder-title .tree-item-inner {
+  color: var(--trailmark-stone);
+}
+
+.theme-dark .nav-folder-title:hover,
+.theme-dark .nav-file-title:hover,
+.theme-dark .tree-item-self:hover {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-dark .tree-item-self.nav-file-title.is-active,
+.theme-dark .tree-item-self.nav-folder-title.is-active,
+.theme-dark .nav-file-title.is-active,
+.theme-dark .nav-folder-title.is-active {
+  background: #203A49;
+  color: #FBFCFD;
+  border-left: 3px solid #FF5432;
+  border-right: 0;
+}
+
+.theme-dark button:not(.mod-cta),
+.theme-dark .clickable-icon,
+.theme-dark .nav-action-button {
+  background-color: transparent;
+  color: #A8B7BE;
+}
+
+.theme-dark button:not(.mod-cta):hover,
+.theme-dark .clickable-icon:hover,
+.theme-dark .nav-action-button:hover {
+  background-color: #18313F;
+  color: #F4F7F8;
+}
+
+.theme-dark button.mod-cta,
+.theme-dark .mod-cta {
+  background-color: #FF5432;
+  color: #FBFCFD;
+}
+
+.theme-dark .status-bar,
+.theme-dark .titlebar,
+.theme-dark .workspace-sidedock-vault-profile {
+  background: #0B141A;
+  color: var(--trailmark-stone);
+}

@@ -1,0 +1,19 @@
+/* Tag chips: compact waypoint labels across reading, source, and properties. */
+.theme-dark :is(.cm-hashtag, a.tag, .metadata-property[data-property-key='tags'] .multi-select-pill),
+.theme-light :is(.cm-hashtag, a.tag, .metadata-property[data-property-key='tags'] .multi-select-pill) {
+  display: inline-flex;
+  align-items: center;
+  min-height: 1.35rem;
+  margin-block: 0.08rem;
+  padding: 0.06em 0.48em;
+  border: 1px solid var(--tag-border-color, color-mix(in srgb, var(--trailmark-harvest-orange) 38%, transparent));
+  border-radius: 999px;
+  line-height: 1.15;
+  text-decoration: none;
+  vertical-align: baseline;
+}
+
+.theme-dark :is(.cm-hashtag, a.tag, .metadata-property[data-property-key='tags'] .multi-select-pill):hover,
+.theme-light :is(.cm-hashtag, a.tag, .metadata-property[data-property-key='tags'] .multi-select-pill):hover {
+  text-decoration: none;
+}

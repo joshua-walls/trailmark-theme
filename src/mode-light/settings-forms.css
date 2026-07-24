@@ -1,0 +1,34 @@
+
+/* Light settings/forms: keep controls light and legible. */
+.theme-light input,
+.theme-light textarea,
+.theme-light select,
+.theme-light .dropdown,
+.theme-light .search-input-container input,
+.theme-light .setting-item-control input,
+.theme-light .setting-item-control select {
+  background-color: #FBFCFD;
+  border-color: #CDD7DC;
+  color: #17232B;
+}
+
+.theme-light .dropdown:hover,
+.theme-light select:hover,
+.theme-light input:hover,
+.theme-light textarea:hover {
+  background-color: #F6F8F9;
+  border-color: #9FB0B8;
+}
+
+.theme-light .modal,
+.theme-light .modal-content,
+.theme-light .vertical-tab-content,
+.theme-light .setting-item {
+  background-color: #F6F8F9;
+  color: #17232B;
+}
+
+.theme-light .setting-item-description,
+.theme-light .setting-item-info {
+  color: #53646E;
+}

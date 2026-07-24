@@ -1,0 +1,376 @@
+
+/* Plugin support: Dataview and Forge */
+.theme-dark .block-language-dataview,
+.theme-dark .dataview,
+.theme-dark .dataview.table-view-table,
+.theme-dark .table-view-table {
+  --table-row-background-hover: #18313F;
+  color: var(--trailmark-fog);
+}
+
+.theme-light .block-language-dataview,
+.theme-light .dataview,
+.theme-light .dataview.table-view-table,
+.theme-light .table-view-table {
+  --table-row-background-hover: #EEF1F3;
+  color: var(--trailmark-black);
+}
+
+.theme-dark .dataview.table-view-table,
+.theme-dark .dataview.table-view-table th,
+.theme-dark .dataview.table-view-table td {
+  border-color: var(--trailmark-dark-border);
+}
+
+.theme-light .dataview.table-view-table,
+.theme-light .dataview.table-view-table th,
+.theme-light .dataview.table-view-table td {
+  border-color: var(--trailmark-light-border);
+}
+
+.theme-dark .dataview.table-view-table th {
+  background: var(--trailmark-dark-nav-bg);
+  color: var(--trailmark-campfire);
+}
+
+.theme-light .dataview.table-view-table th {
+  background: var(--trailmark-moonstone);
+  color: var(--trailmark-cloud);
+}
+
+.theme-dark .dataview.table-view-table td {
+  background: var(--trailmark-dark-surface);
+}
+
+.theme-light .dataview.table-view-table td {
+  background: var(--trailmark-light-surface);
+}
+
+.theme-dark .dataview.table-view-table tr:nth-child(even) td {
+  background: var(--trailmark-dark-bg-subtle);
+}
+
+.theme-light .dataview.table-view-table tr:nth-child(even) td {
+  background: var(--trailmark-light-surface-alt);
+}
+
+.theme-dark .dataview.inline-field-key,
+.theme-dark .dataview.inline-field-value,
+.theme-dark .dataview.inline-field-standalone-value {
+  background: var(--trailmark-dark-surface-alt);
+  border-color: var(--trailmark-dark-border);
+  color: var(--trailmark-seafoam);
+}
+
+.theme-light .dataview.inline-field-key,
+.theme-light .dataview.inline-field-value,
+.theme-light .dataview.inline-field-standalone-value {
+  background: var(--trailmark-light-bg-subtle);
+  border-color: var(--trailmark-light-border);
+  color: var(--trailmark-moonstone);
+}
+
+.theme-dark div.dataview-error-box {
+  background: rgba(255, 84, 50, 0.1);
+  border-color: var(--trailmark-harvest-orange);
+}
+
+.theme-light div.dataview-error-box {
+  background: rgba(255, 84, 50, 0.07);
+  border-color: var(--trailmark-harvest-orange);
+}
+
+.theme-dark .forge-health-dashboard,
+.theme-dark .forge-modal .modal-content,
+.theme-dark .forge-ms-panel,
+.theme-dark .forge-restore-item,
+.theme-dark .forge-health-issue-group,
+.theme-dark .forge-health-issue,
+.theme-dark .forge-shape-fields {
+  background: var(--trailmark-dark-bg);
+  border-color: var(--trailmark-dark-border);
+  color: var(--trailmark-fog);
+}
+
+.theme-light .forge-health-dashboard,
+.theme-light .forge-modal .modal-content,
+.theme-light .forge-ms-panel,
+.theme-light .forge-restore-item,
+.theme-light .forge-health-issue-group,
+.theme-light .forge-health-issue,
+.theme-light .forge-shape-fields {
+  background: var(--trailmark-light-bg);
+  border-color: var(--trailmark-light-border);
+  color: var(--trailmark-black);
+}
+
+.theme-dark .forge-health-dashboard *,
+.theme-light .forge-health-dashboard * {
+  box-sizing: border-box;
+}
+
+.theme-dark .forge-health-dashboard {
+  --forge-health-good: var(--trailmark-seafoam);
+  --forge-health-warning: #FFB36A;
+  --forge-health-critical: var(--trailmark-campfire);
+  --forge-health-muted: var(--text-muted);
+}
+
+.theme-light .forge-health-dashboard {
+  --forge-health-good: #167B78;
+  --forge-health-warning: #9A5A16;
+  --forge-health-critical: #C94A32;
+  --forge-health-muted: var(--text-muted);
+}
+
+.theme-dark :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="good"],
+.theme-light :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="good"] {
+  --forge-health-status-color: var(--forge-health-good);
+}
+
+.theme-dark :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="warning"],
+.theme-light :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="warning"] {
+  --forge-health-status-color: var(--forge-health-warning);
+}
+
+.theme-dark :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="critical"],
+.theme-light :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="critical"] {
+  --forge-health-status-color: var(--forge-health-critical);
+}
+
+.theme-dark :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="muted"],
+.theme-light :is(.forge-health-header, .forge-health-section, .forge-health-section-header, .forge-health-section-header h2, .forge-health-section-header h3, .forge-health-section-status, .forge-health-pill)[data-status="muted"] {
+  --forge-health-status-color: var(--forge-health-muted);
+}
+
+.theme-dark .forge-health-section[data-status],
+.theme-light .forge-health-section[data-status] {
+  border-top: 1px solid color-mix(in srgb, var(--forge-health-status-color) 45%, transparent);
+}
+
+.theme-dark .forge-health-section[data-status] .forge-health-section-header,
+.theme-light .forge-health-section[data-status] .forge-health-section-header {
+  background: color-mix(in srgb, var(--forge-health-status-color) 8%, transparent);
+}
+
+.theme-dark :is(.forge-health-header h1, .forge-health-header h2, .forge-health-section-header h2, .forge-health-section-header h3)[data-status],
+.theme-dark :is(.forge-health-header, .forge-health-section-header)[data-status] :is(h1, h2, h3),
+.theme-light :is(.forge-health-header h1, .forge-health-header h2, .forge-health-section-header h2, .forge-health-section-header h3)[data-status],
+.theme-light :is(.forge-health-header, .forge-health-section-header)[data-status] :is(h1, h2, h3) {
+  color: var(--forge-health-status-color);
+}
+
+.theme-dark .forge-health-header h1,
+.theme-dark .forge-health-header h2 {
+  color: var(--trailmark-campfire);
+}
+
+.theme-light .forge-health-header h1,
+.theme-light .forge-health-header h2 {
+  color: var(--trailmark-harvest-orange);
+}
+
+.theme-dark .forge-health-section-header h2,
+.theme-dark .forge-health-section-header h3 {
+  color: var(--trailmark-route-pale);
+}
+
+.theme-light .forge-health-section-header h2,
+.theme-light .forge-health-section-header h3 {
+  color: #416F82;
+}
+
+.theme-dark .forge-health-section-toggle,
+.theme-dark .forge-health-section-status,
+.theme-dark .forge-health-pill {
+  background: var(--trailmark-dark-bg-subtle);
+  border-color: var(--trailmark-dark-border);
+  color: var(--trailmark-dark-text-muted);
+}
+
+.theme-light .forge-health-section-toggle,
+.theme-light .forge-health-section-status,
+.theme-light .forge-health-pill {
+  background: var(--trailmark-light-surface);
+  border-color: var(--trailmark-light-border);
+  color: var(--trailmark-light-text-muted);
+}
+
+.theme-dark :is(.forge-health-section-status, .forge-health-pill)[data-status="good"],
+.theme-dark .forge-health-issue-group-count[data-severity="info"] {
+  background: rgba(111, 240, 232, 0.1);
+  border-color: rgba(111, 240, 232, 0.45);
+  color: var(--forge-health-status-color, var(--trailmark-seafoam));
+}
+
+.theme-light :is(.forge-health-section-status, .forge-health-pill)[data-status="good"],
+.theme-light .forge-health-issue-group-count[data-severity="info"] {
+  background: rgba(22, 123, 120, 0.08);
+  border-color: rgba(22, 123, 120, 0.34);
+  color: var(--forge-health-status-color, #167B78);
+}
+
+.theme-dark :is(.forge-health-section-status, .forge-health-pill)[data-status="warning"],
+.theme-dark .forge-health-issue-group-count[data-severity="warning"] {
+  background: rgba(255, 179, 106, 0.1);
+  border-color: rgba(255, 179, 106, 0.44);
+  color: var(--forge-health-status-color, #FFB36A);
+}
+
+.theme-light :is(.forge-health-section-status, .forge-health-pill)[data-status="warning"],
+.theme-light .forge-health-issue-group-count[data-severity="warning"] {
+  background: rgba(154, 90, 22, 0.08);
+  border-color: rgba(154, 90, 22, 0.34);
+  color: var(--forge-health-status-color, #9A5A16);
+}
+
+.theme-dark :is(.forge-health-section-status, .forge-health-pill)[data-status="critical"],
+.theme-dark .forge-health-issue-group-count[data-severity="critical"] {
+  background: rgba(255, 84, 50, 0.12);
+  border-color: rgba(255, 84, 50, 0.58);
+  color: var(--forge-health-status-color, var(--trailmark-campfire));
+}
+
+.theme-light :is(.forge-health-section-status, .forge-health-pill)[data-status="critical"],
+.theme-light .forge-health-issue-group-count[data-severity="critical"] {
+  background: rgba(201, 74, 50, 0.09);
+  border-color: rgba(201, 74, 50, 0.42);
+  color: var(--forge-health-status-color, #C94A32);
+}
+
+.theme-dark :is(.forge-health-section-status, .forge-health-pill)[data-status="muted"],
+.theme-light :is(.forge-health-section-status, .forge-health-pill)[data-status="muted"] {
+  color: var(--forge-health-status-color, var(--text-muted));
+}
+
+.theme-dark .forge-health-section-status.is-good,
+.theme-dark .forge-health-pill.is-good,
+.theme-dark .forge-count-changed,
+.theme-dark .forge-success-msg {
+  color: var(--trailmark-seafoam);
+}
+
+.theme-light .forge-health-section-status.is-good,
+.theme-light .forge-health-pill.is-good,
+.theme-light .forge-count-changed,
+.theme-light .forge-success-msg {
+  color: #167B78;
+}
+
+.theme-dark .forge-health-metric,
+.theme-dark .forge-field-order-item,
+.theme-dark .forge-tag-toggle,
+.theme-dark .forge-ms-trigger {
+  background: var(--trailmark-dark-surface);
+  border-color: var(--trailmark-dark-border);
+  color: var(--trailmark-fog);
+}
+
+.theme-light .forge-health-metric,
+.theme-light .forge-field-order-item,
+.theme-light .forge-tag-toggle,
+.theme-light .forge-ms-trigger {
+  background: var(--trailmark-light-surface);
+  border-color: var(--trailmark-light-border);
+  color: var(--trailmark-black);
+}
+
+.theme-dark .forge-health-metric :is(small, span, p),
+.theme-dark .forge-health-muted,
+.theme-dark .forge-health-meta {
+  color: var(--trailmark-dark-text-muted);
+}
+
+.theme-light .forge-health-metric :is(small, span, p),
+.theme-light .forge-health-muted,
+.theme-light .forge-health-meta {
+  color: var(--trailmark-light-text-muted);
+}
+
+.theme-dark .forge-health-dashboard button.forge-health-action-button,
+.theme-dark .forge-health-dashboard .forge-health-issue-controls button {
+  background: var(--trailmark-dark-surface);
+  border: 1px solid var(--trailmark-dark-border);
+  color: var(--trailmark-fog);
+}
+
+.theme-light .forge-health-dashboard button.forge-health-action-button,
+.theme-light .forge-health-dashboard .forge-health-issue-controls button {
+  background: var(--trailmark-light-surface);
+  border: 1px solid var(--trailmark-light-border);
+  color: var(--trailmark-black);
+}
+
+.theme-dark .forge-health-dashboard button.forge-health-action-button:hover,
+.theme-dark .forge-health-dashboard .forge-health-issue-controls button:hover {
+  background: var(--trailmark-dark-surface-alt);
+  border-color: var(--trailmark-harvest-orange);
+  box-shadow: 0 0 0 2px rgba(255, 84, 50, 0.22);
+  color: var(--trailmark-cloud);
+}
+
+.theme-light .forge-health-dashboard button.forge-health-action-button:hover,
+.theme-light .forge-health-dashboard .forge-health-issue-controls button:hover {
+  background: var(--trailmark-light-bg-subtle);
+  border-color: var(--trailmark-harvest-orange);
+  box-shadow: 0 0 0 2px rgba(255, 84, 50, 0.16);
+  color: var(--trailmark-moonstone);
+}
+
+.theme-dark .forge-health-dashboard button.forge-health-action-button:focus-visible,
+.theme-dark .forge-health-dashboard .forge-health-issue-controls button:focus-visible,
+.theme-light .forge-health-dashboard button.forge-health-action-button:focus-visible,
+.theme-light .forge-health-dashboard .forge-health-issue-controls button:focus-visible {
+  border-color: var(--trailmark-harvest-orange);
+  box-shadow: 0 0 0 2px rgba(255, 84, 50, 0.28);
+}
+
+.theme-dark .forge-health-dashboard button.forge-health-action-primary,
+.theme-light .forge-health-dashboard button.forge-health-action-primary {
+  font-weight: 650;
+}
+
+.theme-dark .forge-tab-btn {
+  background: transparent;
+  border-color: transparent;
+  color: var(--trailmark-dark-text-muted);
+}
+
+.theme-light .forge-tab-btn {
+  background: transparent;
+  border-color: transparent;
+  color: var(--trailmark-light-text-muted);
+}
+
+.theme-dark .forge-tab-btn:hover {
+  background: var(--trailmark-dark-surface-alt);
+  color: var(--trailmark-cloud);
+}
+
+.theme-light .forge-tab-btn:hover {
+  background: var(--trailmark-light-bg-subtle);
+  color: var(--trailmark-moonstone);
+}
+
+.theme-dark .forge-tab-btn.is-active,
+.theme-dark .forge-tag-toggle.active,
+.theme-dark .forge-ms-box-checked {
+  background: var(--trailmark-harvest-orange);
+  border-color: var(--trailmark-harvest-orange);
+  color: var(--trailmark-cloud);
+}
+
+.theme-light .forge-tab-btn.is-active,
+.theme-light .forge-tag-toggle.active,
+.theme-light .forge-ms-box-checked {
+  background: var(--trailmark-harvest-orange);
+  border-color: var(--trailmark-harvest-orange);
+  color: var(--trailmark-cloud);
+}
+
+.theme-dark .forge-ms-chip,
+.theme-light .forge-ms-chip {
+  background: var(--background-modifier-hover);
+  border: 1px solid var(--background-modifier-border);
+  color: var(--text-normal);
+}

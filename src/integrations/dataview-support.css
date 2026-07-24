@@ -1,0 +1,35 @@
+
+/* Enabled plugin support: Dataview */
+.theme-dark .block-language-dataview,
+.theme-dark .dataview,
+.theme-dark .table-view-table {
+  --table-row-background-hover: #203A49;
+}
+
+.theme-light .block-language-dataview,
+.theme-light .dataview,
+.theme-light .table-view-table {
+  --table-row-background-hover: #EEF3F5;
+}
+
+.theme-dark .dataview.inline-field-key,
+.theme-dark .dataview.inline-field-value,
+.theme-dark .dataview.inline-field-standalone-value {
+  border: 1px solid #294452;
+  border-radius: 4px;
+}
+
+.theme-light .dataview.inline-field-key,
+.theme-light .dataview.inline-field-value,
+.theme-light .dataview.inline-field-standalone-value {
+  border: 1px solid #CDD7DC;
+  border-radius: 4px;
+}
+
+.theme-dark .dataview-error-message {
+  color: var(--trailmark-campfire);
+}
+
+.theme-light .dataview-error-message {
+  color: #C94A32;
+}

@@ -1,0 +1,188 @@
+/* Mermaid: Night Ridge-proven selector coverage, mapped to Trailmark colors. */
+
+.theme-dark .mermaid,
+.theme-dark .mermaid svg,
+.theme-light .mermaid,
+.theme-light .mermaid svg {
+  background: transparent;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) svg,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) svg {
+  overflow: visible;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node rect,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node circle,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node ellipse,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node polygon,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node path {
+  fill: color-mix(in srgb, var(--trailmark-dark-surface) 88%, var(--trailmark-dark-bg));
+  stroke: var(--trailmark-seafoam);
+  stroke-width: 1.35px;
+  fill-opacity: 0.95;
+  stroke-opacity: 0.9;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node.default rect,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node.default circle,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node.default ellipse,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node.default polygon,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .node.default path {
+  fill: color-mix(in srgb, var(--trailmark-dark-surface-alt) 70%, var(--trailmark-dark-bg));
+  stroke: color-mix(in srgb, var(--trailmark-seafoam) 68%, var(--trailmark-dark-border));
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .flowchart-link,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgePath .path,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .messageLine0,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .messageLine1,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .relation {
+  stroke: color-mix(in srgb, var(--trailmark-dark-text-muted) 68%, var(--trailmark-dark-border));
+  stroke-width: 1.2px;
+  stroke-opacity: 0.84;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) marker path,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .arrowheadPath {
+  fill: color-mix(in srgb, var(--trailmark-dark-text-muted) 68%, var(--trailmark-dark-border));
+  stroke: color-mix(in srgb, var(--trailmark-dark-text-muted) 68%, var(--trailmark-dark-border));
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) svg text,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) svg tspan,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .label,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .label *,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .nodeLabel *,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject div,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject span,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject p {
+  color: var(--trailmark-fog);
+  fill: var(--trailmark-fog);
+  font-family: var(--mermaid-font-family);
+  font-size: 13px;
+  font-weight: 560;
+  line-height: 1.3;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) foreignObject,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel {
+  overflow: visible;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel rect,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .labelBkg {
+  background: var(--trailmark-dark-bg-subtle);
+  fill: var(--trailmark-dark-bg-subtle);
+  color: color-mix(in srgb, var(--trailmark-harvest-orange) 72%, var(--trailmark-cloud));
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  border: 1px solid color-mix(in srgb, var(--trailmark-harvest-orange) 44%, transparent);
+  border-radius: var(--trailmark-radius-s);
+  box-sizing: border-box;
+  line-height: 1.25;
+  margin: 0;
+  padding: 0.03em 0.18em;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .cluster rect {
+  fill: color-mix(in srgb, var(--trailmark-dark-surface) 62%, var(--trailmark-dark-bg));
+  stroke: color-mix(in srgb, var(--trailmark-harvest-orange) 46%, var(--trailmark-dark-border));
+  stroke-width: 1.1px;
+}
+
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .cluster .nodeLabel,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .cluster-label,
+.theme-dark :is(#trailmark-mermaid-override, .mermaid) .cluster-label * {
+  color: color-mix(in srgb, var(--trailmark-harvest-orange) 78%, var(--trailmark-cloud));
+  fill: color-mix(in srgb, var(--trailmark-harvest-orange) 78%, var(--trailmark-cloud));
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node rect,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node circle,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node ellipse,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node polygon,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .node path {
+  fill: color-mix(in srgb, var(--trailmark-light-surface) 84%, var(--trailmark-light-bg));
+  stroke: color-mix(in srgb, var(--trailmark-route) 70%, var(--trailmark-light-border));
+  stroke-width: 1.35px;
+  fill-opacity: 0.96;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .flowchart-link,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgePath .path,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .messageLine0,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .messageLine1,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .relation {
+  stroke: color-mix(in srgb, var(--trailmark-light-text-muted) 74%, var(--trailmark-route));
+  stroke-width: 1.2px;
+  stroke-opacity: 0.86;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel rect,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .labelBkg {
+  background: color-mix(in srgb, var(--trailmark-harvest-orange) 12%, var(--trailmark-cloud));
+  fill: color-mix(in srgb, var(--trailmark-harvest-orange) 12%, var(--trailmark-cloud));
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .edgeLabel p {
+  color: color-mix(in srgb, var(--trailmark-copper) 72%, var(--trailmark-black));
+  border: 1px solid color-mix(in srgb, var(--trailmark-harvest-orange) 42%, transparent);
+  border-radius: var(--trailmark-radius-s);
+  box-sizing: border-box;
+  line-height: 1.25;
+  margin: 0;
+  padding: 0.03em 0.18em;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) marker path,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .arrowheadPath {
+  fill: color-mix(in srgb, var(--trailmark-harvest-orange) 68%, var(--trailmark-route));
+  stroke: color-mix(in srgb, var(--trailmark-harvest-orange) 68%, var(--trailmark-route));
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) svg text,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) svg tspan,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .label,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .label *,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .nodeLabel,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .nodeLabel *,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject div,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject span,
+.theme-light :is(#trailmark-mermaid-override, .mermaid) foreignObject p {
+  color: var(--trailmark-black);
+  fill: var(--trailmark-black);
+  font-family: var(--mermaid-font-family);
+  font-size: 13px;
+  font-weight: 540;
+  line-height: 1.3;
+}
+
+.theme-light :is(#trailmark-mermaid-override, .mermaid) .cluster rect {
+  fill: color-mix(in srgb, var(--trailmark-light-bg-subtle) 76%, var(--trailmark-cloud));
+  stroke: color-mix(in srgb, var(--trailmark-route) 50%, var(--trailmark-light-border));
+  stroke-width: 1.1px;
+}
+
+body:is(.is-mobile, .is-phone, .is-tablet) .mermaid {
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: visible;
+  scrollbar-width: thin;
+}
+
+body:is(.is-mobile, .is-phone, .is-tablet) .mermaid svg {
+  height: auto;
+  max-width: 100%;
+  min-width: min(100%, 340px);
+}

@@ -1,0 +1,189 @@
+
+/* Trailmark identity pass: winding trail paths, waypoint dots, and route markers. */
+.theme-dark,
+body[data-theme='dark'] {
+  --trailmark-waypoint: var(--trailmark-harvest-orange);
+  --trailmark-route: var(--trailmark-seafoam);
+  --trailmark-route-muted: var(--trailmark-route-soft);
+}
+
+.theme-light,
+body[data-theme='light'] {
+  --trailmark-waypoint: #C94A32;
+  --trailmark-route: #167B78;
+  --trailmark-route-muted: var(--trailmark-route-muted-base);
+}
+
+.theme-dark .markdown-rendered h1,
+.theme-dark .markdown-preview-view h1,
+.theme-light .markdown-rendered h1,
+.theme-light .markdown-preview-view h1 {
+  position: relative;
+  padding-left: 0;
+  padding-bottom: 0.18em;
+  border-left: 0;
+  box-shadow: none;
+  background: transparent;
+}
+
+.theme-dark .markdown-rendered h1::before,
+.theme-dark .markdown-preview-view h1::before,
+.theme-light .markdown-rendered h1::before,
+.theme-light .markdown-preview-view h1::before {
+  content: none;
+}
+
+.theme-dark .markdown-rendered h1::after,
+.theme-dark .markdown-preview-view h1::after,
+.theme-light .markdown-rendered h1::after,
+.theme-light .markdown-preview-view h1::after {
+  content: "";
+  display: block;
+  width: min(14rem, 58%);
+  height: 2px;
+  margin-top: 0.32em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      90deg,
+      var(--trailmark-route),
+      color-mix(in srgb, var(--trailmark-waypoint) 78%, transparent) 28%,
+      color-mix(in srgb, var(--trailmark-route-muted) 62%, transparent) 54%,
+      transparent 100%
+    );
+}
+
+.theme-dark .markdown-rendered h2,
+.theme-dark .markdown-preview-view h2,
+.theme-light .markdown-rendered h2,
+.theme-light .markdown-preview-view h2 {
+  position: relative;
+}
+
+.theme-dark .markdown-rendered h2::after,
+.theme-dark .markdown-preview-view h2::after,
+.theme-light .markdown-rendered h2::after,
+.theme-light .markdown-preview-view h2::after {
+  content: "";
+  display: block;
+  width: min(16rem, 64%);
+  height: 2px;
+  margin-top: 0.34em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      96deg,
+      color-mix(in srgb, var(--trailmark-route) 28%, transparent),
+      color-mix(in srgb, var(--trailmark-waypoint) 34%, transparent) 34%,
+      color-mix(in srgb, var(--trailmark-route-muted) 22%, transparent) 68%,
+      transparent
+    );
+}
+
+.theme-dark .inline-title,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title,
+.theme-light .inline-title,
+.theme-light .markdown-source-view.mod-cm6 .inline-title {
+  border-left-style: dotted;
+}
+
+.theme-dark .inline-title::after,
+.theme-dark .markdown-source-view.mod-cm6 .inline-title::after,
+.theme-light .inline-title::after,
+.theme-light .markdown-source-view.mod-cm6 .inline-title::after {
+  content: "";
+  display: block;
+  width: min(11rem, 42%);
+  height: 1px;
+  margin-top: 0.18em;
+  border-radius: 999px;
+  background:
+    linear-gradient(
+      90deg,
+      color-mix(in srgb, var(--trailmark-waypoint) 72%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 44%, transparent) 44%,
+      transparent
+    );
+}
+
+.theme-dark .callout .callout-title::after,
+.theme-light .callout .callout-title::after {
+  height: 2px;
+  background:
+    linear-gradient(
+      90deg,
+      var(--trailmark-callout-signal),
+      color-mix(in srgb, var(--trailmark-route) 36%, var(--trailmark-callout-signal)) 34%,
+      transparent 88%
+    );
+}
+
+.theme-dark .callout::before,
+.theme-light .callout::before {
+  content: "";
+  position: absolute;
+  left: -4px;
+  top: 0.92em;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  opacity: 0.42;
+  background: color-mix(in srgb, var(--trailmark-callout-signal) 60%, var(--background-primary));
+  box-shadow: none;
+}
+
+.theme-dark .nav-files-container .nav-folder-title,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title {
+  position: relative;
+}
+
+.theme-dark .nav-files-container .nav-folder-title::after,
+.theme-dark .nav-files-container .tree-item-self.nav-folder-title::after {
+  content: "";
+  position: absolute;
+  left: 0.3rem;
+  top: 50%;
+  width: 4px;
+  height: 4px;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-waypoint)) 72%, transparent);
+  opacity: 0.38;
+  transform: translateY(-50%);
+}
+
+.theme-dark .nav-files-container .tree-item-self.is-active,
+.theme-dark .nav-files-container .nav-folder-title.is-active,
+.theme-dark .nav-files-container .nav-file-title.is-active {
+  background:
+    radial-gradient(
+      ellipse 42px 100% at 0 50%,
+      color-mix(in srgb, var(--trailmark-waypoint) 18%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 7%, transparent) 42%,
+      transparent 76%
+    ),
+    linear-gradient(
+      92deg,
+      color-mix(in srgb, var(--trailmark-waypoint) 7%, transparent),
+      color-mix(in srgb, var(--trailmark-route) 5%, transparent) 36%,
+      transparent 72%
+    );
+}
+
+.theme-dark .backlink-pane .search-result-file-match,
+.theme-dark .outgoing-link-pane .search-result-file-match,
+.theme-dark .search-result-container .search-result-file-match,
+.theme-light .backlink-pane .search-result-file-match,
+.theme-light .outgoing-link-pane .search-result-file-match,
+.theme-light .search-result-container .search-result-file-match {
+  border-left: 0;
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 64%, transparent),
+    inset 8px 0 14px color-mix(in srgb, var(--trailmark-route) 5%, transparent);
+}
+
+.theme-dark .suggestion-item.is-selected,
+.theme-light .suggestion-item.is-selected {
+  box-shadow:
+    inset 3px 0 0 color-mix(in srgb, var(--trailmark-waypoint) 78%, transparent),
+    inset 12px 0 18px color-mix(in srgb, var(--trailmark-route) 7%, transparent);
+}

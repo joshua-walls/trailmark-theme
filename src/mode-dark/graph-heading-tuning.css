@@ -1,0 +1,32 @@
+
+/* Final dark tuning: graph and headings need explicit CM6/graph overrides. */
+.theme-dark {
+  --h1-color: #FF5432;
+  --h2-color: #6FF0E8;
+  --h3-color: var(--trailmark-route-soft);
+  --h4-color: var(--trailmark-campfire);
+  --h5-color: var(--trailmark-seafoam-soft);
+  --h6-color: var(--trailmark-dark-text);
+}
+
+.theme-dark .markdown-preview-view h2,
+.theme-dark .markdown-rendered h2,
+.theme-dark .cm-header-2,
+.theme-dark .cm-line.HyperMD-header-2,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-2 {
+  border-bottom: 1px solid rgba(111, 240, 232, 0.26);
+  padding-bottom: 0.12em;
+}
+
+.theme-dark .markdown-preview-view h5,
+.theme-dark .markdown-rendered h5,
+.theme-dark .cm-header-5,
+.theme-dark .cm-line.HyperMD-header-5,
+.theme-dark .markdown-source-view.mod-cm6 .cm-header-5 {
+  text-transform: none;
+}
+
+.theme-dark .workspace-leaf-content[data-type='graph'] .view-content,
+.theme-dark .workspace-leaf-content[data-type='localgraph'] .view-content {
+  background: #071016;
+}

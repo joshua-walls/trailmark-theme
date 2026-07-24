@@ -1,0 +1,51 @@
+
+/* Mobile light file explorer: restore folder-depth color after broad drawer chrome rules. */
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-folder-title,
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title .nav-folder-title-content,
+  .tree-item-self.nav-folder-title .tree-item-inner
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 88%, var(--trailmark-moonstone));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-folder-title .collapse-icon,
+  .tree-item-self.nav-folder-title .collapse-icon,
+  .nav-folder-title svg,
+  .tree-item-self.nav-folder-title svg
+) {
+  color: color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 74%, var(--trailmark-light-ink-muted));
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .nav-file-title,
+  .tree-item-self.nav-file-title,
+  .nav-file-title .nav-file-title-content,
+  .tree-item-self.nav-file-title .tree-item-inner
+) {
+  color: var(--trailmark-light-file);
+  fill: currentColor;
+  stroke: currentColor;
+}
+
+:is(#trailmark-mobile-light-override, body.theme-light.is-mobile, body.is-mobile:not(.theme-dark):not([data-theme='dark'])) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .tree-item-self.is-active *,
+  .tree-item-self.nav-file-title.is-active *,
+  .tree-item-self.nav-folder-title.is-active *,
+  .nav-folder-title.is-active *,
+  .nav-file-title.is-active *
+) {
+  color: var(--trailmark-moonstone);
+  fill: currentColor;
+  stroke: currentColor;
+}

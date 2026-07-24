@@ -1,0 +1,16 @@
+
+/* Image grids */
+.markdown-rendered.img-grid p,
+.markdown-preview-view.img-grid p {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+}
+
+.markdown-rendered.img-grid p img,
+.markdown-preview-view.img-grid p img {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  object-fit: cover;
+}

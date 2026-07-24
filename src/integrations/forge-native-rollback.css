@@ -1,0 +1,85 @@
+
+/* Forge rollback: keep Forge close to native Obsidian controls. */
+.theme-dark .forge-health-dashboard,
+.theme-dark .forge-modal .modal-content,
+.theme-dark .forge-ms-panel,
+.theme-dark .forge-restore-item,
+.theme-dark .forge-health-issue-group,
+.theme-dark .forge-health-issue,
+.theme-dark .forge-health-metric,
+.theme-dark .forge-field-order-item,
+.theme-dark .forge-shape-fields,
+.theme-dark .forge-ms-trigger {
+  background: #132631;
+  border-color: #294452;
+}
+
+.theme-light .forge-health-dashboard,
+.theme-light .forge-modal .modal-content,
+.theme-light .forge-ms-panel,
+.theme-light .forge-restore-item,
+.theme-light .forge-health-issue-group,
+.theme-light .forge-health-issue,
+.theme-light .forge-health-metric,
+.theme-light .forge-field-order-item,
+.theme-light .forge-shape-fields,
+.theme-light .forge-ms-trigger {
+  background: #FBFCFD;
+  border-color: #CDD7DC;
+}
+
+.theme-dark .forge-health-header h2,
+.theme-dark .forge-health-section-header h3,
+.theme-dark .forge-health-pill.is-good,
+.theme-dark .forge-health-section-status.is-good,
+.theme-dark .forge-count-changed,
+.theme-dark .forge-success-msg {
+  color: var(--trailmark-dark-text);
+}
+
+.theme-light .forge-health-header h2,
+.theme-light .forge-health-section-header h3,
+.theme-light .forge-health-pill.is-good,
+.theme-light .forge-health-section-status.is-good,
+.theme-light .forge-count-changed,
+.theme-light .forge-success-msg {
+  color: #17232B;
+}
+
+.theme-dark .forge-health-header h2 {
+  color: var(--trailmark-campfire);
+}
+
+.theme-dark .forge-health-section-header h3 {
+  color: var(--trailmark-route-pale);
+}
+
+.theme-light .forge-health-header h2 {
+  color: #C94A32;
+}
+
+.theme-light .forge-health-section-header h3 {
+  color: #416F82;
+}
+
+.theme-dark .forge-health-section-toggle {
+  color: var(--trailmark-route-pale);
+}
+
+.theme-light .forge-health-section-toggle {
+  color: #416F82;
+}
+
+.theme-dark .forge-tab-btn.is-active,
+.theme-dark .forge-tag-toggle.active {
+  background: #203A49;
+  border-color: #294452;
+  color: #FBFCFD;
+}
+
+.theme-light .forge-tab-btn.is-active,
+.theme-light .forge-tag-toggle.active {
+  background: #E8EEF1;
+  border-color: #CDD7DC;
+  color: #11232F;
+}

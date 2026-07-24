@@ -1,0 +1,40 @@
+
+/* File explorer stability: active and hover cues must not change row width or folder text alignment. */
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-file-title,
+  .tree-item-self.nav-folder-title,
+  .nav-file-title,
+  .nav-folder-title
+) {
+  box-sizing: border-box;
+  border-left: 0;
+  border-right: 0;
+}
+
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-file-title,
+  .tree-item-self.nav-folder-title,
+  .nav-file-title,
+  .nav-folder-title
+)::before,
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.nav-folder-title,
+  .nav-folder-title
+)::after {
+  content: none;
+  display: none;
+}
+
+:is(#trailmark-nav-stability, .theme-dark, .theme-light) .nav-files-container :is(
+  .tree-item-self.is-active,
+  .tree-item-self.nav-file-title.is-active,
+  .tree-item-self.nav-folder-title.is-active,
+  .nav-file-title.is-active,
+  .nav-folder-title.is-active
+) {
+  border-left: 0;
+  border-right: 0;
+  box-shadow:
+    inset 2px 0 0 color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-harvest-orange)) 76%, var(--trailmark-harvest-orange)),
+    inset 10px 0 18px color-mix(in srgb, var(--trailmark-folder-depth-color, var(--trailmark-route)) 8%, transparent);
+}

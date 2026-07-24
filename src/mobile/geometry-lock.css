@@ -1,0 +1,38 @@
+/* Mobile geometry: stable touch targets without changing Trailmark's visual language. */
+body:is(.is-mobile, .is-phone, .is-tablet),
+:is(.is-mobile, .is-phone, .is-tablet) {
+  --trailmark-mobile-system-font: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+  --font-text-theme: var(--trailmark-mobile-system-font);
+  --font-interface-theme: var(--trailmark-mobile-system-font);
+  --font-mermaid: var(--trailmark-mobile-system-font);
+  --mermaid-font-family: var(--trailmark-mobile-system-font);
+  --mermaid-alt-font-family: var(--trailmark-mobile-system-font);
+  --checkbox-size: 18px;
+  --metadata-input-height: 28px;
+  --metadata-property-padding: 1px 6px;
+  --trailmark-property-label-width: minmax(8.5rem, 40%);
+}
+
+:is(.is-mobile, .is-phone, .is-tablet) :is(.view-header .view-action, .view-header .clickable-icon, .mobile-navbar .clickable-icon, .mobile-toolbar .clickable-icon) {
+  width: 42px;
+  min-width: 42px;
+  height: 42px;
+  min-height: 42px;
+}
+
+:is(.is-mobile, .is-phone, .is-tablet) .metadata-properties > .metadata-property {
+  min-height: var(--metadata-input-height);
+  padding: var(--metadata-property-padding);
+  line-height: 1.22;
+}
+
+:is(.is-mobile, .is-phone, .is-tablet) .metadata-properties .metadata-property-value :is(input, textarea, .metadata-input-longtext, .metadata-input, .multi-select-container, .multi-select-pill-container) {
+  min-height: 24px;
+  padding-block: 0;
+  line-height: 1.2;
+}
+
+:is(.is-mobile, .is-phone, .is-tablet) .metadata-property[data-property-key='tags'] .multi-select-pill {
+  min-height: 20px;
+  padding-block: 1px;
+}

@@ -1,0 +1,72 @@
+
+/* Table helpers */
+.markdown-rendered.table-nowrap table,
+.markdown-preview-view.table-nowrap table {
+  white-space: nowrap;
+}
+
+.markdown-rendered.table-wrap table,
+.markdown-preview-view.table-wrap table {
+  white-space: normal;
+}
+
+.markdown-rendered.table-tabular table,
+.markdown-preview-view.table-tabular table {
+  font-variant-numeric: tabular-nums;
+}
+
+.markdown-rendered.table-small table,
+.markdown-preview-view.table-small table {
+  font-size: 0.88em;
+}
+
+.markdown-rendered.table-tiny table,
+.markdown-preview-view.table-tiny table {
+  font-size: 0.78em;
+}
+
+.markdown-rendered.table-lines td,
+.markdown-rendered.table-lines th,
+.markdown-preview-view.table-lines td,
+.markdown-preview-view.table-lines th,
+.markdown-rendered.row-lines tr,
+.markdown-preview-view.row-lines tr {
+  border: 1px solid var(--border-color);
+}
+
+.markdown-rendered.col-lines td,
+.markdown-rendered.col-lines th,
+.markdown-preview-view.col-lines td,
+.markdown-preview-view.col-lines th {
+  border-left: 1px solid var(--border-color);
+  border-right: 1px solid var(--border-color);
+}
+
+.markdown-rendered.row-alt tbody tr:nth-child(even),
+.markdown-preview-view.row-alt tbody tr:nth-child(even) {
+  background: var(--background-modifier-hover);
+}
+
+.markdown-rendered.col-alt td:nth-child(even),
+.markdown-rendered.col-alt th:nth-child(even),
+.markdown-preview-view.col-alt td:nth-child(even),
+.markdown-preview-view.col-alt th:nth-child(even) {
+  background: var(--background-modifier-hover);
+}
+
+.markdown-rendered.table-numbers tbody,
+.markdown-preview-view.table-numbers tbody {
+  counter-reset: trailmark-table-row;
+}
+
+.markdown-rendered.table-numbers tbody tr,
+.markdown-preview-view.table-numbers tbody tr {
+  counter-increment: trailmark-table-row;
+}
+
+.markdown-rendered.table-numbers tbody td:first-child::before,
+.markdown-preview-view.table-numbers tbody td:first-child::before {
+  content: counter(trailmark-table-row) ". ";
+  color: var(--text-faint);
+  font-variant-numeric: tabular-nums;
+}
